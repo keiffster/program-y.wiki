@@ -1,6 +1,6 @@
 # Welcome to the program-y wiki!
 
-## TODO
+## Outstanding Work
 
 * Add 'env' variable
 ** Supports values console, browser, rest
@@ -19,6 +19,7 @@
 * Info aiml tests need property values setting up for test
 * Implement PEP guidelines for all code
 * Implement pylint
+* Implement learn, learnf and eval
 
 ## Implement External Services:
 
