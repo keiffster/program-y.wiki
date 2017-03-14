@@ -7,7 +7,6 @@ This page generally contains the most up to date information on the development 
 * [AIML Reference](http://docs.pandorabots.com/about/)
 
 
-# Outstanding Work
 * Support for <html> tags
 * Wrap every resolve method in try/catch and return "" if error
 * All parameters should check that the type passed in is either
