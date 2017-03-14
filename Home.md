@@ -1,7 +1,6 @@
 # Welcome to the program-y wiki!
 This page generally contains the most up to date information on the development of program-y
 
-
 # AIML References
 * [AIML 2.0 Specification](https://docs.google.com/document/d/1wNT25hJRyupcG51aO89UcQEiG-HkXRXusukADpFnDs4/pub) 
 * [AIML Reference](http://docs.pandorabots.com/about/)
@@ -16,6 +15,10 @@ This page generally contains the most up to date information on the development 
   * Need a better option for default values and mandatory values
 * External Clients
   * [Twitter via Tweepy](https://github.com/tweepy/tweepy)
+  * Facebook Messenger
+  * Twilio (SMS)
+  * Slack
+  * Whatsapp
 
 # External Services:
 * [Wikipedia](https://pypi.python.org/pypi/wikipedia/)
