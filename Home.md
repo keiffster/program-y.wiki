@@ -14,7 +14,7 @@ This page generally contains the most up to date information on the development 
 * Config xml, yaml and json do not handle missing values
 * * Need a better option for default values and mandatory values
 * External Clients
-* *[Twitter via Tweepy](https://github.com/tweepy/tweepy)
+* * [Twitter via Tweepy](https://github.com/tweepy/tweepy)
 
 # External Services:
 * [Wikipedia](https://pypi.python.org/pypi/wikipedia/)
