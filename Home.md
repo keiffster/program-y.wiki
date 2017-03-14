@@ -2,12 +2,10 @@
 This page generally contains the most up to date information on the development of program-y
 
 # AIML References
-
 * [AIML 2.0 Specification](https://docs.google.com/document/d/1wNT25hJRyupcG51aO89UcQEiG-HkXRXusukADpFnDs4/pub) 
 * [AIML Reference](http://docs.pandorabots.com/about/)
 
 # Outstanding Work
-
 * Support for <html> tags
 * Wrap every resolve method in try/catch and return "" if error
 * All parameters should check that the type passed in is either
@@ -19,7 +17,6 @@ This page generally contains the most up to date information on the development 
 ** [Twitter via Tweepy](https://github.com/tweepy/tweepy)
 
 # External Services:
-
 * [Wikipedia](https://pypi.python.org/pypi/wikipedia/)
 * [Pannou](https://market.mashape.com/pannous) 
 * [Pandora](https://developer.pandorabots.com/faq#ten)
