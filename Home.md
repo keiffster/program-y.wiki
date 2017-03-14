@@ -9,12 +9,12 @@ This page generally contains the most up to date information on the development 
 * Support for <html> tags
 * Wrap every resolve method in try/catch and return "" if error
 * All parameters should check that the type passed in is either
-** TemplateNode
-** PatternNode
+* * TemplateNode
+* * PatternNode
 * Config xml, yaml and json do not handle missing values
-** Need a better option for default values and mandatory values
+* * Need a better option for default values and mandatory values
 * External Clients
-** [Twitter via Tweepy](https://github.com/tweepy/tweepy)
+* *[Twitter via Tweepy](https://github.com/tweepy/tweepy)
 
 # External Services:
 * [Wikipedia](https://pypi.python.org/pypi/wikipedia/)
