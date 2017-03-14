@@ -7,10 +7,10 @@ This page generally contains the most up to date information on the development 
 * [Chatbots.org](https://www.chatbots.org/)
 
 # Sources of AIML Knowledge Files
-[AIML Foundation Set](https://code.google.com/archive/p/aiml-en-us-foundation-alice/)
-[Square Bear](http://www.square-bear.co.uk/aiml/)
-[Alicebot](http://www.square-bear.co.uk/aiml/)
-[Bot Libre](http://botlibre.com/script?category=AIML)
+* [AIML Foundation Set](https://code.google.com/archive/p/aiml-en-us-foundation-alice/)
+* [Square Bear](http://www.square-bear.co.uk/aiml/)
+* [Alicebot](http://www.square-bear.co.uk/aiml/)
+* [Bot Libre](http://botlibre.com/script?category=AIML)
 
 # Outstanding Work
 * Support for <html> tags
