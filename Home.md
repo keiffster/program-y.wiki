@@ -1,5 +1,5 @@
 # Welcome to the program-y wiki!
-This page generally contains the most up to date information on the development of program-y
+This page generally contains the most up to date information on the development of program-y. The more formal website is located at [Program-Y](https://keiffster.github.io/program-y/)
 
 # AIML References
 * [AIML 2.0 Specification](https://docs.google.com/document/d/1wNT25hJRyupcG51aO89UcQEiG-HkXRXusukADpFnDs4/pub) 
