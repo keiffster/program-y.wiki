@@ -4,6 +4,7 @@ This page generally contains the most up to date information on the development 
 # AIML References
 * [AIML 2.0 Specification](https://docs.google.com/document/d/1wNT25hJRyupcG51aO89UcQEiG-HkXRXusukADpFnDs4/pub) 
 * [AIML Reference](http://docs.pandorabots.com/about/)
+* [Chatbots.org](https://www.chatbots.org/)
 
 # Outstanding Work
 * Support for <html> tags
@@ -13,6 +14,7 @@ This page generally contains the most up to date information on the development 
   * PatternNode
 * Config xml, yaml and json do not handle missing values
   * Need a better option for default values and mandatory values
+* Package core code for [PyPy](http://peterdowns.com/posts/first-time-with-pypi.html)
 * External Clients
   * [Twitter via Tweepy](https://github.com/tweepy/tweepy)
   * Facebook Messenger
