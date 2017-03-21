@@ -21,6 +21,7 @@ This page generally contains the most up to date information on the development 
 * Config xml, yaml and json do not handle missing values
   * Need a better option for default values and mandatory values
 * Package core code for [PyPy](http://peterdowns.com/posts/first-time-with-pypi.html)
+* [Web Chat](https://code.tutsplus.com/tutorials/how-to-create-a-simple-web-based-chat-application--net-5931)
 * External Clients
   * [Twitter via Tweepy](https://github.com/tweepy/tweepy)
   * Facebook Messenger
