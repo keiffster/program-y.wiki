@@ -38,5 +38,5 @@ This page generally contains the most up to date information on the development 
   * [Met Office](https://pypi.python.org/pypi/MetOffer)
   * [Yahoo Weather](https://pypi.python.org/pypi/yweather/)
   * [World Weather Online](https://developer.worldweatheronline.com/api/default.aspx)
-* [Google Search](https://github.com/abenassi/Google-Search-API)
+
 
