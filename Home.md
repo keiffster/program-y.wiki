@@ -8,6 +8,7 @@ This page generally contains the most up to date information on the development 
 
 # Sources of AIML Knowledge Files
 * [AIML Foundation Set](https://code.google.com/archive/p/aiml-en-us-foundation-alice/)
+* [AIML Annotated Files](http://www.alicebot.org/aiml/aaa/)
 * [Square Bear](http://www.square-bear.co.uk/aiml/)
 * [Alicebot](http://www.square-bear.co.uk/aiml/)
 * [Bot Libre](http://botlibre.com/script?category=AIML)
