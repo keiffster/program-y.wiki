@@ -22,7 +22,9 @@ AIML uses the pattern to match the incoming text you type into Y-Bot, and if it 
 
 You can build a lot of simple questions and answers with this form, but it becomes unmanageable when you get to very large numbers. You end up repeating yourself and trying to guess every possible combination of a question someone might ask.
 
+More to come .....
 
 See here for a full list of all [Pattern Tags](https://github.com/keiffster/program-y/wiki/Pattern-Tags)
+
 See here for a full list of all [Template Tags](https://github.com/keiffster/program-y/wiki/Template-Tags)
 
