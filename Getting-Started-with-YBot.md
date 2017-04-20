@@ -42,5 +42,5 @@ Once you are finished just Ctrl-C and Y-Bot will terminate gracefully
 
     >>> ^CSo long, and thanks for the fish!
 
-That's it, you have a fully functional ChatBot with a basic grammar. The other scripts run Y-Bot in different configurations but require more advanced set up with credentials and specific URLs which we will come to shortly. For now head over to the AIML Tutorial to see how to create your own AIML grammars and extend Y-Bot or write you own sets of conversation from scratch
+That's it, you have a fully functional ChatBot with a basic grammar. The other scripts run Y-Bot in different configurations but require more advanced set up with credentials and specific URLs which we will come to shortly. For now head over to the [AIML Tutorial](https://github.com/keiffster/program-y/wiki/AIML-Tutorial) to see how to create your own AIML grammars and extend Y-Bot or write you own sets of conversation from scratch
 
