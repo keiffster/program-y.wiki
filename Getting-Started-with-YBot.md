@@ -38,4 +38,8 @@ Y-Bot is not up and running and you can have a basic conversation with him
     Today is THURSDAY
     >>> 
 
+Once you are finished just Ctrl-C and Y-Bot will terminate gracefully
+
+    >>> ^CSo long, and thanks for the fish!
+
 
