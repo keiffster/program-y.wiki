@@ -6,7 +6,7 @@ Console | Command line interface, useful for testing grammars as you build them
 REST | REST API that allows ProgramY to be integrated with other services. Interface is JSON 
 WebChat | A simple Web based chat client that shows how to add ProgramY to your website
 Twitter | Host a chat bot on Twitter. This client supports both status messaging and direct messaging plus auto follow with welcome message
-XMPP | XMPP Interface that allows ProgramY to interact with any Jabber compliant server. This includes Google Chast/Hangouts
+XMPP | XMPP Interface that allows ProgramY to interact with any Jabber compliant server. This includes Google Chat/Hangouts
 
 I have plans to add more clients over time and this list currently includes
 
