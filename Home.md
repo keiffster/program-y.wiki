@@ -44,4 +44,4 @@ Which every option you choose you endup with Program-Y installed on your file sy
 * /docs - Github HTML root page, I doubt you'll ever need to work about this
 * /src - The source code and unit tests for Program-Y
 
-For a full tutorial on running, using and developing your own AIML Grammars go to Getting Started with YBot
+For a full tutorial on running, using and developing your own AIML Grammars go to [Getting Started with YBot]
