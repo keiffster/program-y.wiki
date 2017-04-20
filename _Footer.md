@@ -1,1 +1,1 @@
-Email: keiffster@gmail.com, Twitter: @keiffster, Facbook: keith.sterling, LinkedIn: keith.sterling
+Email: keiffster@gmail.com, Twitter: [@keiffster](https://twitter.com/keiffster), Facbook: [keith.sterling](https://www.facebook.com/keith.sterling), LinkedIn: [keithsterling](https://www.linkedin.com/in/keithsterling/)
