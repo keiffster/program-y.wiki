@@ -1,1 +1,21 @@
-All about a Twitter Client
+# Configuration Settings
+
+    twitter:
+        polling: true
+        polling_interval: 49
+        streaming: false
+        use_status: true
+        use_direct_message: true
+        auto_follow: true
+        storage: file
+        storage_location: $BOT_ROOT/storage/twitter.data
+        welcome_message: Thanks for following me, send me a message and I'll try and help
+
+# License Key Settings
+
+    TWITTER_USERNAME = programybot
+    TWITTER_CONSUMER_KEY = xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    TWITTER_CONSUMER_SECRET = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    TWITTER_ACCESS_TOKEN = xxxxxxxxxxxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    TWITTER_ACCESS_TOKEN_SECRET = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
