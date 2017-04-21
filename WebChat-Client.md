@@ -1,1 +1,6 @@
-All about a webchat client
+# Configuration Settings
+
+    rest:
+      host: 127.0.0.1
+      port: 5000
+      debug: false
