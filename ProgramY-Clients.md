@@ -1,5 +1,7 @@
 You can interact with bots created with programy through a variety of different clients. Currenty the available clients are
 
+For details of the base configuration required for any client, see [Base Configuration](https://github.com/keiffster/program-y/wiki/Configuration)
+
 Client | Description
 --- | ---
 Console | Command line interface, useful for testing grammars as you build them. For more information see [Console Client](https://github.com/keiffster/program-y/wiki/Console-Client)
