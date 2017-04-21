@@ -2,11 +2,11 @@ You can interact with bots created with programy through a variety of different 
 
 Client | Description
 --- | ---
-Console | Command line interface, useful for testing grammars as you build them
-REST | REST API that allows ProgramY to be integrated with other services. Interface is JSON 
-WebChat | A simple Web based chat client that shows how to add ProgramY to your website
-Twitter | Host a chat bot on Twitter. This client supports both status messaging and direct messaging plus auto follow with welcome message
-XMPP | XMPP Interface that allows ProgramY to interact with any Jabber compliant server. This includes Google Chat/Hangouts
+Console | Command line interface, useful for testing grammars as you build them. For more information see [Console Client](https://github.com/keiffster/program-y/wiki/Console-Client)
+REST | REST API that allows ProgramY to be integrated with other services. Interface is JSON. For more information see [REST Client](https://github.com/keiffster/program-y/wiki/REST-Client)
+WebChat | A simple Web based chat client that shows how to add ProgramY to your website. For more information see [WebChat Client](https://github.com/keiffster/program-y/wiki/WebChat-Client)
+Twitter | Host a chat bot on Twitter. This client supports both status messaging and direct messaging plus auto follow with welcome message. For more information see [Twitter Client](https://github.com/keiffster/program-y/wiki/Twitter-Client)
+XMPP | XMPP Interface that allows ProgramY to interact with any Jabber compliant server. This includes Google Chat/Hangouts. For more information see [XMPP Client](https://github.com/keiffster/program-y/wiki/XMPP-Client)
 
 I have plans to add more clients over time and this list currently includes
 
