@@ -1,0 +1,1 @@
+All about an XMPP Client
