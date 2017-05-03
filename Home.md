@@ -1,3 +1,6 @@
+# Latest News
+Program-Y edges closer to 1.0.0 release. As more of you use it and push the boundaries of use, I am feeling more confident that I have something I always wanted to have since building an AIML 1.0 version a few years ago. Thanks to everyone who has contributed to it so far. Time to start spending more time on building Y-Bot
+
 # Welcome to the program-y wiki!
 This page generally contains the most up to date information on the development of program-y. 
 
