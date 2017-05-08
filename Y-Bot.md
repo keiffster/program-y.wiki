@@ -20,3 +20,4 @@ Finally, Y-Bot also has a number of extensions that provide access to external s
   * User Surveys
   * Maps
 
+We are constantly adding to each of these sections, constantly growing his knowledge base, extending his industry knowledge and improving his personality. If you develop an extension or would like to contribute to improving Y-Bot then get in touch
