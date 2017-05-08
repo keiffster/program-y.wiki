@@ -10,9 +10,9 @@ Y-Bot consists of a number of modules, specifically
 * [Personality](./Y-Bot-Personality)
 
 Iin additional he also includes a number of Industry specific extensions
-  * Energy 
-  * Banking
-  * Telecoms
+  * [Energy](./Y-Bot-Energy-Extensions)
+  * [Banking](./Y-Bot-Banking-Extensions)
+  * [Telecoms](.//Y-Bot-Telecoms-Extensions)
 
 Finally, Y-Bot also has a number of extensions that provide access to external service that further improve his communication with users, these include
 
