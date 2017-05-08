@@ -7,6 +7,6 @@ Y-Bot is my main area of focus and research, Program-Y is really the enabler for
 Y-Bot consists of a number of modules, specifically
 
 * [Core Grammar](./Y-Bot-Core-Grammar)
-* Personality
+* [Personality](./Y-Bot-Personality)
 * Industry Extensions
 
