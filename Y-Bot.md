@@ -9,4 +9,5 @@ Y-Bot consists of a number of modules, specifically
 * [Core Grammar](./Y-Bot-Core-Grammar)
 * [Personality](./Y-Bot-Personality)
 * Industry Extensions
+** Banking
 
