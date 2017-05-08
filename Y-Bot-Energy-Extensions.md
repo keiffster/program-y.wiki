@@ -11,3 +11,5 @@ The types of questions Y-Bot Energy Extension can answer are
 * How do I change my direct debit
 * How do I pay my bill
 * How can I save money
+* How do I submit my reads
+* Submit reads
