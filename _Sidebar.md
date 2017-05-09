@@ -7,7 +7,7 @@
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](.Template-Tags)
-  * [New Tag](./New-Tags-Proposal)
+  * [New Tags](./New-Tags-Proposal)
 * Clients
   * Console
   * Twitter
