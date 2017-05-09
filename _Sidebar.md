@@ -1,7 +1,10 @@
 * [Home](./wiki)
   * [Configuration](./Configuration)
-* [AIML](./AIML-Tutorial)
-  * Tutorial
+* AIML
+  * [Tutorial](./AIML-Tutorial)
+  * [Pattern Tags](./Pattern-Tags)
+  * [Template Tags](.Template-Tags)
+  * [New Tag](./New-Tags-Proposal)
 * Clients
   * Console
   * Twitter
