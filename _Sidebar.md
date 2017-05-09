@@ -1,5 +1,8 @@
 * [Home](./wiki)
+  * Installation
   * [Configuration](./Configuration)
+  * Building It Yourself
+  * Contributing
 * AIML
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Tags](./Pattern-Tags)
