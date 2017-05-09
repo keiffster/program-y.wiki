@@ -8,10 +8,11 @@
   * Web Chat
 * External Services
   * Pandora
-  * Panous
+  * Pannous
   * Weather
   * Wikipedia
 * [Y-Bot](./Y-Bot)
+  * Getting Started
   * Core
   * Personality
   * Extensions
