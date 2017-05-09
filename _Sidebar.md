@@ -1,4 +1,5 @@
 * [Home](./wiki)
+  * [Configuration](./Configuration)
 * [AIML](./AIML-Tutorial)
   * Tutorial
 * Clients
