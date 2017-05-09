@@ -1,2 +1,2 @@
 * [Home](./wiki)
-* [AIML](./wiki/AIML-Tutorial)
+* [AIML](./AIML-Tutorial)
