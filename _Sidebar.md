@@ -11,7 +11,7 @@
 * Clients
   * Console
   * Twitter
-  * XMPP
+  * [XMPP](./XMPP-Client)
   * REST
   * Web Chat
 * External Services
