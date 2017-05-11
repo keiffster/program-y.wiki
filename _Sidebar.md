@@ -19,6 +19,7 @@
   * Pannous
   * Weather
   * Wikipedia
+  * News API
 * [Y-Bot](./Y-Bot)
   * Getting Started
   * Core
