@@ -17,9 +17,9 @@
 * External Services
   * Pandora
   * Pannous
-  * Weather
+  * [Weather](./Met-Officer-Weather-API)
   * Wikipedia
-  * News API
+  * [News API](/NewsAPI)
 * [Y-Bot](./Y-Bot)
   * Getting Started
   * Core
