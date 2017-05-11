@@ -9,11 +9,11 @@
   * [Template Tags](.Template-Tags)
   * [New Tags](./New-Tags-Proposal)
 * Clients
-  * Console
-  * Twitter
+  * [Console](./Console-Client)
+  * [Twitter](./Twitter-Client)
   * [XMPP](./XMPP-Client)
-  * REST
-  * Web Chat
+  * [REST](./REST-Client)
+  * [Web Chat](./WebChat-Client)
 * External Services
   * Pandora
   * Pannous
