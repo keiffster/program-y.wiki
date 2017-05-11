@@ -21,9 +21,9 @@
   * Wikipedia
   * [News API](./NewsAPI)
 * [Y-Bot](./Y-Bot)
-  * Getting Started
-  * Core
-  * Personality
+  * [Getting Started](./Y-Bot-Getting-Started)
+  * [Core Grammars](./Y-Bot-Core-Grammar)
+  * [Personality](./Y-Bot-Personality)
   * Extensions
     * [Energy](./Y-Bot-Energy-Extensions)
     * [Banking](./Y-Bot-Banking-Extensions)
