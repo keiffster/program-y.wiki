@@ -14,6 +14,8 @@
   * [XMPP](./XMPP-Client)
   * [REST](./REST-Client)
   * [Web Chat](./WebChat-Client)
+  * Slack - TBD
+  * Facebook - TBD
 * External Services
   * Pandora
   * Pannous
