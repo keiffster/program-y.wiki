@@ -32,7 +32,7 @@ Longer term there are a number of areas of development I am looking at
 
 ### How much of an issue do you think it is that AIML 2.0 is not finalised after four years, and Dr Wallace seems to have gone silent in 2016?
 
-KS - AIML 1.0 took years to finalise and even now 1.0.1 is still referred to as Working Draft ( http://www.alicebot.org/TR/2001/WD-aiml/ ). AIML at is purest is an academic system. Dr Wallace being a research professor whose focus is wider AI. and like much of academic work it has proved itself as an idea and now more commercial applications are the focus. Wallace is pretty  much involved in the joint venture with Fritz Inc which run Pandora Bots.
+AIML 1.0 took years to finalise and even now 1.0.1 is still referred to as Working Draft ( http://www.alicebot.org/TR/2001/WD-aiml/ ). AIML at is purest is an academic system. Dr Wallace being a research professor whose focus is wider AI. and like much of academic work it has proved itself as an idea and now more commercial applications are the focus. Wallace is pretty  much involved in the joint venture with Fritz Inc which run Pandora Bots.
 
 In terms of AIML 2, I doubt it will ever become a true final version. You can see this by the number of extensions that Pandora have added without referencing them back into the 2.0 spec, again another representation of the commercialisation of this type of work. I try and keep up and ProgramY actually now is fully 2.0 compliance, but also 95% Pandora compliant, but also has 2 or 3 of my own tags that I think the spec is missing. A new version coming soon will allow you to specify the level of ‘strictness’ wither 2.0, Pandora or Mine in terms of tags supported
 
