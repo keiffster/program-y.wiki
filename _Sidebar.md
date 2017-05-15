@@ -3,6 +3,8 @@
   * [Configuration](./Configuration)
   * Building It Yourself
   * Contributing
+  * [Roadmap](./Roadmap)
+  * [FAQ](./FAQ)
 * AIML
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Tags](./Pattern-Tags)
