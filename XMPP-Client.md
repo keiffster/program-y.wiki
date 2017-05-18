@@ -1,5 +1,15 @@
 XMPP allows you to run a chat bot via google chat, the config below demonstrates what settings are required to make this happen
 
+# Running the Client
+
+Use a derivative of the following script
+
+    #! /bin/sh
+    clear
+    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
+    python3 ../../src/programy/clients/xmpp.py --config ./config.yaml --cformat yaml --logging ./logging.yaml --debug
+
+
 # Configuration Settings
 
 You should not need to change anything if you are using Google, if you are using another XMPP Server then you'll need to change the server and port setting, but should not need to modify the xep_XXXX options. These are really for advanced users only
