@@ -17,3 +17,9 @@ An example being
     "FIRST NAME", "MY FIRST NAME IS Y."
     "FULL NAME",  "MY FULL NAME IS Y-BOT"
 
+To execute the test runner, an example script exists within Y-Bot folder
+
+    #! /bin/sh
+    clear
+    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
+    python3 ../../src/programy/clients/test_runner.py --test_dir ./tests --config ./config.yaml --cformat yaml --logging ./logging.yaml --debug
