@@ -5,7 +5,7 @@
   * Contributing
   * [Roadmap](./Roadmap)
   * [FAQ](./FAQ)
-* AIML
+* [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](.Template-Tags)
