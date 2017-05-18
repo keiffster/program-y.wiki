@@ -1,0 +1,12 @@
+# AIML References
+* [AIML 2.0 Specification](https://docs.google.com/document/d/1wNT25hJRyupcG51aO89UcQEiG-HkXRXusukADpFnDs4/pub) 
+* [AIML Reference](http://docs.pandorabots.com/about/)
+* [Chatbots.org](https://www.chatbots.org/)
+
+# Sources of AIML Knowledge Files
+* [AIML Foundation Set](https://code.google.com/archive/p/aiml-en-us-foundation-alice/)
+* [AIML Annotated Files](http://www.alicebot.org/aiml/aaa/)
+* [Square Bear](http://www.square-bear.co.uk/aiml/)
+* [Alicebot](http://www.square-bear.co.uk/aiml/)
+* [Bot Libre](http://botlibre.com/script?category=AIML)
+
