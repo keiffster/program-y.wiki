@@ -18,6 +18,8 @@
   * [Web Chat](./WebChat-Client)
   * Slack - TBD
   * Facebook - TBD
+  * Skype - TBD
+  * [Test Runner](./TestRunner-Client)
 * External Services
   * Pandora
   * Pannous
