@@ -1,3 +1,12 @@
+# Running the Client
+
+To run the client, use a derivative of the following script
+
+    #! /bin/sh
+    clear
+    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
+    python3 ../../src/programy/clients/rest.py --config ./config.yaml --cformat yaml --logging ./logging.yaml --debug
+
 # Configuration Settings
 
     rest:
