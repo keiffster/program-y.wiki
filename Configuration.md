@@ -48,10 +48,8 @@ For this tutorial, we will focus on the Yaml version, but the names of values ar
                 path: programy.utils.services.rest.GenericRESTService
             Pannous:
                 path: programy.utils.services.pannous.PannousService
-                login: xxxxx
             Pandora:
                 path: programy.utils.services.pandora.PandoraService
-                botid: xxxxxxxxxxx
             Wikipedia:
                 path: programy.utils.services.wikipediaservice.WikipediaService
 
@@ -63,4 +61,19 @@ For this tutorial, we will focus on the Yaml version, but the names of values ar
         exit_response: So long, and thanks for the fish!
         override_predicates: true
 
+# Bot Configuration
+
+    license_keys: $BOT_ROOT/config/license.keys
+  
+    prompt: ">>>"
+      
+    initial_question: Hi, how can I help you today?
+  
+    default_response: Sorry, I don't have an answer for that!
+    
+    exit_response: So long, and thanks for the fish!
+    
+    override_predicates: true
+
+# Brain Configuration
 
