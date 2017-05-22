@@ -19,13 +19,22 @@ The code for Program-Y and all the various bots are stored on GitHub, if you wan
     sudo apt-get install git
 
 ## Install Source Code
-There are a number of ways to get started with Program-Y depending upon you experience of Python 3.x, Chatbots, AIML etc
+There are a number of ways to get started with Program-Y depending upon you experience of Python 3.x, Chatbots, AIML etc, you can either close the repository, or download a copy of the code as a .zip or .tar.gz file
 
-* Download .zip
-* Download .tar.gz
-* Take a clone from GitHub ( https://github.com/keiffster/program-y.git ) and modify the code yourself
+### Clone Git
+The following commands will get you a full update copy of the code from MASTER. Choose a folder to store Program-Y in and initialise git, then create a link to the remote Github repository, and finally pull the latest code from MASTER
 
-Which ever option you choose, you end up with Program-Y installed on your file system. There are 3 top level folders to know about
+    git init .
+    git remote add github https://github.com/keiffster/program-y.git
+    git pull github master
+
+You can then use 'git pull' each time there is a new release to MASTER
+
+### Download source
+Head over to https://github.com/keiffster/program-y and following green 'Clone or Download' button. Once you have the file on downloaded, uncompress into the folder of choice
+
+## Directory Structure
+Whichever option you choose, you end up with Program-Y installed on your file system. There are 3 top level folders to know about
 
 * /bots - Contains a number of bots, all of which can be loaded by using the supplied scripts. To start check out Ybot which is the one I personally maintain and use to build extensions and grammars
 * /docs - Github HTML root page, I doubt you'll ever need to work about this
