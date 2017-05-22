@@ -1,6 +1,6 @@
 Configuration is passed as parameter to the Python script using the --config option
 
-    python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml --debug
+    python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml 
 
 You can either specify the format with --cformat option, or the system will try and determine the format from the file extension of the config file you pass in the --config option
 
