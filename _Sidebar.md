@@ -1,5 +1,6 @@
 * [Home](./wiki)
   * [Installation](./Installation)
+  * [Running](./Running)
   * [Configuration](./Configuration)
   * Building It Yourself
   * Contributing
