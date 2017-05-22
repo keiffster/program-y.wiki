@@ -8,11 +8,10 @@ The client however needs a numbmer of command line optionsto provide paths to co
 * --config [path to configuration file]. Specifies the configuration file to use to run the client. See [Configuration](./Configuration) for more details of configuration settings
 * --cformat [yaml|json|xml]. Optional, specifies the format of the config file. If not specified programy will use file extension to work out the format
 * --logging [path to logging configuration file]. Path to logging configuration file
-* --debug. Runs the interpreter in debug mode, only useful if you are developing against the core code base
 
 A typical startup script or command line therefore looks something like
 
-    python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml --debug
+    python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
 
 
 ## Other Clients
