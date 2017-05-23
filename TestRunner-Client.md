@@ -36,8 +36,7 @@ To execute the test runner, an example script exists within Y-Bot folder
 
 ### Test Output
 When you run the tests you'll see something like the following
-    /usr/local/Cellar/python3/3.5.1/Frameworks/Python.framework/Versions/3.5/bin/python3.5 /Projects/AIML/program-y/src/programy/clients/test_runner.py --test_dir /Projects/AIML/program-y/bots/y-bot/tests --config 
-    /Projects/AIML/program-y/bots/y-bot/config.yaml --cformat yaml --logging /Projects/AIML/program-y/bots/y-bot/logging.yaml
+
     Loading, please wait...
     No bot root argument set, defaulting to [/Projects/AIML/program-y/bots/y-bot]
     Loading Tests from directory [/Projects/AIML/program-y/bots/y-bot/tests]
