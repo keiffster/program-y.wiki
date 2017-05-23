@@ -2,7 +2,7 @@ Test Runner is a utility client that allows you to run multiple tests against a 
 
 There is one additional command line parameter
 
-    --testdir [location of test files
+    --testdir <location of test files>
 
 The directory specified along with all subdirectories are searched for files ended in ".tests"
 
