@@ -6,6 +6,7 @@ There is one additional command line parameter
 
 The directory specified along with all subdirectories are searched for files ended in ".tests"
 
+## Tests
 The format of each test file is as follows
 
     "QUESTION", "ANSWER1" [,"ANSWER2", .. "ANSWERN"]
@@ -17,9 +18,43 @@ An example being
     "FIRST NAME", "MY FIRST NAME IS Y."
     "FULL NAME",  "MY FULL NAME IS Y-BOT"
 
+Each value to be tested can be any complete regular expression e.g
+
+    "LAST NAME", "MY LAST NAME IS .*"      <--- When you don't care what the name is
+
+This is useful when you return a huge amount of text, and are confident that if the first sentence is unique enough to pass your test
+
+    "WHAT IS A CHAT ROBOT", "A chat robot is a program that attempts to simulate the conversation or "chat" of a human being. The.*"
+
+## Running the Tests
 To execute the test runner, an example script exists within Y-Bot folder
 
     #! /bin/sh
     clear
     export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
     python3 ../../src/programy/clients/test_runner.py --test_dir ./tests --config ./config.yaml --cformat yaml --logging ./logging.yaml
+
+### Test Output
+When you run the tests you'll see something like the following
+    /usr/local/Cellar/python3/3.5.1/Frameworks/Python.framework/Versions/3.5/bin/python3.5 /Projects/AIML/program-y/src/programy/clients/test_runner.py --test_dir /Projects/AIML/program-y/bots/y-bot/tests --config 
+    /Projects/AIML/program-y/bots/y-bot/config.yaml --cformat yaml --logging /Projects/AIML/program-y/bots/y-bot/logging.yaml
+    Loading, please wait...
+    No bot root argument set, defaulting to [/Projects/AIML/program-y/bots/y-bot]
+    Loading Tests from directory [/Projects/AIML/program-y/bots/y-bot/tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/aimlstandardlibrary.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/bot_profile.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/client_profile.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/config.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/datetime_convo.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/datetime_core.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/pand_system.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/system.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/utilities.tests]
+    Loading tests from file [/Projects/AIML/program-y/bots/y-bot/tests/core/xfind.tests]
+    Successes: 172
+    Failures:  3
+	    UTILITIES: [SUBSTRING 1 3] expected [TESTSTRING], got [Sorry, I don't have an answer for that!]
+	    UTILITIES: [SUBSTRINGEXPLODE 1 3] expected [TESTSTRING], got [Sorry, I don't have an answer for that!]
+	    UTILITIES: [NORMALIZE TEST.ORG] expected [test.org], got [. Sorry, I don't have an answer for that!]
+    Total processing time 13.836841.2 secs
+    That's approx 13.008750 tests per sec
