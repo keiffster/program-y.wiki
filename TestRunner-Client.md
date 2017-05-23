@@ -57,3 +57,5 @@ When you run the tests you'll see something like the following
 	    UTILITIES: [NORMALIZE TEST.ORG] expected [test.org], got [. Sorry, I don't have an answer for that!]
     Total processing time 13.836841.2 secs
     That's approx 13.008750 tests per sec
+
+As you can see the test runner searched for tests in all fodlers below /tests folder, and rand a total of 172 of which 3 failed, for which it displays what it expected and what it got
