@@ -18,7 +18,17 @@ When you boil it down to the basics, all AIML interactions are made up of 2 part
 </aiml>
 ```
 
-AIML uses the pattern to match the incoming text you type into Y-Bot, and if it finds a match it prints out the template.
+AIML uses the pattern to match the incoming text you type into Y-Bot, and if it finds a match it prints out the template. Running the bot with the above grammar and enter Hello as a question will show the following response
+
+```
+Loading, please wait...
+No bot root argument set, defaulting to [/Users/keithsterling/Documents/Development/Python/Projects/AIML/program-y/bots/y-bot]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> Hello
+Hi there!
+>>> 
+```
 
 You can build a lot of simple questions and answers with this form, but it becomes unmanageable when you get to very large numbers. You end up repeating yourself and trying to guess every possible combination of a question someone might ask.
 
