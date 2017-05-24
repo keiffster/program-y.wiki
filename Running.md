@@ -3,11 +3,20 @@ The Console client is found in the Python module programy.clients.console. This 
 
     python3 ./programy/clients/console.py
 
-The client however needs a numbmer of command line optionsto provide paths to configuration files. These are:-
+The client however needs a numbmer of command line options to provide paths to configuration files. These are:-
 
+* --bot_root. Root folder for all bot configuration data
 * --config [path to configuration file]. Specifies the configuration file to use to run the client. See [Configuration](./Configuration) for more details of configuration settings
-* --cformat [yaml|json|xml]. Optional, specifies the format of the config file. If not specified programy will use file extension to work out the format
+* --cformat [yaml|json|xml]. Optional specifies the format of the config file. If not specified programy will use file extension to work out the format
 * --logging [path to logging configuration file]. Path to logging configuration file
+* --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration and all grammars and then exit.
+
+        self.parser.add_argument('--bot_root', dest='bot_root', help='root folder for all bot configuration data')
+        self.parser.add_argument('--config', dest='config', help='configuration file location')
+        self.parser.add_argument('--cformat', dest='cformat', help='configuration file format (yaml|json|ini)')
+        self.parser.add_argument('--logging', dest='logging', help='logging configuration file')
+        self.parser.add_argument('--noloop', dest='noloop', action='store_true', help='do not enter conversation loop')
+
 
 A typical startup script or command line therefore looks something like
 
