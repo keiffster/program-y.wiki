@@ -9,7 +9,7 @@
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Tags](./Pattern-Tags)
-  * [Template Tags](.Template-Tags)
+  * [Template Tags](./Template-Tags)
   * [New Tags](./New-Tags-Proposal)
 * Clients
   * [Console](./Console-Client)
