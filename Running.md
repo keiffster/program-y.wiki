@@ -11,13 +11,6 @@ The client however needs a numbmer of command line options to provide paths to c
 * --logging [path to logging configuration file]. Path to logging configuration file
 * --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration and all grammars and then exit.
 
-        self.parser.add_argument('--bot_root', dest='bot_root', help='root folder for all bot configuration data')
-        self.parser.add_argument('--config', dest='config', help='configuration file location')
-        self.parser.add_argument('--cformat', dest='cformat', help='configuration file format (yaml|json|ini)')
-        self.parser.add_argument('--logging', dest='logging', help='logging configuration file')
-        self.parser.add_argument('--noloop', dest='noloop', action='store_true', help='do not enter conversation loop')
-
-
 A typical startup script or command line therefore looks something like
 
     python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
