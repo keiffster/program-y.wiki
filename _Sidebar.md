@@ -2,6 +2,7 @@
   * [Installation](./Installation)
   * [Running](./Running)
   * [Configuration](./Configuration)
+  * [Available Bots](/Available-Bots)
   * Building It Yourself
   * Contributing
   * [Roadmap](./Roadmap)
