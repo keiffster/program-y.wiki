@@ -2,6 +2,7 @@
   * [Installation](./Installation)
   * [Running](./Running)
   * [Configuration](./Configuration)
+  * [The Brain Tree](./The-Brain-Tree)
   * [Available Bots](./Available-Bots)
   * Building It Yourself
   * Contributing
