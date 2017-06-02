@@ -1,9 +1,7 @@
 # Running the Console Client
-The Console client is found in the Python module programy.clients.console. This takes a number of command line options. The most basic way to run the client is therefore use the following  command from within /src folder:-
+The Console client is found in the Python module programy.clients.console. This takes a number of command line options. 
 
-    python3 ./programy/clients/console.py
-
-The client however needs a numbmer of command line options to provide paths to configuration files. These are:-
+The client needs a numbmer of command line options to provide paths to configuration files. These are:-
 
 * --bot_root. Root folder for all bot configuration data
 * --config [path to configuration file]. Specifies the configuration file to use to run the client. See [Configuration](./Configuration) for more details of configuration settings
@@ -11,11 +9,11 @@ The client however needs a numbmer of command line options to provide paths to c
 * --logging [path to logging configuration file]. Path to logging configuration file
 * --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration and all grammars and then exit.
 
-A typical startup script or command line therefore looks something like
+A typical startup script or command line, therefore looks something like
 
     python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
 
-You will also need to ensure that you have set the PYTHONPATH. The following example is for running a console app from the root of one of the bot folders.
+You will also need to ensure that you have set the PYTHONPATH correctly. The following example is for running a console app from the root of one of the bot folders.
 
     export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:. 
 
