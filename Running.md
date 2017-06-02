@@ -15,6 +15,15 @@ A typical startup script or command line therefore looks something like
 
     python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
 
+You will also need to ensure that you have set the PYTHONPATH. The following example is for running a console app from the root of one of the bot folders.
+
+    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:. 
+
+Therefore the easiest way is to use one of the .sh scripts found in the bot folders such as
+
+    /bots/y-bot/y-bot.sh
+    /bots/alice2/alice2.sh
+    /bots/rosie/rosie.sh
 
 ## Other Clients
 There are several other clients you can use to run Program-Y once you are comfortable in getting started with the Console client, this include 
