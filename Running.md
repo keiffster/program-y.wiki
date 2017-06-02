@@ -1,3 +1,9 @@
+# Before Running
+
+Make sure you have all of the required Python dependencies installed. This is done using python3-pip and the requirements.txt file
+
+    python3-pip -r requirements.txt
+
 # Running the Console Client
 The Console client is found in the Python module programy.clients.console. This takes a number of command line options. 
 
