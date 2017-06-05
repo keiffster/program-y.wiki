@@ -13,7 +13,7 @@
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](./Template-Tags)
   * [New Tags](./New-Tags-Proposal)
-* Clients
+* [Clients](/Clients)
   * [Console](./Console-Client)
   * [Twitter](./Twitter-Client)
   * [XMPP](./XMPP-Client)
