@@ -13,6 +13,7 @@
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](./Template-Tags)
   * [New Tags](./New-Tags-Proposal)
+  * [Debugging Your AIML](./Debugging-Your-AIML)
 * [Clients](./Clients)
   * [Console](./Console-Client)
   * [Twitter](./Twitter-Client)
