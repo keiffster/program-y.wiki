@@ -1,0 +1,3 @@
+So you want develop on Program-Y yourself, that's the beauty of Python, you can start right away. No complicated build scripts, not compile, wait, run, wait, test, wait, fix wait cycles. Get interactive with the go straight away.
+
+The code is covered well with unit tests, approx 82% at the moment and growing. IN this page, I'll show you the pull, code, test, commit cycle that will get you up and running in no time
