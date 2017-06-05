@@ -28,3 +28,11 @@ Use a derivative of the following script
     TWITTER_ACCESS_TOKEN = xxxxxxxxxxxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     TWITTER_ACCESS_TOKEN_SECRET = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
+# Twitter Permissions
+
+```
+What type of access does your application need?
+Read only
+Read and Write << default
+Read, Write and Access direct messages << needed!
+```
