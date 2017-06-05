@@ -4,8 +4,8 @@
   * [Configuration](./Configuration)
   * [The Brain Tree](./The-Brain-Tree)
   * [Available Bots](./Available-Bots)
-  * Building It Yourself
-  * Contributing
+  * [Building It Yourself](./Build-It-Yourself)
+  * [Contributing](./Contributing)
   * [Roadmap](./Roadmap)
   * [FAQ](./FAQ)
 * [AIML](./AIML)
