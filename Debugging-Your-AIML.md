@@ -6,7 +6,12 @@ The first step in debugging your AIML is to make sure that Program-Y is logging 
 root:
     level: DEBUG
 ```
-Depending on where you have set the logger to write to, Program-Y will generate a huge amount of information as it loads and parses you AIML files
+Depending on where you have set the logger to write to, Program-Y will generate a huge amount of information as it loads and parses you AIML files.
+
+On a Unix environemnt its best to tail this file so that you can watch it as Program_y executes.
+```
+tail -f /tmp/alice2.log
+```
 
 ## Statistics
 When Program-Y has finished loading in writes a number of statistics to the log file to tell you just what it has loaded and what if any errors and duplicates it may have found. The output will look similar to the following, but may differ based on the error and duplicate settings defined below.
@@ -30,7 +35,7 @@ When Program-Y has finished loading in writes a number of statistics to the log 
 2017-06-02 11:32:55,248  root       INFO    Loaded a total of 5677 triples
 ```
 
-# Dump Parse Tree To File
+# Dumping The Parse Tree
 The dump_to_file option in the 'brain' section of the configuration option tells the program to output the entire parse tree once it has been loaded. This will write a text version of the tree showing all the hierachy and all the nodes as they are stored in memory. 
 
 ```
@@ -41,7 +46,7 @@ This option takes the full path of the file in which you want to write the conte
 
 For more details and explanation see [The Brain Tree](./The-Brain-Tree)
 
-# Errors
+# Savings Errors
 As the program parses you AIML, it may come across invalid xml or invalid AIML definitions. As describe above in logging these are output to the log file, however in Debug mode, Program-Y can generate quite a lot of logging. Therefore by setting the 'errors' option of the 'aiml' section of the 'files' section of 'brain' configuration as shown below, Program-Y will write each AIML error to this file along with the filename and the approx line number on the file where the error occurs
 ```
 brain:
@@ -62,7 +67,7 @@ Error, invalid get in [/Users/keithsterling/Documents/Development/Python/Project
 Error, invalid get in [/Users/keithsterling/Documents/Development/Python/Projects/AIML/program-y/bots/alice2/aiml/alice2/triple.aiml] at [line(77), column(76)]
 ```
 
-# Duplicates
+# Saving Duplicates
 One of the most frustrating parts of creating grammars is when you don't get the answer you are expecting. If you are importing grammars from other sources, then it's possible that you can end up with duplicate questions resulting in different answers. Program-Y will create the necessary parse subtree the first time it parses a question, subsequent times the parsing leads to the same end node and a template exists at that node, the new subtree is thrown away and a duplicate warning is raised.  You can capture these duplicates in a single file by setting the 'duplicates' option of the 'aiml' section of the 'files' section of 'brain' configuration as shown below, Program-Y will write each duplicate grammar to this file each time it finds one
 ```
 brain:
