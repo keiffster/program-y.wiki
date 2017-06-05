@@ -1,6 +1,34 @@
 Once you start creating AIML files there are a number of configuration options that will help you when things are not working like you think they should
 
 # Logging
+The first step in debugging your AIML is to make sure that Program-Y is logging in DEBUG mode. This is done by setting the logging level in the logging.yaml configuration file as follows
+```
+root:
+    level: DEBUG
+```
+Depending on where you have set the logger to write to, Program-Y will generate a huge amount of information as it loads and parses you AIML files
+
+## Statistics
+When Program-Y has finished loading in writes a number of statistics to the log file to tell you just what it has loaded and what if any errors and duplicates it may have found. The output will look similar to the following, but may differ based on the error and duplicate settings defined below.
+```
+2017-06-02 11:32:20,133  root       INFO    Total processing time 202.938356.2 secs
+2017-06-02 11:32:20,134  root       INFO    Loaded a total of 204 aiml files with 508932 categories
+2017-06-02 11:32:20,134  root       INFO    Thats approx 1.005231 aiml files per sec
+2017-06-02 11:32:20,134  root       INFO    Saving aiml errors to file [/tmp/alice2_errors.txt]
+2017-06-02 11:32:20,140  root       INFO    Saving aiml duplicates to file [/tmp/alice2_duplicates.txt]
+2017-06-02 11:32:20,255  root       INFO    Found a total of 3300 errors in your grammrs, check out [/tmp/alice2_errors.txt] for details
+2017-06-02 11:32:20,255  root       INFO    Found a total of 74446 duplicate patterns in your grammrs, check out [/tmp/alice2_duplicates.txt] for details
+2017-06-02 11:32:20,255  root       DEBUG   Dumping AIML Graph as tree to [/tmp/alice2_braintree.txt]
+2017-06-02 11:32:55,221  root       INFO    Loaded a total of 140 denormalisations
+2017-06-02 11:32:55,226  root       INFO    Loaded a total of 458 normalisations
+2017-06-02 11:32:55,227  root       INFO    Loaded a total of 15 genderisations
+2017-06-02 11:32:55,228  root       INFO    Loaded a total of 56 persons
+2017-06-02 11:32:55,230  root       INFO    Loaded a total of 9 person2s
+2017-06-02 11:32:55,230  root       INFO    Loaded a total of 78 predicates
+2017-06-02 11:32:55,231  root       INFO    Loaded a total of 5 pronouns
+2017-06-02 11:32:55,232  root       INFO    Loaded a total of 23 properties
+2017-06-02 11:32:55,248  root       INFO    Loaded a total of 5677 triples
+```
 
 # Dump Parse Tree To File
 The dump_to_file option in the 'brain' section of the configuration option tells the program to output the entire parse tree once it has been loaded. This will write a text version of the tree showing all the hierachy and all the nodes as they are stored in memory. 
