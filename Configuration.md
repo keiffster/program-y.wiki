@@ -60,6 +60,11 @@ The first part of the brain configuration specifies some system settings that af
         allow_learn_aiml: true
         allow_learnf_aiml: true
 
+        pattern_nodes: $BOT_ROOT/config/pattern_nodes.conf
+        template_nodes: $BOT_ROOT/config/template_nodes.conf
+
+        dump_to_file: /tmp/braintree.txt
+
 The following describes each setting
 
     supress_warnings: true
@@ -78,9 +83,62 @@ If true the learn tags are evaluated and for the period of a users conversation 
 
 If true the learnf tags are evaluated and new knowledge is written to aiml files. These files will then be loaded during the next execution those making the new knowedge permanent.
 
+    pattern_nodes: $BOT_ROOT/config/pattern_nodes.conf
+
+Specifies the file that is used to load the pattern nodes. If missing the program uses its own internal version of the file. This is only useful if you are developing your own tags. See Developing Your Own Tags for more details
+
+    template_nodes: $BOT_ROOT/config/template_nodes.conf
+
+Specifies the file that is used to load the template nodes. If missing the program uses its own internal version of the file. This is only useful if you are developing your own tags. See Developing Your Own Tags for more details.
+
+    dump_to_file: /tmp/braintree.txt
+
+If this setting is specified then once the AIML grammars have been loaded and parsed and the internal parse tree is created, it will write out a text version of the tree to a file. Useful to debug how the tree has been constructed. This can take several seconds to create, so only use in none production environments. If missing then no file is created.
+
+## Binary File Format
+
+The latest version of the program provides a way to speed up the loading of the brain by first allowing you to save a binary version of the brain to a file, and then load the file instead of parsing the AIML grammars each time on startup. This improves load perfomnace by 4-5 times. The settings for this are
+
+    save_binary: false
+    load_binary: false
+    binary_filename: /tmp/y-bot.brain
+    load_aiml_on_binary_fail: false
+
+The following describes each setting
+
+    save_binary: false
+
+If set to true, writes a binary version of the parse tree ( the brain ) to the file specified in the binary_filename setting.
+
+    load_binary: false
+
+If set to true, loads a binary version of the parse tree ( the brain ) from the file specified in the binary_filename setting.
+
+    binary_filename: /tmp/y-bot.brain
+
+Name of the file to save/load binary version of the parse tree in
+
+    load_aiml_on_binary_fail: false
+
+Additional setting ( defaults to false if missing ), that allows the system to continue if the load of the binary file fails. Instead, the program will revert back to loading all of the AIML grammars from the .aiml files
+
+A typical use of the settings is to first set save to true and load to false
+
+    save_binary: true
+    load_binary: false
+    binary_filename: /tmp/y-bot.brain
+
+This will create a binary brain. Once you have confirmed this is valid and working as expected, flip save to false and load to true
+
+    save_binary: false
+    load_binary: true
+    binary_filename: /tmp/y-bot.brain
+
+All subsequent loads will now use the binary brain, rather than the aiml text files. Don't forget to flip the settings back round if you change any of the grammars.
+
 ## Brain Files
 
-The files section of the brain cofiguration specifies the location of all the various aiml and config files used by the brain. The configuration is either the specification of a directory, file extension to load andwhether to search sub directions, or the specification of a single file.
+The files section of the brain cofiguration specifies the location of all the various aiml and config files used by the brain. The configuration is either the specification of a directory, file extension to load and whether to search sub directions, or the specification of a single file.
 
        files:
             aiml:
