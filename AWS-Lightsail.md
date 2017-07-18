@@ -11,7 +11,7 @@ Install Python3, PIP3
 ```
 
 Install Program-Y From GitHub
-'''
+```
 > mkdir programy
 > cd programy
 > git init .
