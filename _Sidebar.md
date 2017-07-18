@@ -1,5 +1,6 @@
 * [Home](./wiki)
   * [Installation](./Installation)
+    * [Installation of Amazon Lightsail](./Lightsail)
   * [Running](./Running)
   * [Configuration](./Configuration)
   * [The Brain Tree](./The-Brain-Tree)
