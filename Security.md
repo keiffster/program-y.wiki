@@ -115,6 +115,36 @@ class Authoriser(object):
     def authorise(self, userid, role):
         return False
 ```
+A basic implementation of this base class which performs User, Group and ROle based authorisation is as follows
+```
+class BasicUserGroupAuthorisationService(Authoriser):
+
+    def __init__(self, config: BrainSecurityConfiguration):
+        Authoriser.__init__(self, config)
+        self.load_users_and_groups()
+
+    def load_users_and_groups(self):
+
+        self._users = {}
+        self._groups = {}
+
+        if self.configuration.usergroups is not None:
+            loader = UserGroupLoader()
+            self._users, self._groups = loader.load_users_and_groups_from_file(self.configuration.usergroups)
+        else:
+            logging.warning("No user groups defined, authorisation tag will not work!")
+
+    def authorise(self, clientid, role):
+        if clientid not in self._users:
+            raise AuthorisationException("User [%s] unknown to system!"%clientid)
+
+        if clientid in self._users:
+            user = self._users[clientid]
+            return user.has_role(role)
+        else:
+            return False
+
+```
 
 Configuration is defined as
 
