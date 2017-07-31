@@ -70,5 +70,13 @@ class EmailOutOfBandProcessor(OutOfBandProcessor):
     def execute_oob_command(self, bot, clientid):
         logging.info("EmailOutOfBandProcessor: Emailing=%s", self._to)
         return ""
+```
+
+To make this work, you add the following configuration to config.aiml
 
 ```
+    oob:
+      email:
+        classname: programy.utils.oob.email.EmailOutOfBandProcessor
+```
+For more information on configuration settings for Out of Band processing, see [Out of Bands Configuration]()
