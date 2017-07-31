@@ -1,6 +1,2 @@
-Security
-
-Authentication
-
-Authorisation
+Brain Service Configuration
 
