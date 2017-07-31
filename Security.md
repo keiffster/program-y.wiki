@@ -3,6 +3,9 @@
 Program-Y provides 2 key elements of security
 
 ## Authentication
+
+Authentication takes place directly within brain within the core code. Each time a user asks a question, the method ask_question() is called. One of its parameters is 'clientid' which is the id associated with the user asking the question. For clients like console this is always 'console' but for more online clients such as webchat, xmpp or twitter, its up to the developer to decide which id to use and how to make sure clientid is set appropriately ( more on this to follow )
+ 
 ```
     def ask_question(self, bot, clientid, sentence) -> str:
 
@@ -13,7 +16,7 @@ Program-Y provides 2 key elements of security
 
 ```
 
-The base class is defined as 
+The authentication service is defined in a dynamically loaded class, the base class of which is defined as follows 
 
 ```
 class Authenticator(object):
@@ -71,18 +74,22 @@ class ClientIdAuthenticationService(Authenticator):
 
 ```
 
-Configuration is defined as
+The configuration to enable this capability is held within brain seection of config.yaml, within the security sub section as follows
 
 ```
+brain:
     security:
         authentication:
             classname: programy.utils.security.authenticate.clientidauth.ClientIdAuthenticationService
             denied_srai: AUTHENTICATION_FAILED
 ```
 
+* classname. Defines the full python path of the class to loaded which implements the base class 'Authenticator'
+* denied_srai. If authentication fails, then the interpreter excutes the grammar defined in this setting as an SRAI operation. Your aiml files should contain this as a category pattern with appropraite text showing access denied.
+
 ## Authorisation
 
-* User. A user is a single entity. A user can both be assigned specific roles and inherity roles through inclusion in one or more groups
+* User. A user is a single entity. A user can both be assigned specific roles and inherited roles through inclusion in one or more groups
 * Group. A collection of users that has one of more associated roles.
 * Role. A string definition of an activity that a user of group can perform.
 
