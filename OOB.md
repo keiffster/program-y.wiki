@@ -1,3 +1,4 @@
+Out of band processing is a combination of a dynamically loaded class and associated configuration. For each OOB node that you want to use you need to develop and associated Python class. The base class to subclass and build on is defined as the following
 
 ```
 import xml.etree.ElementTree as ET
