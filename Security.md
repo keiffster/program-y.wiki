@@ -155,3 +155,25 @@ Configuration is defined as
             denied_srai: AUTHORISATION_FAILED
             usergroups: $BOT_ROOT/config/roles.yaml
 ```
+
+Format of the roles file is as follows
+
+```
+users:
+  console:
+    roles:
+      user
+    groups:
+      sysadmin
+
+groups:
+  sysadmin:
+    roles:
+      root, admin, system
+    groups:
+      user
+
+  user:
+    roles:
+      ask
+```
