@@ -79,4 +79,4 @@ To make this work, you add the following configuration to config.aiml
       email:
         classname: programy.utils.oob.email.EmailOutOfBandProcessor
 ```
-For more information on configuration settings for Out of Band processing, see [Out of Bands Configuration]()
+For more information on configuration settings for Out of Band processing, see [Out of Bands Configuration](./Config_Brain_OOB)
