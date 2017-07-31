@@ -76,7 +76,7 @@ Configuration is defined as
 ```
     security:
         authentication:
-            classname: programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService
+            classname: programy.utils.security.authenticate.clientidauth.ClientIdAuthenticationService
             denied_srai: AUTHENTICATION_FAILED
 ```
 
