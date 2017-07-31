@@ -2,6 +2,8 @@
   * [Installation](./Installation)
     * [AWS Lightsail](./Lightsail)
   * [Running](./Running)
+  * [Security](./Security)
+  * [Out of Band](./OOB)
   * [Configuration](./Configuration)
     * [Bot](./Config_Bot)
       * [Spelling](./Config_Bot_Spelling)
