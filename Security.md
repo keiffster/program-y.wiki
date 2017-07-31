@@ -89,20 +89,11 @@ brain:
 
 ## Authorisation
 
+Authorisation is currently implemented via basic User, Group and Role model, defined as 
+
 * User. A user is a single entity. A user can both be assigned specific roles and inherited roles through inclusion in one or more groups
 * Group. A collection of users that has one of more associated roles.
 * Role. A string definition of an activity that a user of group can perform.
-
-```
-	<category>
-		<pattern>ALLOW ACCESS</pattern>
-		<template>
-		    <authorise role="root">
-				Access Allowed
-			</authorise>
-		</template>
-	</category>
-```
 
 The base class for all authorisation is defined as
 
@@ -122,7 +113,9 @@ class Authoriser(object):
     def authorise(self, userid, role):
         return False
 ```
+
 A basic implementation of this base class which performs User, Group and ROle based authorisation is as follows
+
 ```
 class BasicUserGroupAuthorisationService(Authoriser):
 
@@ -184,3 +177,17 @@ groups:
     roles:
       ask
 ```
+
+To wrap an AIML grammar in authorisation, wrap the template in an 'authorise' tag, an example of which is shown below. Here if 'ALLOW ACCESS' is asked and the user does not have the 'root' role associated with them then grammar defined in denied_srai.
+
+```
+	<category>
+		<pattern>ALLOW ACCESS</pattern>
+		<template>
+		    <authorise role="root">
+				Access Allowed
+			</authorise>
+		</template>
+	</category>
+```
+
