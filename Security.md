@@ -43,6 +43,10 @@ Configuration is defined as
 
 ## Authorisation
 
+* User. A user is a single entity. A user can both be assigned specific roles and inherity roles through inclusion in one or more groups
+* Group. A collection of users that has one of more associated roles.
+* Role. A string definition of an activity that a user of group can perform.
+
 ```
 	<category>
 		<pattern>ALLOW ACCESS</pattern>
