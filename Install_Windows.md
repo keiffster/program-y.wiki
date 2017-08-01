@@ -6,7 +6,7 @@ Install Git
 
 Setup Git Local Repo
 
-Connext Repo to Remote Repo
+Connect Repo to Remote Repo
 
 Clone sourcecode from GitHub
 
