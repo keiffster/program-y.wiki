@@ -24,4 +24,4 @@ Install Python 3 Requirements
 pip3 install -r requirements.txt --user
 ```
 
-Next: Running on AWS Lightsail
+**Next:** [Running on AWS Lightsail](./Running_Lightsil)
