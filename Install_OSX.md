@@ -39,3 +39,5 @@ Whichever option you choose, you end up with Program-Y installed on your file sy
 * /bots - Contains a number of bots, all of which can be loaded by using the supplied scripts. To start check out Ybot which is the one I personally maintain and use to build extensions and grammars
 * /docs - Github HTML root page, I doubt you'll ever need to work about this
 * /src - The source code and unit tests for Program-Y
+
+**Next:** [Running Program-Y on OSX](./Running_Posix)
