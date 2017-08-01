@@ -1,5 +1,16 @@
 # Brain Security Configuration
 
+```
+   security:
+        authentication:
+            classname: programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService
+            denied_srai: AUTHENTICATION_FAILED
+        authorisation:
+            classname: programy.utils.security.authorise.usergroupsauthorisor.BasicUserGroupAuthorisationService
+            denied_srai: AUTHORISATION_FAILED
+            usergroups: $BOT_ROOT/config/roles.yaml
+```
+
 <table>
   <tr>
     <th>Name</th>
