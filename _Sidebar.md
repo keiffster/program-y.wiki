@@ -1,5 +1,8 @@
 * [Home](./wiki)
   * [Installation](./Installation)
+    * [OSX](./Install_OSX)
+    * [Linux](./Install_Linux)
+    * [Windows](./Install_Windows)
     * [AWS Lightsail](./Lightsail)
   * [Running](./Running)
     * [OSX](./Running_Posix)
