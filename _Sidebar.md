@@ -26,6 +26,7 @@
       * [Web Chat](./Config_Clients_WebChat)
       * [Twitter](./Config_Clients_Twitter)
       * [XMPP](./Config_Clients_XMPP)
+        * [Google Hangouts]()
       * Facebook
     * [Logging](./Config_Logging)
   * [Security](./Security)
