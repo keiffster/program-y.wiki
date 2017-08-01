@@ -22,6 +22,7 @@
       * [Twitter](./Config_Clients_Twitter)
       * [XMPP](./Config_Clients_XMPP)
       * Facebook
+    * [Logging](./Config_Logging)
   * [The Brain Tree](./The-Brain-Tree)
   * [Available Bots](./Available-Bots)
   * [Building It Yourself](./Build-It-Yourself)
