@@ -8,6 +8,8 @@ Setup Git Local Repo
 
 Connect Repo to Remote Repo
 
-Clone sourcecode from GitHub
+Clone source code from GitHub
 
 Install Python Dependencies
+
+**Next:** [Running Windows Client](./Running_Windows)
