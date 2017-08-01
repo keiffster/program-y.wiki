@@ -1,5 +1,12 @@
 # Web Chat Client Configuration
 
+```
+webchat:
+  host: 0.0.0.0
+  port: 5000
+  debug: false
+```
+
 <table>
   <tr>
     <th>Name</th>
