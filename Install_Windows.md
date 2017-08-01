@@ -1,0 +1,13 @@
+# Installation Instructions
+
+Install Python 3
+
+Install Git
+
+Setup Git Local Repo
+
+Connext Repo to Remote Repo
+
+Clone sourcecode from GitHub
+
+Install Python Dependencies
