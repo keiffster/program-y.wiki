@@ -1,3 +1,4 @@
+  * [Reporting an Issue](./Reporting-An-Issue) 
   * [Installation](./Installation)
     * [OSX](./Install_OSX)
     * [Linux](./Install_Linux)
