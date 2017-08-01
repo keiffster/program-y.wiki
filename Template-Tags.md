@@ -1,64 +1,53 @@
 # Currently Supported
 
-Tag | Syntax | Description
---- | --- | ---
-random |  |
-condition |  |
-srai |  |
-sraix |  |
-get |  |
-set |  |
-map |  |
-bot |  |
-date |  |
-interval |  |
-think |  |
-normalize |  |
-denormalize |  |
-person |  |
-person2 |  |
-gender |  |
-system |  |
-star |  |
-that |  |
-thatstar |  |
-topicstar |  |
-input |  |
-request |  |
-response |  |
-learn |  |
-learnf |  |
-sr |  |
-id |  |
-vocabulary |  |
-program |  |
-implode |  |
-explode |  |
-formal |  |
-lowercase |  |
-uppercase |  |
-sentence |  |
-eval |  |
-size |  |
-oob |  |
-first |  |
-rest |  |
+<table>
+  <tr>
+    <th>Tag</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 
 # ProgramY Extensions
 
-Tag | Syntax | Description
---- | --- | ---
-extension | | 
-log | |
+<table>
+  <tr>
+    <th>Tag</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 
 # Not Currently Implemented
 
-Tag | Syntax | Description
---- | --- | ---
-addtriple | | 
-deletetriple | | 
-select | | 
-uniq | | 
-resetlearnf | | 
-resetlearn | | 
-search | | 
+<table>
+  <tr>
+    <th>Tag</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Version</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
