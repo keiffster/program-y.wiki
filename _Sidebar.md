@@ -3,7 +3,7 @@
     * [OSX](./Install_OSX)
     * [Linux](./Install_Linux)
     * [Windows](./Install_Windows)
-    * [AWS Lightsail](./Lightsail)
+    * [AWS Lightsail](./AWS-Lightsail)
   * [Running](./Running)
     * [OSX](./Running_Posix)
     * [Linux](./Running_Posix)
