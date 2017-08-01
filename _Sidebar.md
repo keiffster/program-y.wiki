@@ -1,4 +1,3 @@
-* [Home](./wiki)
   * [Installation](./Installation)
     * [OSX](./Install_OSX)
     * [Linux](./Install_Linux)
