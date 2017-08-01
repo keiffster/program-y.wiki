@@ -9,8 +9,6 @@
     * [Linux](./Running_Posix)
       * [AWS Lightsail](./Running_Lightsil)
     * [Windows](./Running_Windows)
-  * [Security](./Security)
-  * [Out of Band](./OOB)
   * [Configuration](./Configuration)
     * [Bot](./Config_Bot)
       * [Spelling](./Config_Bot_Spelling)
@@ -30,6 +28,8 @@
       * [XMPP](./Config_Clients_XMPP)
       * Facebook
     * [Logging](./Config_Logging)
+  * [Security](./Security)
+  * [Out of Band](./OOB)
   * [The Brain Tree](./The-Brain-Tree)
   * [Available Bots](./Available-Bots)
   * [Building It Yourself](./Build-It-Yourself)
