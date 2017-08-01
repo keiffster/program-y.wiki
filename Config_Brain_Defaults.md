@@ -1,5 +1,13 @@
 # Brain Configuration Defaults
 
+```
+    defaults:
+      default-get: unknown
+      default-property: unknown
+      default-map: unknown
+      learn-filename: y-bot-learnf.aiml
+```
+
 <table>
   <tr>
     <th>Name</th>
