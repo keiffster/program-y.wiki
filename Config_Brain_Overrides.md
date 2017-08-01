@@ -1,5 +1,12 @@
 # Brain Configuration Overrides
 
+```
+    overrides:
+      allow_system_aiml: true
+      allow_learn_aiml: true
+      allow_learnf_aiml: true
+```
+
 <table>
   <tr>
     <th>Name</th>
