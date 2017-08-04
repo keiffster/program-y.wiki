@@ -1,20 +1,10 @@
 # Bot Configuration Overrides
 
-```
-bot:
-    license_keys: $BOT_ROOT/config/license.keys
-    prompt: >>>
-    initial_question: Hi, how can I help you today?
-    default_response: Sorry, I don't have an answer for that!
-    empty_string_srai: YEMPTY
-    exit_response: So long, and thanks for the fish!
-    override_predicates: true
-    max_question_recursion: 1000
-    max_question_timeout: 60
-    max_search_depth: 100
-    max_search_timeout: 60
-```
+Bot configuration consists of a number of options which control the overall behaviour of the chat bot, it is made up of core settings and also the following sub sections
 
+* [Spelling](./Config_Bot_Spelling)
+
+## Core Settings
 <table>
   <tr>
     <th>Name</th>
@@ -92,3 +82,19 @@ bot:
   </tr>
 
 </table>
+
+## Example Configuration Section
+```
+bot:
+    license_keys: $BOT_ROOT/config/license.keys
+    prompt: >>>
+    initial_question: Hi, how can I help you today?
+    default_response: Sorry, I don't have an answer for that!
+    empty_string_srai: YEMPTY
+    exit_response: So long, and thanks for the fish!
+    override_predicates: true
+    max_question_recursion: 1000
+    max_question_timeout: 60
+    max_search_depth: 100
+    max_search_timeout: 60
+```
