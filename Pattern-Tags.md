@@ -27,12 +27,62 @@ iset = programy.parser.pattern.nodes.iset.PatternISetNode
     <th>Version</th>
   </tr>
   <tr>
-    <td></td>
+    <td>word</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-</table>
+  <tr>
+    <td>priority</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>oneormore</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>topic</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>that</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>template</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>zeroormore</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>set</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>bot</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+ </table>
 
 
 # Program-Y Extension Tags
@@ -47,7 +97,7 @@ Program-Y comes with its own set of additional tags which are not part of the of
     <th>Version</th>
   </tr>
   <tr>
-    <td></td>
+    <td>iset</td>
     <td></td>
     <td></td>
     <td></td>
