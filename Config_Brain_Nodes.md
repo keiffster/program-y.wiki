@@ -14,7 +14,13 @@ Brain Configuration Node Definitions
     <th>Default</th>
   </tr>
   <tr>
+    <td>pattern_nodes</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>template_nodes</td>
     <td></td>
     <td></td>
     <td></td>
