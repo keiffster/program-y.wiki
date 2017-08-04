@@ -15,7 +15,19 @@ webchat:
     <th>Default</th>
   </tr>
   <tr>
+    <td>host</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>port</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>debug</td>
     <td></td>
     <td></td>
     <td></td>
