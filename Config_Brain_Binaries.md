@@ -17,7 +17,31 @@
     <th>Default</th>
   </tr>
   <tr>
+    <td>save_binary</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>load_binary</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>binary_filename</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>load_aiml_on_binary_fail</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>dump_to_file</td>
     <td></td>
     <td></td>
     <td></td>
