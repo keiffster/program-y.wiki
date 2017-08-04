@@ -16,7 +16,25 @@
     <th>Default</th>
   </tr>
   <tr>
+    <td>default-get</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>default-property</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>default-map</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>learn-filename</td>
     <td></td>
     <td></td>
     <td></td>
