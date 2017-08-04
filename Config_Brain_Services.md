@@ -1,6 +1,7 @@
 # Brain Service Configuration
 
 ```
+  brain:
     services:
         REST:
             classname: programy.utils.services.rest.GenericRESTService
@@ -24,7 +25,25 @@
     <th>Default</th>
   </tr>
   <tr>
+    <td>classname</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>method</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>host</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>url</td>
     <td></td>
     <td></td>
     <td></td>
