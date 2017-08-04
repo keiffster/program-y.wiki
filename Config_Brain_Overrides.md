@@ -1,6 +1,7 @@
 # Brain Configuration Overrides
 
 ```
+  brain:
     overrides:
       allow_system_aiml: true
       allow_learn_aiml: true
@@ -15,7 +16,19 @@
     <th>Default</th>
   </tr>
   <tr>
+    <td>allow_system_aiml</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>allow_learn_aiml</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>allow_learnf_aiml</td>
     <td></td>
     <td></td>
     <td></td>
