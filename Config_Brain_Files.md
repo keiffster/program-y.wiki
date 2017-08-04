@@ -29,6 +29,7 @@
         postprocessors: $BOT_ROOT/config/postprocessors.conf
 ```
 
+## AIML Files
 <table>
   <tr>
     <th>Name</th>
@@ -37,7 +38,173 @@
     <th>Default</th>
   </tr>
   <tr>
+    <td>files</td>
     <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>extension</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>directories</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>errors</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>duplicates</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+## Set Files
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>files</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>extension</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>directories</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+## Map Files
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>files</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>extension</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>directories</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+## Substitution Files
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>denormal</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>normal</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>gender</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>person</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>person2</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>predicates</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>pronouns</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>properties</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>triples</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+## Processor Files
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>preprocessors</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>postprocessors</td>
     <td></td>
     <td></td>
     <td></td>
