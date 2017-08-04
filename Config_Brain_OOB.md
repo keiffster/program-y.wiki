@@ -38,7 +38,7 @@
     <th>Default</th>
   </tr>
   <tr>
-    <td></td>
+    <td>classname</td>
     <td></td>
     <td></td>
     <td></td>
