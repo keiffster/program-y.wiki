@@ -30,6 +30,7 @@
 ```
 
 ## AIML Files
+There are 2 variants of this config, the first loads all aiml files found in the directory specified in the 'files' attribute, and optionally all files containted in all sub directories if 'directories' is true
 <table>
   <tr>
     <th>Name</th>
@@ -39,33 +40,61 @@
   </tr>
   <tr>
     <td>files</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Directory containing aiml files to load</td>
+    <td>/user/data/aiml</td>
+    <td>.</td>
   </tr>
   <tr>
     <td>extension</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Extension of files to load</td>
+    <td>aiml</td>
+    <td>aiml</td>
   </tr>
   <tr>
     <td>directories</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Recursively search and load all aiml files in sub folders of the main folder specified in 'directories'</td>
+    <td>true</td>
+    <td>true</td>
   </tr>
   <tr>
     <td>errors</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Path to a file to write all errors as they are found</td>
+    <td>/usr/data/errors.txt</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>duplicates</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Path to a file to write all duplicates as they are found</td>
+    <td>/usr/data/errors.txt</td>
+    <td>None</td>
+  </tr>
+</table>
+
+The alternative is to load a single aiml file by using the 'file' attribute ( note the missing 's' ). In this case directories and extension are ignored and the 'file' attribute must refer to a valid aiml file
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>file</td>
+    <td>Full path to a single aiml file to load</td>
+    <td>/usr/data/aiml/animal.aiml</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>errors</td>
+    <td>Path to a file to write all errors as they are found</td>
+    <td>/usr/data/errors.txt</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>duplicates</td>
+    <td>Path to a file to write all duplicates as they are found</td>
+    <td>/usr/data/errors.txt</td>
+    <td>None</td>
   </tr>
 </table>
 
