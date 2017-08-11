@@ -44,6 +44,37 @@ AIML2 introduces a number of tags that support the creation, deletion and queryi
 * uniq
 * get
 
+### Loading Data
+As described above Program-Y uses the triples file
+```
+brain:
+    files:
+        triples: $BOT_ROOT/config/triples.txt
+```
+
+### Creating Data
+```
+<addtriple>
+  <subj></subj><pred></pred><obj></obj>
+</addtriple>
+```
+
+### Deleting Data
+```
+<deletetriple>
+  <subj></subj><pred></pred><obj></obj>
+</deletetriple>
+```
+
+### Querying Data
+```
+<select>
+    <vars>?x ?y .... </vars>
+    <q><subj></subj><pred></pred><obj></obj></q>
+    <notq><subj></subj><pred></pred><obj></obj></notq>
+</select>
+```
+
 ## Sources of RDF Data
 There are lots of sources of RDF data on the web, the following are a few links that I have found. The data is in many different raw formats, but the intention is to provide a suite of tools to convert them into subject:predicate:object file format to load into Program-Y
 
