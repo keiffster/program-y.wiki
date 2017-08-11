@@ -15,6 +15,21 @@ Predicate ( or Property )
 Object
 
 # AIML Triples File
+AIML allows the user to store RDF data in the form of triples. Triple is a single line of text, containing the Subject, Predicate and Object seperated by colon ':'. e.g
+```
+AIRPLANE:hasPurpose:to transport us through the air
+AIRPLANE:hasSize:9
+AIRPLANE:hasSpeed:12
+AIRPLANE:hasSyllables:1
+AIRPLANE:isa:Aircraft
+AIRPLANE:isa:Transportation
+AIRPLANE:lifeArea:Physical
+```
+In this example, we see the RDF definition of an airplane, which has a number of properties (predicates), each of which has a value (object)
+
+In this format, we can create a body of knowledge about any entity for which we can identify a range of properties and their values
+
+See config\triples.txt for many more examples of the format and content of the data
 
 # AIML RDF Tags
 addtriple
