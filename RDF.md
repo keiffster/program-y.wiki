@@ -71,9 +71,7 @@ brain:
 Simple Query
 ```
 <select>
-    <vars>?x ?y .... </vars>
     <q><subj></subj><pred></pred><obj></obj></q>
-    <notq><subj></subj><pred></pred><obj></obj></notq>
 </select>
 ```
 
