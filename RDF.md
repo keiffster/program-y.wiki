@@ -36,10 +36,11 @@ In this format, we can create a body of knowledge about any entity for which we 
 See config\triples.txt for many more examples of the format and content of the data
 
 # AIML RDF Tags
-addtriple
-deletetriple
-select
-tuple
-uniq
-get
+AIML2 introduces a number of tags that support the creation, deletion and querying of RDF data
+* addtriple
+* deletetriple
+* select
+* tuple
+* uniq
+* get
 
