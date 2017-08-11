@@ -6,6 +6,21 @@ AIML implements RDF support in the form of triples, and Alice2 shops with a file
 
 This section of the Wiki is initially my notes on trying to decypher how it works, and also once implemented how you can make use of it.
 
-## Rant
+### Rant
 PandoraBots have not done anyone any favours, the AIML 2.0 spec is little more than a suggestion, and AIML 2.0 onwards has fragmented with Pandora bots implementing a wide range of tags with little or no thought to the guidance and stewardship of AIML.....
+
+# What is RDF
+Subject
+Predicate ( or Property )
+Object
+
+# AIML Triples File
+
+# AIML RDF Tags
+addtriple
+deletetriple
+select
+tuple
+uniq
+get
 
