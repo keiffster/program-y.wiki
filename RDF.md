@@ -67,12 +67,47 @@ brain:
 ```
 
 ### Querying Data
+
+Simple Query
 ```
 <select>
     <vars>?x ?y .... </vars>
     <q><subj></subj><pred></pred><obj></obj></q>
     <notq><subj></subj><pred></pred><obj></obj></notq>
 </select>
+```
+
+Simple Query with Vars
+```
+<select>
+    <vars>?x ?y .... </vars>
+    <q><subj></subj><pred></pred><obj></obj></q>
+</select>
+```
+
+Complex Queries
+```
+<select>
+    <vars>?x ?y .... </vars>
+    <q><subj></subj><pred></pred><obj></obj></q>
+    <notq><subj></subj><pred></pred><obj></obj></notq>
+</select>
+```
+
+Fetching Data
+```
+<set var="tuples>
+    <select>
+        <vars>?x ?y .... </vars>
+        <q><subj></subj><pred></pred><obj></obj></q>
+    </select>
+</set>
+
+<get var="?x">
+    <tuple>
+        <first><get var="tuples" /></first>
+    </tuple>
+</get>
 ```
 
 ## Sources of RDF Data
