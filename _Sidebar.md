@@ -1,3 +1,4 @@
+* [Home](./Home)
 * [Reporting an Issue](./Reporting-An-Issue) 
 * [Installation](./Installation)
   * [OSX](./Install_OSX)
