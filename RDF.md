@@ -10,9 +10,13 @@ This section of the Wiki is initially my notes on trying to decypher how it work
 PandoraBots have not done anyone any favours, the AIML 2.0 spec is little more than a suggestion, and AIML 2.0 onwards has fragmented with Pandora bots implementing a wide range of tags with little or no thought to the guidance and stewardship of AIML.....
 
 # What is RDF
-Subject
-Predicate ( or Property )
-Object
+Resource Descriptor Framework or RDF is a W3C standard for representing information on the web. For details of the spec see [RDF Concepts And Abstract Syntax](https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/)
+
+An RDF entity consists of 3 elements, usually referred to as a Triple. Each triple represents a statement of a relationship between the things denoted by the nodes that it links. Each triple has three parts:
+
+* a subject,
+* an object, and
+* a predicate (also called a property) that denotes a relationship.
 
 # AIML Triples File
 AIML allows the user to store RDF data in the form of triples. Triple is a single line of text, containing the Subject, Predicate and Object seperated by colon ':'. e.g
