@@ -9,7 +9,7 @@ This section of the Wiki is initially my notes on trying to decypher how it work
 ### Rant
 PandoraBots have not done anyone any favours, the AIML 2.0 spec is little more than a suggestion, and AIML 2.0 onwards has fragmented with Pandora bots implementing a wide range of tags with little or no thought to the guidance and stewardship of AIML.....
 
-# What is RDF
+## What is RDF
 Resource Descriptor Framework or RDF is a W3C standard for representing information on the web. For details of the spec see [RDF Concepts And Abstract Syntax](https://www.w3.org/TR/2004/REC-rdf-concepts-20040210/)
 
 An RDF entity consists of 3 elements, usually referred to as a Triple. Each triple represents a statement of a relationship between the things denoted by the nodes that it links. Each triple has three parts:
@@ -18,7 +18,7 @@ An RDF entity consists of 3 elements, usually referred to as a Triple. Each trip
 * an object, and
 * a predicate (also called a property) that denotes a relationship.
 
-# AIML Triples File
+## AIML Triples File
 AIML allows the user to store RDF data in the form of triples. Triple is a single line of text, containing the Subject, Predicate and Object seperated by colon ':'. e.g
 ```
 AIRPLANE:hasPurpose:to transport us through the air
@@ -35,7 +35,7 @@ In this format, we can create a body of knowledge about any entity for which we 
 
 See config\triples.txt for many more examples of the format and content of the data
 
-# AIML RDF Tags
+## AIML RDF Tags
 AIML2 introduces a number of tags that support the creation, deletion and querying of RDF data
 * addtriple
 * deletetriple
@@ -44,3 +44,11 @@ AIML2 introduces a number of tags that support the creation, deletion and queryi
 * uniq
 * get
 
+## Sources of RDF Data
+There are lots of sources of RDF data on the web, the following are a few links that I have found. The data is in many different raw formats, but the intention is to provide a suite of tools to convert them into subject:predicate:object file format to load into Program-Y
+
+* [DataSetRDFDumps](https://www.w3.org/wiki/DataSetRDFDumps)
+* [RDFDATA.org](http://www.rdfdata.org/)
+* [Mozilla RDF Sources](https://www-archive.mozilla.org/docs/ora-oss2000/chatzilla/rdfds.html)
+
+Most of these are index pages which references lots of different rdf files of data.
