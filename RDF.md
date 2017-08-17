@@ -94,6 +94,23 @@ Complex Queries
 ```
 
 Fetching Data
+
+The <tuple> is always an child of the <get> tag
+
+```
+<get var="?x">
+    <tuple>
+        <first><get var="tuples" /></first>
+    </tuple>
+</get>
+```
+
+If this instance, the 'vars' attribute of get defines which variables to return from elements of the tuple list
+
+The <tuple> tag then tells the parser to conver the value of the text data from a json/pickle encoding of the array of objects returned into an actual array
+
+The encoding to json/pickle is done in the <select> tag, which takes the array of objects found in the search and converts them to either a json representation or a binary version via pickle
+
 ```
 <set var="tuples>
     <select>
@@ -101,13 +118,8 @@ Fetching Data
         <q><subj></subj><pred></pred><obj></obj></q>
     </select>
 </set>
-
-<get var="?x">
-    <tuple>
-        <first><get var="tuples" /></first>
-    </tuple>
-</get>
 ```
+
 
 ## Sources of RDF Data
 There are lots of sources of RDF data on the web, the following are a few links that I have found. The data is in many different raw formats, but the intention is to provide a suite of tools to convert them into subject:predicate:object file format to load into Program-Y
