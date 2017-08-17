@@ -37,16 +37,17 @@ In this format, we can create a body of knowledge about any entity for which we 
 See config\triples.txt for many more examples of the format and content of the data
 
 ## AIML RDF Tags
-AIML2 introduces a number of tags that support the creation, deletion and querying of RDF data
+AIML2 introduces a number of tags that support the creation, deletion, and querying of RDF data
 * addtriple
 * deletetriple
 * select
-* tuple
 * uniq
-* get
+As well as modifying the get tag to handle the data, RDF support also seems to have introduced 2 new tags to handle list processing
+* first
+* rest
 
 ### Loading Data
-As described above Program-Y uses the triples file
+As described above AIML 2 and therefore Program-Y uses the triples file define in the config as follows
 ```
 brain:
     files:
@@ -54,37 +55,76 @@ brain:
 ```
 
 ### Creating Data
+In addition to loading data at startup you can dynamically create new triples during program eexeuction with the add triple tag
 ```
 <addtriple>
-  <subj></subj><pred></pred><obj></obj>
+  <subj>Subject</subj><pred>Predicate</pred><obj>Object</obj>
 </addtriple>
+
+eg.
+<addtriple>
+  <subj>cow</subj><pred>sound</pred><obj>moo</obj>
+</addtriple>
+<addtriple>
+  <subj>dog</subj><pred>sound</pred><obj>woof</obj>
+</addtriple>
+
 ```
+Warning, this data is not persistent and will be list when the program exits
 
 ### Deleting Data
+You can delete any RDF triple stored in memory with the deletetriple tag. This can delete not just those added with addtriple, but also those loaded through the triples file.
 ```
 <deletetriple>
   <subj></subj><pred></pred><obj></obj>
 </deletetriple>
 ```
+If specify all three element it will delete that specific triple only if all three elements match
+If specify only subject and predicate then it will still delete that single triple, but regardless of the value of the object
+If you specify just the subject then all triples for that subject will be deleted
 
 ### Querying Data
 
-Simple Query
+#### Simple Query
+The simplest form of query is define the values of all three elements of the RDF triple; subject, predicate and object.
 ```
 <select>
     <q><subj></subj><pred></pred><obj></obj></q>
 </select>
 ```
+If match if made, then the Subject is returned as proof of discovery
 
-Simple Query with Vars
+#### Simple Query with Variables
+If you want to return more than a single variable or receive a list of elements which match you need to use variables.Variables are defined between the var tag and are always proceeded with the ?. The variables are then specified in the query. 
 ```
 <select>
     <vars>?x ?y .... </vars>
     <q><subj></subj><pred></pred><obj></obj></q>
 </select>
 ```
+A variable allows you to get all combinations of triples that match the specified data and then the variables allow you to see every combination of data that matched
 
-Complex Queries
+As an example, we want to query all animals and how many legs they have
+```
+<select>
+    <vars>?x ?y</vars>
+    <q><subj>?x</subj><pred>legs</pred><obj>?y</obj></q>
+</select>
+```
+If the appropriate data is available we might receive the following data
+MONKEY 2
+BIRD 2
+LION 4
+ZEBRA 4
+This would actually be returned as a single string as follows, to enable further SRAI processing to take place.
+```
+MONKEY 2 BIRD 2 LION 4 ZEBRA 4
+```
+
+#### Complex Queries
+If you need to form more complex queries then RDF support allows you to chain multiple queries together, each one is combined as an 'and' query. We can also see below that there are 2 types of queries
+* q - Returns results that match the parameters
+* notq - Returns results that do not match the parameters
 ```
 <select>
     <vars>?x ?y .... </vars>
@@ -93,9 +133,8 @@ Complex Queries
 </select>
 ```
 
-Fetching Data
-
-The 'tuple' element is always an child of the 'get' element as follows, and allows you to query data that was previously generated from an RDF 'select' element
+#### Fetching Data
+The 'tuple' element is always a child of the 'get' element as follows, and allows you to query data that was previously generated from an RDF 'select' element
 
 ```
 <get var="?x">
@@ -116,12 +155,11 @@ A select element is used like an SQL SELECT statement to create a data set This 
 ```
 <set var="tuples>
     <select>
-        <vars>?x ?y .... </vars>
+        <vars>?x ?y</vars>
         <q><subj></subj><pred></pred><obj></obj></q>
     </select>
 </set>
 ```
-
 
 ## Sources of RDF Data
 There are lots of sources of RDF data on the web, the following are a few links that I have found. The data is in many different raw formats, but the intention is to provide a suite of tools to convert them into subject:predicate:object file format to load into Program-Y
