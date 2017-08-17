@@ -95,7 +95,7 @@ Complex Queries
 
 Fetching Data
 
-The <tuple> is always an child of the <get> tag
+The 'tuple' element is always an child of the 'get' element as follows, and allows you to query data that was previously generated from an RDF 'select' element
 
 ```
 <get var="?x">
@@ -110,6 +110,8 @@ If this instance, the 'vars' attribute of get defines which variables to return 
 The <tuple> tag then tells the parser to conver the value of the text data from a json/pickle encoding of the array of objects returned into an actual array
 
 The encoding to json/pickle is done in the <select> tag, which takes the array of objects found in the search and converts them to either a json representation or a binary version via pickle
+
+A select element is used like an SQL SELECT statement to create a data set This is typically included inside a 'set' element to set a variable as defined above and shown as an example below
 
 ```
 <set var="tuples>
