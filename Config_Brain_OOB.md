@@ -1,5 +1,9 @@
 # Brain Out of Band (OOB) Configuration
 
+Out of Band processing requires a specific Python class for each oob tag that you use. This class will process the OOB command and carry out the neccassary commands on the client end.
+
+WARNING: This is likely to be moved into a separate configuration file in a future release.
+
 ```
     oob:
       default:
@@ -39,8 +43,8 @@
   </tr>
   <tr>
     <td>classname</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Full Python class path to the Python OOB implementation for the tag</td>
+    <td>programy.utils.oob.default.DefaultOutOfBandProcessor</td>
+    <td>None</td>
   </tr>
 </table>
