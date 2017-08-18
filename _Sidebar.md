@@ -23,6 +23,7 @@
     * [Security](./Config_Brain_Security)
     * [OOB](./Config_Brain_OOB)
   * [Clients](./Config_Clients)
+    * Console
     * [REST](./Config_Clients_Rest)
     * [Web Chat](./Config_Clients_WebChat)
     * [Twitter](./Config_Clients_Twitter)
