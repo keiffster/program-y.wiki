@@ -42,7 +42,7 @@
   </tr>
   <tr>
     <td>dump_to_file</td>
-    <td>Path to wwrite a textual representation of the parse tree. Once the raw AIML file has been loaded, this setting directs the bot whether to dumpt he entire parse tree to a text file. This shows the full structure of the internal representation of the brain and is useful for debugging purposes. See [./The-Brain-Tree](The Brain Tree) for more information.</td>
+    <td>Path to wwrite a textual representation of the parse tree. Once the raw AIML file has been loaded, this setting directs the bot whether to dumpt he entire parse tree to a text file. This shows the full structure of the internal representation of the brain and is useful for debugging purposes. See The Brain Tree for more information.</td>
     <td>/tmp/braintree.txt</td>
     <td>None</td>
   </tr>
