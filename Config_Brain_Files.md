@@ -1,4 +1,7 @@
 # Brain File Configuration Settings
+Programy ( and all AIML 2 compliant Bots ) is driven by a number of content files which contains the data and logic required to create a brain. The files sections is where these data and logic files are managed. There are typically 2 types of configuration for files
+* Multiple Files. Where configuration needs an unknown number of files, these are specified as a directory, file pattern and flag to search further sub directories under the primary directory.
+* Single Files. Where only a known single file is required the configuration option is a full path definition to the file itself.
 
 ```
     files:
@@ -99,6 +102,13 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
 </table>
 
 ## Set Files
+Set files are used by the 'set' tag. The name of the file (minus the extension) becomes the name of the set. For example animals.txt, creates a set called 'animals' made up of all the animals listed in the file. This would then be used in a pattern node as follows
+```
+<pattern>
+   What is * <set name="animals" />
+</pattern>
+```
+
 <table>
   <tr>
     <th>Name</th>
@@ -108,25 +118,32 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
   </tr>
   <tr>
     <td>files</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Directories containing all set files</td>
+    <td>$BOT/sets</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>extension</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Extension of the files to load, useful for ignoring some files without having the move them out of the directory</td>
+    <td>txt</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>directories</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Flag to tell the bot to search sub directories under primary directory specified in 'files'</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
 </table>
 
 ## Map Files
+Map files are used by the 'map' tag. The name of the file (minus the extension) becomes the name of the map. For example opposite.txt, creates a set called 'opposite' made up of all the opposite mappings in the file. This would then be used in a template node as follows
+```
+<template>
+   The opposite of <star /> is <map name="opposite" /><star/></map>
+</template>
+```
+
 <table>
   <tr>
     <th>Name</th>
@@ -136,25 +153,27 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
   </tr>
   <tr>
     <td>files</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Directories containing all set files</td>
+    <td>$BOT/sets</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>extension</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Extension of the files to load, useful for ignoring some files without having the move them out of the directory</td>
+    <td>txt</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>directories</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Flag to tell the bot to search sub directories under primary directory specified in 'files'</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
 </table>
 
 ## Substitution Files
+There is a range of substitution files which each map to its own template tag. These all work in the same way, in that the tag converts the content of the tag to a new format based on the rules implicit in the definition of the substitution. For example, the gender tag and associated file change then gender of the statement, while person2 can be used convert phrases such as "I was" to "he or she was"
+
 <table>
   <tr>
     <th>Name</th>
@@ -166,59 +185,64 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
     <td>denormal</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>normal</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>gender</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>person</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>person2</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>predicates</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>pronouns</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>properties</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
   <tr>
     <td>triples</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>None</td>
   </tr>
 </table>
 
 ## Processor Files
+Pre and Post processors are used to transform the text before and after a question is asked. These are useful for formatting the text ready for processing or display, removing any ambiguous information such as punctuation etc.
+* Pre Processor - Executed on the raw text the user inputs before it is passed to the brain for parsing.
+* Post Processor - Executed as the last step on the response from the bot before it is displayed to the user
+Processors can be chained together. The order of the chain is defined as the order they are specified in the file
+
 <table>
   <tr>
     <th>Name</th>
@@ -228,14 +252,14 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
   </tr>
   <tr>
     <td>preprocessors</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the file containing the list of Python defined pre processors</td>
+    <td>$BOT/config/preprocessors.txt</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>postprocessors</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the file containing the list of Python defined post processors</td>
+    <td>$BOT/config/postprocessors.txt</td>
+    <td>None</td>
   </tr>
 </table>
