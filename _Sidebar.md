@@ -88,4 +88,5 @@
 * [Building It Yourself](./Build-It-Yourself)
 * [Contributing](./Contributing)
 * [Roadmap](./Roadmap)
+* [Performance Testing](./Performance-Testing)
 * [FAQ](./FAQ)
