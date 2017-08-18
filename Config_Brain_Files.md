@@ -171,6 +171,38 @@ Map files are used by the 'map' tag. The name of the file (minus the extension) 
   </tr>
 </table>
 
+## RDF Files
+RDF files are used by the rdf tags 'addtriple', 'deletetriple', 'select' and 'uniq'. RDF files specify a triple Subject -> Predicate -> Object mapping
+
+NOTE: An older version of the files uses the 'triples' setting defined below. This is retained for legacy reasons and you should move to this setting. Triples will be depricated in a future release
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>files</td>
+    <td>Directories containing all rdf files</td>
+    <td>$BOT/sets</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>extension</td>
+    <td>Extension of the files to load, useful for ignoring some files without having the move them out of the directory</td>
+    <td>txt</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>directories</td>
+    <td>Flag to tell the bot to search sub directories under primary directory specified in 'files'</td>
+    <td>[True|False]</td>
+    <td>True</td>
+  </tr>
+</table>
+
 ## Substitution Files
 There is a range of substitution files which each map to its own template tag. These all work in the same way, in that the tag converts the content of the tag to a new format based on the rules implicit in the definition of the substitution. For example, the gender tag and associated file change then gender of the statement, while person2 can be used convert phrases such as "I was" to "he or she was"
 
@@ -225,7 +257,7 @@ There is a range of substitution files which each map to its own template tag. T
   </tr>
   <tr>
     <td>triples</td>
-    <td>Full system path to the list of values to be handled by the rdf tags 'addtriple', 'deletetriple' 'select' and 'uniq'</td>
+    <td>Full system path to the list of values to be handled by the rdf tags 'addtriple', 'deletetriple' 'select' and 'uniq'. NOTE: This setting will be depricated in a future release. Please see the section above 'RDF Files' for the appropriate config settings going forward.</td>
     <td>$BOT/config/triples.txt</td>
     <td>None</td>
   </tr>
