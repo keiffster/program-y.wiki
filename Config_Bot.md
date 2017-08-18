@@ -22,63 +22,63 @@ Bot configuration consists of a number of options which control the overall beha
   </tr>
  <tr>
     <td>prompt</td>
-    <td></td>
+    <td>Command prompt to show where to type a question into</td>
     <td>>>></td>
     <td>>>></td>
   </tr>
  <tr>
     <td>initial_question</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>When the bot starts up, what question does it start with</td>
+    <td>What can I do for you?</td>
+    <td>Hello</td>
   </tr>
  <tr>
     <td>default_response</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>If the bot does not find an answer then display the default response</td>
+    <td>Sorry I don't have an answer for that</td>
+    <td>Empty String</td>
   </tr>
  <tr>
     <td>empty_string_srai</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Alternative to default_response, if the bot returns an empty string, then this points to an srai grammar to execute</td>
+    <td>YPROGRAM_EMPTY</td>
+    <td>None</td>
   </tr>
  <tr>
     <td>exit_response</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>When you exit the console, typically with Ctrl-C, what should the bot end with</td>
+    <td>So long, and thanks for all the fish!</td>
+    <td>Bye!</td>
   </tr>
  <tr>
     <td>override_predicates</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Predicates are default values loaded at system startup, if this flag is set to true then your grammars can override these values. Useful in some circumstances, but typically best kept as false</td>
+    <td>True</td>
+    <td>False</td>
   </tr>
  <tr>
     <td>max_question_recursion</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>If the same question keeps repeating itself, then your bot can enter into an infinite loop. This count is the number of times the bot can ask itself questions before it exits. This typically occurs when you have an SRAI grammar which resolves to itself.</td>
+    <td>100</td>
+    <td>100</td>
   </tr>
  <tr>
     <td>max_question_timeout</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>An alternative to max_question_recursion, is to timeout the question being asked after a specific amount of time. A default of -1 means no timeout</td>
+    <td>1</td>
+    <td>-1</td>
   </tr>
  <tr>
     <td>max_search_depth</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>As well as tracking the number of questions, the system also tracks the depth the search is taking down the parse tree. A useful way to keep the searches light and shallow.</td>
+    <td>66</td>
+    <td>100</td>
   </tr>
  <tr>
     <td>max_search_timeout</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>An alternative to max_search_depth is to timeout after a complex search reaches a certain time limit. This is useful when you have very deep grammars and lots of srai and extensions which can be CPU intensive.A default of -1 means no timeout</td>
+    <td>1</td>
+    <td>-1</td>
   </tr>
 
 </table>
