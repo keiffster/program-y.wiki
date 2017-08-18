@@ -17,20 +17,20 @@
   </tr>
   <tr>
     <td>allow_system_aiml</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Allow the use of the 'system' tag, which can provide access to the underlying operating system</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
   <tr>
     <td>allow_learn_aiml</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Allow the use of the 'learn' tag, which can allow the bot to learn new facts</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
   <tr>
     <td>allow_learnf_aiml</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Allow the use of the 'learnf', which allows the bot to learn, but also for those learns to be written to the file system and therefore persist bot restart.</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
 </table>
