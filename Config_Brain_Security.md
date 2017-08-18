@@ -20,15 +20,15 @@
   </tr>
   <tr>
     <td>classname</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Defines the full python path of the class to loaded which implements the base class 'Authenticator'</td>
+    <td>programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>denied_srai</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>If authentication fails, then the interpreter excutes the grammar defined in this setting as an SRAI operation. Your aiml files should contain this as a category pattern with appropraite text showing access denied</td>
+    <td>AUTHENTICATION_FAILED</td>
+    <td>None</td>
   </tr>
 </table>
 
@@ -42,20 +42,20 @@
   </tr>
   <tr>
     <td>classname</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Defines the full python path of the class to loaded which implements the base class 'Authorisor'</td>
+    <td>programy.utils.security.authorise.usergroupsauthorisor.BasicUserGroupAuthorisationService</td>
+    <td>None</td>
   </tr>
   <tr>
     <td>denied_srai</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>If authorisation fails, then the interpreter excutes the grammar defined in this setting as an SRAI operation. Your aiml files should contain this as a category pattern with appropraite text showing access denied</td>
+    <td>AUTHORISATION_FAILED </td>
+    <td>None</td>
   </tr>
   <tr>
     <td>usergroups</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Full path to a Yaml configuration file containing users, groups and roles to use with the authorisation service</td>
+    <td>$BOT_ROOT/config/roles.yaml</td>
+    <td>None</td>
   </tr>
 </table>
