@@ -27,7 +27,10 @@ Programy ( and all AIML 2 compliant Bots ) is driven by a number of content file
         predicates: $BOT_ROOT/config/predicates.txt
         pronouns: $BOT_ROOT/config/pronouns.txt
         properties: $BOT_ROOT/config/properties.txt
-        triples: $BOT_ROOT/config/triples.txt
+        rdf:
+            files:  $BOT_ROOT/rdf
+            extension: .txt
+            directories: false
         preprocessors: $BOT_ROOT/config/preprocessors.conf
         postprocessors: $BOT_ROOT/config/postprocessors.conf
 ```
