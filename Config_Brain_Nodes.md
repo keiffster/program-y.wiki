@@ -15,14 +15,14 @@ Brain Configuration Node Definitions
   </tr>
   <tr>
     <td>pattern_nodes</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>The full path to the configuration file which contains the mapping of pattern node name to python classes for all pattern nodes</td>
+    <td>$BOT_ROOT/config/pattern_nodes.conf</td>
+    <td>None - Internal mapping file used instead</td>
   </tr>
   <tr>
     <td>template_nodes</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>The full path to the configuration file which contains the mapping of template node names to python classes for all templates nodes</td>
+   <td>$BOT_ROOT/config/template_nodes.conf</td>
+    <td>None - Internal mapping file used instead</td>
   </tr>
 </table>
