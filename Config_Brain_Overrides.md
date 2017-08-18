@@ -9,7 +9,7 @@
 ```
 
 <table>
-  <tr>
+  <tr width="200px">
     <th>Name</th>
     <th>Description</th>
     <th>Example</th>
