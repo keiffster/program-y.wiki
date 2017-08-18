@@ -2,8 +2,6 @@
 
 Out of Band processing requires a specific Python class for each oob tag that you use. This class will process the OOB command and carry out the neccassary commands on the client end.
 
-WARNING: This is likely to be moved into a separate configuration file in a future release.
-
 ```
     oob:
       default:
@@ -33,6 +31,8 @@ WARNING: This is likely to be moved into a separate configuration file in a futu
       wifi:
         classname: programy.utils.oob.wifi.WifiOutOfBandProcessor
 ```
+
+WARNING: This is likely to be moved into a separate configuration file in a future release.
 
 <table>
   <tr>
