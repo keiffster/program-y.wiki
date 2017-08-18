@@ -183,62 +183,56 @@ There is a range of substitution files which each map to its own template tag. T
   </tr>
   <tr>
     <td>denormal</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'denormal' tag</td>
+    <td>$BOT/config/denomal.txt</td>
     <td>None</td>
   </tr>
   <tr>
     <td>normal</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'normal' tag</td>
+    <td>$BOT/config/nomal.txt</td>
     <td>None</td>
   </tr>
   <tr>
     <td>gender</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'gender' tag</td>
+    <td>$BOT/config/gender.txt</td>
     <td>None</td>
   </tr>
   <tr>
     <td>person</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'person' tag</td>
+    <td>$BOT/config/person.txt</td>
     <td>None</td>
   </tr>
   <tr>
     <td>person2</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'person2' tag</td>
+    <td>$BOT/config/person2.txt</td>
     <td>None</td>
   </tr>
   <tr>
     <td>predicates</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'get' tag</td>
+    <td>$BOT/config/predicates.txt</td>
     <td>None</td>
   </tr>
-  <tr>
-    <td>pronouns</td>
-    <td></td>
-    <td></td>
-    <td>None</td>
-  </tr>
-  <tr>
+   <tr>
     <td>properties</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the 'get' tag</td>
+    <td>$BOT/config/properties.txt</td>
     <td>None</td>
   </tr>
   <tr>
     <td>triples</td>
-    <td></td>
-    <td></td>
+    <td>Full system path to the list of values to be handled by the rdf tags 'addtriple', 'deletetriple' 'select' and 'uniq'</td>
+    <td>$BOT/config/triples.txt</td>
     <td>None</td>
   </tr>
 </table>
 
 ## Processor Files
-Pre and Post processors are used to transform the text before and after a question is asked. These are useful for formatting the text ready for processing or display, removing any ambiguous information such as punctuation etc.
+Pre and Post processors are used to transform the text before and after a question is asked. These are used for formatting the text ready for processing or display, removing any ambiguous information such as punctuation etc.
 * Pre Processor - Executed on the raw text the user inputs before it is passed to the brain for parsing.
 * Post Processor - Executed as the last step on the response from the bot before it is displayed to the user
 Processors can be chained together. The order of the chain is defined as the order they are specified in the file
