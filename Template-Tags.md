@@ -47,6 +47,12 @@ rest = programy.parser.template.nodes.rest.TemplateRestNode
 log = programy.parser.template.nodes.log.TemplateLogNode
 oob = programy.parser.template.nodes.oob.TemplateOOBNode
 xml = programy.parser.template.nodes.xml.TemplateXMLNode
+addtriple = programy.parser.template.nodes.addtriple.TemplateAddTripleNode
+deletetriple = programy.parser.template.nodes.deletetriple.TemplateDeleteTripleNode
+select = programy.parser.template.nodes.select.TemplateSelectNode
+uniq = programy.parser.template.nodes.uniq.TemplateUniqNode
+search = programy.parser.template.nodes.search.TemplateSearchNode
+
 ```
 
 <table>
