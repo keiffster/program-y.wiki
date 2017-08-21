@@ -24,8 +24,6 @@ Programy ( and all AIML 2 compliant Bots ) is driven by a number of content file
         gender: $BOT_ROOT/config/gender.txt
         person: $BOT_ROOT/config/person.txt
         person2: $BOT_ROOT/config/person2.txt
-        predicates: $BOT_ROOT/config/predicates.txt
-        pronouns: $BOT_ROOT/config/pronouns.txt
         properties: $BOT_ROOT/config/properties.txt
         rdf:
             files:  $BOT_ROOT/rdf
@@ -244,12 +242,6 @@ There is a range of substitution files which each map to its own template tag. T
     <td>person2</td>
     <td>Full system path to the list of values to be handled by the 'person2' tag</td>
     <td>$BOT/config/person2.txt</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>predicates</td>
-    <td>Full system path to the list of values to be handled by the 'get' tag</td>
-    <td>$BOT/config/predicates.txt</td>
     <td>None</td>
   </tr>
    <tr>
