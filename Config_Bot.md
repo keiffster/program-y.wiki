@@ -80,6 +80,13 @@ Bot configuration consists of a number of options which control the overall beha
     <td>1</td>
     <td>-1</td>
   </tr>
+ <tr>
+    <td>tab_parse_output</td>
+    <td>If you are running in debug mode, then to help understand what is going on the parser tabs the output for every step in depth down the parse tree. This however requires the creation of the tab string at multiple times which can add to the overall processing. Switching it off removes the tabs</td>
+    <td>[True|False]</td>
+    <td>False</td>
+  </tr>
+
 
 </table>
 
