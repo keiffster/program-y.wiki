@@ -65,8 +65,7 @@ Page created by Sprinteroz 22/08/2017
  
  10) PyYAML
 * Windows Command Prompt Code: If you do not download software .exe file you will have to do some commands in command prompt if you download the .zip files: See Website Info link for more details
-  * Note Windows users You Must Have Installed: Python 2.7 / Python 3.4 or Python 3.5 will not work on other versions of Python that do not match e.g. Python 3.6
-  * Link to the Windows version of Python 3.5.4 Link: https://www.python.org/downloads/release/python-354/ "This will run with the PyYAML-3.12.win-amdXX-py3.5 links."
+  * Note Windows users You Must Have Installed: Python 3.6
 * Github Clone: https://github.com/yaml/pyyaml 
 * Website Info: http://pyyaml.org/wiki/PyYAML
  
