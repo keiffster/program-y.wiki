@@ -15,6 +15,8 @@ Page created by Sprinteroz 22/08/2017
  11) Tweepy
  12) SleekXMPP
   
+## Detailed Instructions
+
  1)  Requests
  Installation: pip install requests
  Github Clone: https://github.com/requests/requests
