@@ -35,6 +35,7 @@
 * [Security](./Security)
 * [Out of Band](./OOB)
 * [RDF Support](./RDF)
+* [Dynamic Sets, Maps & Vars](./Dynamics)
 * [Processors](./Processors)
   * Pre Processors
   * Post Processors
