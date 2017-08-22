@@ -22,6 +22,7 @@
     * [Services](./Config_Brain_Services)
     * [Security](./Config_Brain_Security)
     * [OOB](./Config_Brain_OOB)
+    * [Dynamic Sets, Map & Vars)[./Config_Dynamics)
   * [Clients](./Config_Clients)
     * Console
     * [REST](./Config_Clients_Rest)
