@@ -6,3 +6,5 @@ Program-Y has been designed from the start to be cross platform and can be devel
 * [Installation of Linux](./Install_Linux)
   * [Installation of AWS Lightsail](./AWS-Lightsail)
 * [Installation of Windows](./Install_Windows)
+
+* [Python Dependencies](./Python_Dependencies)
