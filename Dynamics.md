@@ -1,4 +1,18 @@
 # Dynamic Sets
+Dynamic Sets are sets which, instead of loading their content from a text file, are instead a Python object. 
+
+Dynamic Sets are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
+```
+   dynamic:
+        sets:
+            number: programy.parser.pattern.nodes.dynamic.sets.numeric.IsNumeric
+            roman:   programy.parser.pattern.nodes.dynamic.sets.roman.IsRomanNumeral
+```
+The name is then used in the 'set' tag as follows
+```
+    <pattern>I like the number <set name="number" /> </pattern
+````
+Each object is an instantiation of the interface programy.dynamic.sets.set.DynamicSet. The method 'is_member' is called by the bot with the value to be checked for membership of the set. At this point the developer has the option to implement the check anyway they feel free. It could be algorithmic, a call to a database or a call to an external service.
 ```
 from abc import ABCMeta, abstractmethod
 
@@ -17,8 +31,23 @@ class DynamicSet(object):
         raise NotImplemented()
 ```
 
-
 # Dynamic Maps
+Dynamic Maps are maps which, instead of loading their content from a text file, are instead a Python object. 
+
+Dynamic Maps are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
+```
+   dynamic:
+        maps:
+            romantodec: programy.parser.template.nodes.dynamic.maps.roman.MapRomanToDecimal
+            dectoroman: programy.parser.template.nodes.dynamic.maps.roman.MapDecimalToRoman
+```
+The name is then used in the template 'map' tag as follows
+```
+    <template>
+       <star /> is <map name="dectoroman"><star /></map> in Roman Numerals
+    </template
+````
+Each object is an instantiation of the interface programy.dynamic.maps.map.DynamicMap. The method 'map_value' is called by the bot with the value to be mapped to a new value. At this point the developer has the the option to implement the mapping anyway they feel free. It could be algorithmic, a call to a database or a call to an external service.
 ```
 from abc import ABCMeta, abstractmethod
 
@@ -37,8 +66,23 @@ class DynamicMap(object):
         raise NotImplemented()
 ```
 
-
 # Dynamic Variables
+Dynamic variables are variables which, instead of loading static content from the bot, are instead a Python object. 
+
+Dynamic variables are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
+
+```
+   dynamic:
+        variables:
+            gettime: programy.parser.template.nodes.dynamic.variables.datetime.GetTime
+```
+The name is then used in the template 'map' tag as follows
+```
+    <template>
+       The time now is <get name="gettime" />
+    </template
+````
+Each object is an instantiation of the interface programy.dynamic.vars.var.DynamicVariable. The method 'get_value' is called by the bot with the name of the variable to retrieve the value of. At this point the developer has the the option to implement the variable anyway they feel free. It could be algorithmic, a call to a database or a call to an external service.
 ```
 from abc import ABCMeta, abstractmethod
 
