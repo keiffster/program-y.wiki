@@ -2,7 +2,6 @@
 Dynamic Sets are sets which, instead of loading their content from a text file, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.sets.set.DynamicSet.
 
 Dynamic Sets are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
-
 ```
    dynamic:
         sets:
@@ -29,9 +28,9 @@ The name is then used in the 'set' tag as follows
 </table>
 
 # Dynamic Maps
-Dynamic Mpas are sets which, instead of loading their content from a text file, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.maps.map.DynamicMap.
+Dynamic Maps are maps which, instead of loading their content from a text file, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.maps.map.DynamicMap.
 
-Dynamic Mpa are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
+Dynamic Maps are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
 ```
    dynamic:
         maps:
@@ -60,13 +59,21 @@ The name is then used in the template 'map' tag as follows
 </table>
 
 # Dynamic Variables
+Dynamic variables are variables which, instead of loading static content from the bot, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.vars.var.DynamicVariable.
+
+Dynamic variables are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
 
 ```
    dynamic:
         variables:
             gettime: programy.parser.template.nodes.dynamic.variables.datetime.GetTime
 ```
-
+The name is then used in the template 'map' tag as follows
+```
+    <template>
+       The time now is <get name="gettime" />
+    </template
+````
 <table>
   <tr>
     <th>Name</th>
