@@ -12,20 +12,6 @@ The name is then used in the 'set' tag as follows
 ```
     <pattern>I like the number <set name="number" /> </pattern
 ````
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Example</th>
-    <th>Default</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>None</td>
-  </tr>
-</table>
 
 # Dynamic Maps
 Dynamic Maps are maps which, instead of loading their content from a text file, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.maps.map.DynamicMap.
@@ -43,20 +29,6 @@ The name is then used in the template 'map' tag as follows
        <star /> is <map name="dectoroman"><star /></map> in Roman Numerals
     </template
 ````
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Example</th>
-    <th>Default</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>None</td>
-  </tr>
-</table>
 
 # Dynamic Variables
 Dynamic variables are variables which, instead of loading static content from the bot, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.vars.var.DynamicVariable.
@@ -74,17 +46,3 @@ The name is then used in the template 'map' tag as follows
        The time now is <get name="gettime" />
     </template
 ````
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Example</th>
-    <th>Default</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td>None</td>
-  </tr>
-</table>
