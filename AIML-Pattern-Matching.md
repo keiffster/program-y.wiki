@@ -6,10 +6,10 @@ Both ^ and # are defined to match 0 or more words.   The difference between them
 When defining a zero+ wildcard it is necessary to consider what the value of <star/> (as well as <thatstar/> and <topicstar/>) should be when the wildcard match has zero length.   In AIML 2.0 we leave this up to the botmaster.  Each bot can have a global property named nullstar which the botmaster can set to “”, “unknown”, or any other value.
 
 ## Matching Order
-* Priority Word
-* #   ( Zero or more )
-* _   ( One or more )
-* word
-* ^   ( Zero or more )
-* *   ( One or more )
+* `Priority Word`
+* `#`   ( Zero or more )
+* `_`   ( One or more )
+* `word`
+* `^`   ( Zero or more )
+* `*`   ( One or more )
  
