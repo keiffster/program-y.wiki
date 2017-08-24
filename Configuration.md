@@ -23,4 +23,27 @@ Bot Root is set in one of 2 ways, either
 
 When the configuration file is loaded for the first time, the $BOT_ROOT is replaced with the value from one of the 2 options above.
 
+## Configuration Sections
+
+  * [Bot](./Config_Bot)
+    * [Spelling](./Config_Bot_Spelling)
+  * [Brain](./Config_Brain)
+    * [Overrides](./Config_Brain_Overrides)
+    * [Defaults](./Config_Brain_Defaults)
+    * [Nodes](./Config_Brain_Nodes)
+    * [Binaries](./Config_Brain_Binaries)
+    * [Files](./Config_Brain_Files)
+    * [Services](./Config_Brain_Services)
+    * [Security](./Config_Brain_Security)
+    * [OOB](./Config_Brain_OOB)
+    * [Dynamic Sets, Map & Vars](./Config_Dynamics)
+  * [Clients](./Config_Clients)
+    * Console
+    * [REST](./Config_Clients_Rest)
+    * [Web Chat](./Config_Clients_WebChat)
+    * [Twitter](./Config_Clients_Twitter)
+    * [XMPP](./Config_Clients_XMPP)
+      * [Google Hangouts]()
+    * Facebook
+
 
