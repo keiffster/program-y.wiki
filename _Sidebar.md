@@ -63,6 +63,7 @@
     * [Weather](./Y-Bot-Weather-Extensions)
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
+  * [Pattern Matching](./AIML-Pattern-Matching)
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](./Template-Tags)
   * [New Tags](./New-Tags-Proposal)
