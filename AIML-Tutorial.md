@@ -150,3 +150,9 @@ See here for a full list of all [Pattern Tags](https://github.com/keiffster/prog
 
 See here for a full list of all [Template Tags](https://github.com/keiffster/program-y/wiki/Template-Tags)
 
+# Other AIML Tutorials
+
+[Tutorials Point](https://www.tutorialspoint.com/aiml/)
+[Pandora Bots](https://www.pandorabots.com/botmaster/en/tutorial?ch=1)
+[Program-N](http://program-n.sourceforge.net/tutorials/Learning.html)
+
