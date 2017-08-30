@@ -1,4 +1,5 @@
 * [Home](./Home)
+* [Loebner Prize](./Loebner-Prize)
 * [Reporting an Issue](./Reporting-An-Issue) 
 * [Installation](./Installation)
   * [OSX](./Install_OSX)
