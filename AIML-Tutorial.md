@@ -48,22 +48,49 @@ You can build a lot of simple questions and answers with this form, but it becom
 		*	1 or more
 
 ## Sets
-	File based
-	Inbuilt
-	Dynamic
+### File based
+### Inbuilt
+### Dynamic
 
 ## Regex
+```
+<regex>^[a-z]$</regex>
+```
 
 ## that
+```
+    <category>
+        <pattern>HELLO</pattern>
+        <that>WELCOME</that>
+        <template>Hi there, again!</template>
+    <category>
+```
 
 ## topic
+```
+    <category>
+        <pattern>HELLO</pattern>
+        <topic>GREETINGS</topic>
+        <template>Hi there, again!</template>
+    <category>
+```
 
 ## Properties
-	bot
+```
+    <bot name="someproperty" />
+```
 
 ## Variables
-	name
-	var
+### Global
+```
+    <set name="someproperty">somevalue</set>
+    <get name="someproperty" />
+```
+### Local
+```
+    <set var="somevar">somevalue</set>
+    <get var="somevar" />
+```
 
 ## Information
 	date
