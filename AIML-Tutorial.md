@@ -1,3 +1,4 @@
+## AIML XML Files
 All AIML files start the same way, with an XML declaration and a root level tag
 
 ```xml
@@ -6,6 +7,7 @@ All AIML files start the same way, with an XML declaration and a root level tag
 </aiml>
 ```
 
+## Basic Question and Answer
 When you boil it down to the basics, all AIML interactions are made up of 2 parts, a question and an answer. Each interaction is called a 'category', the question is a 'pattern' and the 'answer' is a template. These take the form like 
 
 ```xml
@@ -32,7 +34,117 @@ Hi there!
 
 You can build a lot of simple questions and answers with this form, but it becomes unmanageable when you get to very large numbers. You end up repeating yourself and trying to guess every possible combination of a question someone might ask.
 
-More to come .....
+## Pattern Matching
+	Precendence
+		$	Priority
+		#	0 or more
+		_ 	1 or more
+		word
+		set
+		iset		
+		bot
+		regex
+		^	0 or more
+		*	1 or more
+
+## Sets
+	File based
+	Inbuilt
+	Dynamic
+
+## Regex
+
+## that
+
+## topic
+
+## Properties
+	bot
+
+## Variables
+	name
+	var
+
+## Information
+	date
+	interval
+	id
+	program
+	size
+	vocabulary
+
+## Conversation
+	input
+	request
+	response
+	star
+	topicstar
+	thatstar
+
+## Random
+
+## Conditions
+
+## SRAI
+	sr
+
+## Maps
+	File based
+	Inbuilt
+	Dynamic
+
+## Text Translation
+	lowercase
+	uppercase
+	sentence
+	formal
+
+## Text Manipulation
+	normalize
+	denormalize
+	person
+	person2
+	gender
+	
+## List Processing
+	implode
+	explode
+	first
+	rest
+
+## Logging
+	log
+
+## Knowledge
+
+### Learning
+		learn
+		resetlearn
+		leanrf
+		resetlearnf
+
+### RDF
+		triples
+			add triples
+			delete triple
+			select
+			uniq
+
+## Extensions
+
+## External Servies
+	SRAIX
+	Search
+	system
+
+## Out of Band
+
+## XML/HTML
+
+## Authentication
+
+## Authorisation
+
 
 See here for a full list of all [Pattern Tags](https://github.com/keiffster/program-y/wiki/Pattern-Tags)
 
