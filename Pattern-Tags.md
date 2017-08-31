@@ -17,6 +17,7 @@ bot = programy.parser.pattern.nodes.bot.PatternBotNode
 
 #Program-Y
 iset = programy.parser.pattern.nodes.iset.PatternISetNode
+regex = programy.parser.pattern.nodes.regex.PatternRegexNode 
 ```
 
 <table>
@@ -98,6 +99,12 @@ Program-Y comes with its own set of additional tags which are not part of the of
   </tr>
   <tr>
     <td>iset</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>regex</td>
     <td></td>
     <td></td>
     <td></td>
