@@ -94,6 +94,21 @@ Dupicate grammar tree found [None] in [/Users/keithsterling/Documents/Developmen
 Dupicate grammar tree found [WATER IS WET] in [/Users/keithsterling/Documents/Development/Python/Projects/AIML/program-y/bots/alice2/aiml/professor/professor.0001.aiml]
 Dupicate grammar tree found [WAS JOHN F KENNEDY ASSASINATED] in [/Users/keithsterling/Documents/Development/Python/Projects/AIML/program-y/bots/alice2/aiml/professor/professor.0001.aiml]
 ```
+# Saving Conversations
+By adding the `conversation` option to the aiml section of files in the brain settings, the bot will write a line to the file specified for every question answered. 
+```
+brain:
+    files:
+        aiml:
+            conversation: /tmp/y-bot-conversation.txt
+```
+It will show the timestamp, clientid, question and answer as follows
+```
+2017-08-31 15:58:48 - Console - Question[hello] - Response[Hi there!]
+2017-08-31 15:58:57 - Console - Question[How are you] - Response[Feeling really joyful today.]
+2017-08-31 15:59:35 - Console - Question[location] - Response[I'm currently in Kinghorn.]
+```
+
 # Console Debugging
 When using the console, the typicaly interaction with the bot is as follows. This does not show the interactions that took place, including any spelling changes, or the break down of multi sentence text into individual questions.
 
