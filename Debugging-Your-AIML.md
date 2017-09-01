@@ -89,6 +89,39 @@ Dupicate grammar tree found [None] in [/Users/keithsterling/Documents/Developmen
 Dupicate grammar tree found [WATER IS WET] in [/Users/keithsterling/Documents/Development/Python/Projects/AIML/program-y/bots/alice2/aiml/professor/professor.0001.aiml]
 Dupicate grammar tree found [WAS JOHN F KENNEDY ASSASINATED] in [/Users/keithsterling/Documents/Development/Python/Projects/AIML/program-y/bots/alice2/aiml/professor/professor.0001.aiml]
 ```
+# Console Debugging
+When using the console, the typicaly interaction with the bot is as follows. This does not show the interactions that took place, including any spelling changes, or the break down of multi sentence text into individual questions.
+
+```
+>>> hello
+Hi there!
+>>> Where you do you live
+I am currently in Kinghorn
+```
+By adding the `--context` command line parameter, the bot will display significant amount of debug info about the question asked, corrected and answered. For each question the following information is displayed
+```
+>>> hello
+Hi there!
+-Bot-------------------------------------------
+clientid: [Console]
+srai:     [False]
+question: [hello]
+        -Brain------------------
+        clientid: [Console]
+        srai:     [False]
+        sentence: [hello]
+        topic:    [*]
+        that:     [*]
+        matches:
+        Matches...
+                1 - Match=(Word) Node=(WORD [HELLO]) Matched=(hello)
+                2 - Match=(Topic) Node=(ONEORMORE [*]) Matched=(*)
+                3 - Match=(That) Node=(ONEORMORE [*]) Matched=(*)
+        answer:   [Hi there!]
+        ------------------------
+final:    [Hi there!]
+-----------------------------------------------
+```
 
 # Example Configuration
 Example configuration file with these options is shown below
