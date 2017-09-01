@@ -36,15 +36,20 @@ When Program-Y has finished loading in writes a number of statistics to the log 
 ```
 
 # Dumping The Parse Tree
-The dump_to_file option in the 'brain' section of the configuration option tells the program to output the entire parse tree once it has been loaded. This will write a text version of the tree showing all the hierachy and all the nodes as they are stored in memory. 
+The braintree option in the 'brain' section of the configuration option tells the program to output the entire parse tree once it has been loaded. This will write a text or xml version of the tree (depending on the value of the `content` option), showing all the hierarchy and all the nodes as they are stored in memory to the file specified in the `file` option
 
 ```
 brain:
-    dump_to_file: /tmp/alice2_braintree.txt
+    braintree:
+      file: /tmp/braintree.xml
+      content: xml
 ```
-This option takes the full path of the file in which you want to write the contents. The file is rewritten every time the program executes, so you always have the latest tree.
+The file is rewritten every time the program executes, so you always have the latest tree.
 
 For more details and explanation see [The Brain Tree](./The-Brain-Tree)
+
+## Viewing the Braintree
+A new addition to the bot is the ability to view the entire xml tree. See src/utils/braintree_viewer/viewer.py. This is a simple Tk app that loads the xml specified as the only command line paramater. Over time this app will be developed further, but for now its a useful util to view the braintree.
 
 # Savings Errors
 As the program parses you AIML, it may come across invalid xml or invalid AIML definitions. As describe above in logging these are output to the log file, however in Debug mode, Program-Y can generate quite a lot of logging. Therefore by setting the 'errors' option of the 'aiml' section of the 'files' section of 'brain' configuration as shown below, Program-Y will write each AIML error to this file along with the filename and the approx line number on the file where the error occurs
