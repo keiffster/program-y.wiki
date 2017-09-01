@@ -13,7 +13,8 @@ The client needs a numbmer of command line options to provide paths to configura
 * --config [path to configuration file]. Specifies the configuration file to use to run the client. See [Configuration](./Configuration) for more details of configuration settings
 * --cformat [yaml|json|xml]. Optionally specifies the format of the config file. If not specified programy will use file extension to work out the format
 * --logging [path to logging configuration file]. Path to logging configuration file
-* --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration and all grammars and then exit.
+* --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration, and all grammars and then exit.
+* --context. Provides an additional layer of debug information when using the console client. See [Debugging Your AIML](./Debugging-Your-AIML) for more on this option and other debugging settings
 
 A typical startup script or command line executed from the root of one of the current bot folders, therefore looks something like
 
