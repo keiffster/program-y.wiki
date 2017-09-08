@@ -25,10 +25,6 @@
   * Template Nodes
 * [The Brain Tree](./The-Brain-Tree)
 * [Available Bots](./Available-Bots)
-  * Y-Bot
-  * Alice2
-  * Rosie
-  * Professor
 * [Clients](./Clients)
   * [Console](./Console-Client)
   * [Twitter](./Twitter-Client)
