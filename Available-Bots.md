@@ -15,3 +15,5 @@ This is my bot, being developed slowly with a complete set of grammar tests. Y-B
 ## Rosie Fixed
 My attempt to provide a full AIML 2.0 compliant version of Rosie which only uses AIML 2.0 tags. A work in  progress and I may end up just making Program-Y Pandora compliant rather than AIML 2.0 compliance.
 
+## Professor
+The professor is a huge AIML grammar set, close to 500K categories. The original version was very buggy and had lots of errors and duplicates. However, this version has been thoroughly updated and corrected by user gimisa@yahoo.fr. It provides a great foundation for those looking for a general knowledge database. However be careful, it can take several minutes to load
