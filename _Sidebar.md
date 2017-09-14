@@ -12,7 +12,7 @@
     * [AWS Lightsail](./Running_Lightsil)
   * [Windows](./Running_Windows)
 * [Getting Started](./Y-Bot-Getting-Started)
-* [Creating Your Own Bot](./Creating-Your-Own_Bot)
+* [Creating Your Own Bot](./Creating-Your-Own-Bot)
 * [Configuration](./Configuration)
 * [Logging](./Config_Logging)
 * [Security](./Security)
