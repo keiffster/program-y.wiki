@@ -2,7 +2,7 @@ Once you get the experience of using the provided bots you are likely to want to
 
 # Template-y
 
-Template-Y is as the name suggests a template for how to build your own bot, based on one of the core bots provided in Program-Y. The reason for this template and structure is to allow you to create your own aiml, set, map and rdf files and keep them in a folder schemA that maps back to Program-Y but allows Program-Y repo to be updated and pulled from GitHub without it conflicting with your own Bot development.
+[Template-Y](https://github.com/keiffster/template-y) is as the name suggests a template for how to build your own bot, based on one of the core bots provided in Program-Y. The reason for this template and structure is to allow you to create your own aiml, set, map and rdf files and keep them in a folder schemA that maps back to Program-Y but allows Program-Y repo to be updated and pulled from GitHub without it conflicting with your own Bot development.
 
 Each folder in this template contains a README.txt explaining the reason for the folder, the contents it should
 contain and how to specify the correct config options to keep the 2 folders separate.
