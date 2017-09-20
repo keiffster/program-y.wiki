@@ -1,3 +1,23 @@
+# Index
+This is the list of all currently supported AIML Pattern Matching tags by Program-Y
+
+* [bot](#bot)
+* [iset](#iset)
+* [oneormore](#oneormore)
+* [priority](#priority)
+* [regex](#regex)
+* [set](#set)
+* [template](#template)
+* [topic](#topic)
+* [that](#that)
+* [word](#word)
+* [zeroormore](#oneormore)
+
+# Descriptions
+
+This section provides detailed descriptions and examples for all currently supported AIML pattern nodes. The number after the name in [] brackets indicates which version of AIML the tag first appeared.
+
+
 <table>
   <tr>
     <th>Tag</th>
