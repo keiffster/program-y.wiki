@@ -136,27 +136,48 @@ See Also: [get](#get), [set](#set)
 
 ### Type 2
 ```
-<condition name="property">...</condition>
-<condition><name>property</name>...</condition>
-<li value="a">X</li>
-<li value="b">Y</li>
-<li>Z</li>				<!-- Default value if no condition met -->
+<condition name="property">
+    <li value="a">X</li>
+    <li value="b">Y</li>
+    <li>Z</li>			<!-- Optional default value if no condition met -->
+</condition>
+
+<condition>
+    <name>property</name>
+    <li value="a">X</li>
+    <li value="b">Y</li>
+    <li>Z</li>			<!-- Optional default value if no condition met -->
+</condition>
 ```
 
 ### Type 3
 ```
 <condition>
-<li name='1' value="a">X</li>
-<li value="b"><name>1</name>Y</li>
-<li name="1"><value>b</value>Z</li>
-<li><name>1</name><value>b</value>Z</li>
-<li>Z<l/i>				<!-- Default value if no condition met -->
+    <li name='1' value="a">X</li>
+    <li value="b"><name>1</name>Y</li>
+    <li name="1"><value>b</value>Z</li>
+    <li><name>1</name><value>b</value>Z</li>
+    <li>Z<l/i>			<!-- Optional default value if no condition met -->
 </condition>
 ```
 
 ### Looping
 Type 2 and Type 3 only
 `<loop>` tag embedded in `<li>` tag
+```
+<condition name="property">
+    <li value="a">X</li>
+    <li value="b">Y</li>
+    <loop />		            <!-- Loop if no condition met -->
+</condition>
+```
+```
+<condition name="property">
+    <li value="a">X</li>
+    <li value="b">Y </loop></li>    <!-- Loop if condition met -->
+    <li>Z</li>			
+</condition>
+```
 
 
 ## date<a name="date"> [1.0]
