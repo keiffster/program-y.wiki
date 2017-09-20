@@ -20,9 +20,9 @@
 * [RDF Support](./RDF)
 * [Dynamic Sets, Maps & Vars](./Dynamics)
 * [Pre & Post Processors](./Processors)
-* Custom Nodes
-  * Pattern Nodes
-  * Template Nodes
+* [Custom Nodes](./Custom_Nodes)
+  * [Pattern Nodes](./Custom_Pattern_Nodes
+  * [Template Nodes](./Custom_Template_Nodes)
 * [The Brain Tree](./The-Brain-Tree)
 * [Available Bots](./Available-Bots)
 * [Clients](./Clients)
