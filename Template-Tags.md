@@ -135,7 +135,7 @@ See Also: [get](#get), [set](#set)
 ```
 
 ### Type 2
-```
+```xml
 <condition name="property">
     <li value="a">X</li>
     <li value="b">Y</li>
@@ -151,7 +151,7 @@ See Also: [get](#get), [set](#set)
 ```
 
 ### Type 3
-```
+```xml
 <condition>
     <li name='1' value="a">X</li>
     <li value="b"><name>1</name>Y</li>
@@ -164,14 +164,14 @@ See Also: [get](#get), [set](#set)
 ### Looping
 Type 2 and Type 3 only
 `<loop>` tag embedded in `<li>` tag
-```
+```xml
 <condition name="property">
     <li value="a">X</li>
     <li value="b">Y</li>
     <loop />		            <!-- Loop if no condition met -->
 </condition>
 ```
-```
+```xml
 <condition name="property">
     <li value="a">X</li>
     <li value="b">Y </loop></li>    <!-- Loop if condition met -->
