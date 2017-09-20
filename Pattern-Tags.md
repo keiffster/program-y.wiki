@@ -106,11 +106,25 @@ See Also: [bot](#bot) [iset](#iset)
 
 ## topic<a name="topic"> [1.0]
 ```xml
+<category>
+    <pattern>HOW DO YOU KNOW THAT</pattern>
+    <topic>FISHING</topic>
+    <template>
+        My father taught me when I was young.
+    </template>
+</category>
 ```
 See Also: [that](#that)
 
 ## that<a name="that"> [1.0]
 ```xml
+<category>
+    <pattern>PLEASE GO ON</pattern>
+    <that>ELIZA FOR PRESIDENT</that>
+    <template>
+        She is old enough, because she was born in 1966. And she was born in the U.S.
+    </template>
+</category>
 ```
 See Also: [topic](#topic)
 
