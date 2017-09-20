@@ -19,10 +19,12 @@ Program-Y comes with its own set of additional tags which are not part of the of
 
 This section provides detailed descriptions and examples for all currently supported AIML pattern nodes. The number after the name in [] brackets indicates which version of AIML the tag first appeared.
 
+For details on pattern matching precedence rules, see [AIML Pttern Matching](./AIML-Pattern-Matching)
+
 ## bot<a name="bot"> [1.0]
 This tag allows you to match a word against a pre-loaded bot predicate. These predicates are stored in properties.txt in the config folder as name:value pairs
 
-In the example below, there will be a match if the user enters a sentence "I LIVE IN LONDON", and the repdicate value for location is also London.
+In the example below, there will be a match if the user enters a sentence "I LIVE IN LONDON", and the predicate value for location is also London.
 
 ```xml
 <category>
