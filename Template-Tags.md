@@ -181,8 +181,8 @@ In the example below, if a variable with name 'name' was set to TIMMY, and a var
     <template>
     <learn>
       <think>
-          <set var="name><star /></set>
-          <set var="animal><star index="2 /></set>
+          <set var="name"><star /></set>
+          <set var="animal"><star index="2 /></set>
       </think>
       <category>
         <pattern>WHO IS
@@ -315,8 +315,8 @@ See Also: [date](#date)
     <template>
     <learn>
       <think>
-          <set var="name><star /></set>
-          <set var="animal><star index="2 /></set>
+          <set var="name"><star /></set>
+          <set var="animal"><star index="2 /></set>
       </think>
       <category>
         <pattern>WHO IS
@@ -344,8 +344,8 @@ See Also; [eval](#eval), [learnf](#learnf)
     <template>
     <learnf>
       <think>
-          <set var="name><star /></set>
-          <set var="animal><star index="2 /></set>
+          <set var="name"><star /></set>
+          <set var="animal"><star index="2 /></set>
       </think>
       <category>
         <pattern>WHO IS
