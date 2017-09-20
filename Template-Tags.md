@@ -139,22 +139,23 @@ See Also: [get](#get), [set](#set)
 <condition><name>property</name>...</condition>
 <li value="a">X</li>
 <li value="b">Y</li>
-<li>Z</li>				<- Default value if no condition met
+<li>Z</li>				<!-- Default value if no condition met -->
 ```
 
 Type 3
+```
 <condition>
 <li name='1' value="a">X</li>
 <li value="b"><name>1</name>Y</li>
 <li name="1"><value>b</value>Z</li>
 <li><name>1</name><value>b</value>Z</li>
-<li>Z<l/i>				<- Default value if no condition met
+<li>Z<l/i>				<!-- Default value if no condition met -->
 </condition>
 ```
 
 ### Looping
 Type 2 and Type 3 only
-<loop> tag embedded in <li> tag
+`<loop>` tag embedded in `<li>` tag
 
 
 ## date<a name="date"> [1.0]
