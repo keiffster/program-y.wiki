@@ -171,11 +171,34 @@ Removes an element of knowledge from the RDF data store. The element will either
 See Also: [addtriple](#addtriple), [select](#select), [uniq](#uniq), [RDF Support](./RDF)
 
 ## eval<a name="eval"> [1.0]
+Typically used as part of learn or learnf tags. Eval evaluates the contained tags returning the textualised content.
+
+In the example below, if a variable with name 'name' was set to TIMMY, and a variable 'animal' was set to dog, then evaluation of this learn node would then see a new category 'learnt' to match 'WHO IS TIMMY' with a response, 'YOUR DOG'
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>REMEMBER * IS MY PET *</pattern>
     <template>
-    </template>
+    <learn>
+      <think>
+          <set var="name><star /></set>
+          <set var="animal><star index="2 /></set>
+      </think>
+      <category>
+        <pattern>WHO IS
+            <eval>
+                <get var="name"/>
+            </eval>
+        </pattern>
+        <template>
+            Your
+            <eval>
+                <get var="animal"/>
+            </eval>.
+        </template>
+      </category>
+    </learn>
+  </template>
 </category>
 ```
 See Also: [learn](#learn), [learnf](#learnf)
@@ -288,19 +311,56 @@ See Also: [date](#date)
 ## learn<a name="learn"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>REMEMBER * IS MY PET *</pattern>
     <template>
-    </template>
-</category>
-```
+    <learn>
+      <think>
+          <set var="name><star /></set>
+          <set var="animal><star index="2 /></set>
+      </think>
+      <category>
+        <pattern>WHO IS
+            <eval>
+                <get var="name"/>
+            </eval>
+        </pattern>
+        <template>
+            Your
+            <eval>
+                <get var="animal"/>
+            </eval>.
+        </template>
+      </category>
+    </learn>
+  </template>
+</category>```
 See Also; [eval](#eval), [learnf](#learnf)
 
 ## learnf<a name="learnf"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>REMEMBER * IS MY PET *</pattern>
     <template>
-    </template>
+    <learnf>
+      <think>
+          <set var="name><star /></set>
+          <set var="animal><star index="2 /></set>
+      </think>
+      <category>
+        <pattern>WHO IS
+            <eval>
+                <get var="name"/>
+            </eval>
+        </pattern>
+        <template>
+            Your
+            <eval>
+                <get var="animal"/>
+            </eval>.
+        </template>
+      </category>
+    </learnf>
+  </template>
 </category>
 ```
 See Also: [eval](#eval), [learn](#learn)
