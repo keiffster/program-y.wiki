@@ -20,6 +20,10 @@ Program-Y comes with its own set of additional tags which are not part of the of
 This section provides detailed descriptions and examples for all currently supported AIML pattern nodes. The number after the name in [] brackets indicates which version of AIML the tag first appeared.
 
 ## bot<a name="bot"> [1.0]
+This tag allows you to match a word against a pre-loaded bot predicate. These predicates are stored in properties.txt in the config folder as name:value pairs
+
+In the example below, there will be a match if the user enters a sentence "I LIVE IN LONDON", and the repdicate value for location is also London.
+
 ```xml
 <category>
     <pattern>I LIVE IN <bot name="location" /></pattern
@@ -28,9 +32,11 @@ This section provides detailed descriptions and examples for all currently suppo
     </template>
 </category>
 ```
-See Also: 
+See Also: [iset](#iset) [set](#set)
 
 ## iset<a name="iset"> [1.0]
+The iset tag is shorthand version of set. You would use an iset when you have a small number of set members that may only be used once in the entire grammar and you don't want to create a set file and have the set loaded at start time.
+
 ```xml
 <category>
     <pattern>I LIVE IN <iset words="ENGLAND, IRELAND, SCOTLAND, WALES" /></pattern
@@ -39,7 +45,7 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
+See Also: [bot](#bot) [set](#set)
 
 ## oneormore<a name="oneormore"> [1.0]
 ```xml
@@ -57,7 +63,7 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
+See Also: [zeroormore](#zeroormore)
 
 ## priority<a name="priority"> [1.0]
 ```xml
@@ -68,7 +74,7 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
+See Also: [word](#word)
 
 ## regex<a name="regex"> [1.0]
 ```xml
@@ -86,7 +92,6 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
 
 ## set<a name="set"> [1.0]
 ```xml
@@ -97,17 +102,17 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
+See Also: [bot](#bot) [iset](#iset)
 
 ## topic<a name="topic"> [1.0]
 ```xml
 ```
-See Also: 
+See Also: [that](#that)
 
 ## that<a name="that"> [1.0]
 ```xml
 ```
-See Also: 
+See Also: [topic](#topic)
 
 ## word<a name="word"> [1.0]
 ```xml
@@ -118,7 +123,7 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
+See Also: [priority](#priority)
 
 ## zeroormore<a name="zeroormore"> [1.0]
 ```xml
@@ -136,4 +141,4 @@ See Also:
     </template>
 </category>
 ```
-See Also: 
+See Also: [oneormore](#oneormore)
