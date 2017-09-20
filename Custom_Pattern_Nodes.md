@@ -22,7 +22,7 @@ iset = programy.parser.pattern.nodes.iset.PatternISetNode
 regex = programy.parser.pattern.nodes.regex.PatternRegexNode 
 ```
 
-Each Pattern Tag inherits from the base class programy.parser.pattern.nodes.base.PatternNode. This is quite a large base class and encapsulates both parsing of raw xml into the node attributes, but also the matching a word to the type of node during pattern evaluation.
+Each Pattern Tag inherits from the base class `programy.parser.pattern.nodes.base.PatternNode`. This is quite a large base class and encapsulates both parsing of raw xml into the node attributes, but also the matching a word to the type of node during pattern evaluation.
 
 The key methods to override include
 
