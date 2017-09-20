@@ -63,7 +63,7 @@ See Also: [bot](#bot) [set](#set)
     </template>
 </category>
 ```
-See Also: [zeroormore](#zeroormore)
+See Also: [zeroormore](#zeroormore), [Precedence](./AIML-Pattern-Matching)
 
 ## priority<a name="priority"> [1.0]
 ```xml
@@ -155,4 +155,4 @@ See Also: [priority](#priority)
     </template>
 </category>
 ```
-See Also: [oneormore](#oneormore)
+See Also: [oneormore](#oneormore), [Precedence](./AIML-Pattern-Matching)
