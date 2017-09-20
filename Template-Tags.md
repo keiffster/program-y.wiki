@@ -125,13 +125,37 @@ Provides read only access to a list of bot properties. These are typically loade
 See Also: [get](#get), [set](#set)
 
 ## condition<a name="condition"> [1.0]
+### Type1
 ```xml
-<category>
-    <pattern>XXX</pattern>
-    <template>
-    </template>
-</category>
+<condition name="property" value="v">X</condition>,
+<condition name="property"><value>v</value>X</condition>,
+<condition value="v"><name>property</name>X</condition>, and
+<condition><name>property</name><value>v</value>X</condition>
 ```
+
+### Type 2
+```
+<condition name="property">...</condition>
+<condition><name>property</name>...</condition>
+<li value="a">X</li>
+<li value="b">Y</li>
+<li>Z</li>				<- Default value if no condition met
+```
+
+Type 3
+<condition>
+<li name='1' value="a">X</li>
+<li value="b"><name>1</name>Y</li>
+<li name="1"><value>b</value>Z</li>
+<li><name>1</name><value>b</value>Z</li>
+<li>Z<l/i>				<- Default value if no condition met
+</condition>
+```
+
+### Looping
+Type 2 and Type 3 only
+<loop> tag embedded in <li> tag
+
 
 ## date<a name="date"> [1.0]
 Provides a mechanism to automatically generate a range of date and time strings. The format attribute supports Python datetime string formatting. For further information see Python documentation for [datetime](https://docs.python.org/3.6/library/datetime.html)
