@@ -1,27 +1,3 @@
-# Supported Tags
-The parser supports a full set of AIML tags which are defined in the system included pattern_nodes.conf. You can modify this file to change the implementation of the node, or to add you own nodes. NOTE: This should be for advanced users only as changing a node implementation can seriously impact the performance and operation of the parser
-
-
-```
-#AIML 1.0
-root = programy.parser.pattern.nodes.root.PatternRootNode
-word = programy.parser.pattern.nodes.word.PatternWordNode
-priority = programy.parser.pattern.nodes.priority.PatternPriorityWordNode
-oneormore = programy.parser.pattern.nodes.oneormore.PatternOneOrMoreWildCardNode
-topic = programy.parser.pattern.nodes.topic.PatternTopicNode
-that = programy.parser.pattern.nodes.that.PatternThatNode
-template = programy.parser.pattern.nodes.template.PatternTemplateNode
-
-#AIML 2.0
-zeroormore = programy.parser.pattern.nodes.zeroormore.PatternZeroOrMoreWildCardNode
-set = programy.parser.pattern.nodes.set.PatternSetNode
-bot = programy.parser.pattern.nodes.bot.PatternBotNode
-
-#Program-Y
-iset = programy.parser.pattern.nodes.iset.PatternISetNode
-regex = programy.parser.pattern.nodes.regex.PatternRegexNode 
-```
-
 <table>
   <tr>
     <th>Tag</th>
