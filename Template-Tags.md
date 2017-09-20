@@ -1,3 +1,6 @@
+# Index
+This is the list of all currently supported AIML Templates by Program-Y
+
 * [addtriple](#addtriple)
 * [authorise](#authorise)
 * [bot](#bot)
@@ -48,6 +51,8 @@
 * [vocabulary](#vocabulary)
 * [word](#word)
 * [xml](#xml)
+
+# Descriptions
 
 ## addtriple<a name="addtriple"> [2.0]
 The 'addtriple' adds another element to the RDF knowledge base. RDF elements comprise of 3 items; subject, predicate and object. For more information see the section on [RDF Support](./RDF)
