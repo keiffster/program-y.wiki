@@ -65,7 +65,7 @@ Description
     </template>
 </category>
 ```
-See Also: [deletetriple](#deletetriple), [select](#select), [uniq](#uniq)
+See Also: [deletetriple](#deletetriple), [select](#select), [uniq](#uniq), [RDF Support](./RDF)
 
 ## authorise<a name="authorise"> [1.0]
 Allows a developer to wrap template tags in role authorisation. If the user asking the question does not have the role specified role then they cannot execute the template. For more details see [Security](./Security)
@@ -133,7 +133,7 @@ See Also: [interval](#interval)
     </template>
 </category>
 ```
-See Also: [addtriple](#addtriple), [select](#select), [uniq](#uniq)
+See Also: [addtriple](#addtriple), [select](#select), [uniq](#uniq), [RDF Support](./RDF)
 
 ## eval<a name="eval"> [1.0]
 ```xml
@@ -426,7 +426,7 @@ See Also: [bot](#bot), [get](#get)
     </template>
 </category>
 ```
-See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [uniq](#uniq)
+See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [uniq](#uniq), [RDF Support](./RDF)
 
 ## size<a name="size"> [1.0]
 ```xml
@@ -494,7 +494,7 @@ See Also: [sr](#sr), [srai](#srai), [sraix](#sraix)
     </template>
 </category>
 ```
-See Also: star, topic, star, thatstar, topicstar
+See Also: [star](#star), [topic](#topic), [thatstar](#thatstar), [topicstar](#topicstar)
 
 ## thatstar<a name="thatstar"> [1.0]
 ```xml
@@ -504,7 +504,7 @@ See Also: star, topic, star, thatstar, topicstar
     </template>
 </category>
 ```
-See Also: star, that, topic, star, topicstar
+See Also: [star](#star), [topic](#topic), [thatstar](#thatstar), [topicstar](#topicstar) 
 
 ## think<a name="think"> [1.0]
 ```xml
@@ -523,7 +523,7 @@ See Also: star, that, topic, star, topicstar
     </template>
 </category>
 ```
-See Also: star, topic, star, thatstar
+See Also: [star](#star), [topic](#topic), [that](#that), [thatstar](#thatstar)
 
 ## uniq<a name="uniq"> [2.0]
 ```xml
@@ -533,7 +533,7 @@ See Also: star, topic, star, thatstar
     </template>
 </category>
 ```
-See Also: addtriple, deletetriple, search, select
+See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [select](#](#)), [RDF Support](./RDF)
 
 ## uppercase<a name="uppercase"> [1.0]
 ```xml
@@ -543,7 +543,7 @@ See Also: addtriple, deletetriple, search, select
     </template>
 </category>
 ```
-See Also: lowercase
+See Also: [lowercase](#lowercase)
 
 ## vocabulary<a name="vocabulary"> [1.0]
 ```xml
@@ -553,7 +553,7 @@ See Also: lowercase
     </template>
 </category>
 ```
-See Also: size
+See Also: [size](#size)
 
 ## word<a name="word"> [1.0]
 ```xml
