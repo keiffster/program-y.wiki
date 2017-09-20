@@ -154,10 +154,17 @@ Provides a mechanism to automatically generate a range of date and time strings.
 See Also: [interval](#interval)
 
 ## deletetriple<a name="deletetriple"> [2.0]
+Removes an element of knowledge from the RDF data store. The element will either have been loaded at startup, or added via the [addtriple](#addtriple) tag.
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>REMOVE * IS A * </pattern>
     <template>
+        <deletetriple>
+            <subj><star /></star>
+            <pred>isA</pred>
+            <obj><star index="2"/></obj>
+        <deletetriple>
     </template>
 </category>
 ```
