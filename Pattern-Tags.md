@@ -19,7 +19,7 @@ Program-Y comes with its own set of additional tags which are not part of the of
 
 This section provides detailed descriptions and examples for all currently supported AIML pattern nodes. The number after the name in [] brackets indicates which version of AIML the tag first appeared.
 
-For details on pattern matching precedence rules, see [AIML Pttern Matching](./AIML-Pattern-Matching)
+For details on pattern matching precedence rules, see [AIML Pattern Matching](./AIML-Pattern-Matching)
 
 ## bot<a name="bot"> [1.0]
 This tag allows you to match a word against a pre-loaded bot predicate. These predicates are stored in properties.txt in the config folder as name:value pairs
@@ -52,16 +52,16 @@ See Also: [bot](#bot) [set](#set)
 ## oneormore<a name="oneormore"> [1.0]
 ```xml
 <category>
-    <pattern>_</pattern
+    <pattern>HELLO _</pattern
     <template>
-        XXX
+        Hi There
     </template>
 </category>
 
 <category>
-    <pattern>*</pattern
+    <pattern>Hello *</pattern
     <template>
-        XXX
+        Ho There
     </template>
 </category>
 ```
@@ -70,9 +70,9 @@ See Also: [zeroormore](#zeroormore), [Precedence](./AIML-Pattern-Matching)
 ## priority<a name="priority"> [1.0]
 ```xml
 <category>
-    <pattern>$WORD</pattern
+    <pattern>HELLO $THERE</pattern
     <template>
-        XXX
+        Hi there
     </template>
 </category>
 ```
@@ -144,16 +144,16 @@ See Also: [priority](#priority)
 ## zeroormore<a name="zeroormore"> [1.0]
 ```xml
 <category>
-    <pattern>^</pattern
+    <pattern>Hello ^</pattern
     <template>
-        XXX
+        Hi there
     </template>
 </category>
 
 <category>
-    <pattern>#</pattern
+    <pattern>Hello #</pattern
     <template>
-        XXX
+        Hi there
     </template>
 </category>
 ```
