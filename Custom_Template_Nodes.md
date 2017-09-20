@@ -59,8 +59,8 @@ Each Template Tag inherits from the base class `programy.parser.template.nodes.b
 
 The key methods to override include
 
-* def parse_expression(self, graph, expression) - Parses an ET.Element xml structure into the node, throwing appropriate exceptions as needed
-* def resolve_to_string(self, bot, clientid) - Resolves the node to a string, always called by resolve()
-* def resolve(self, bot, clientid) - Called by the brain to resolve individual template nodes to a string. Resolutions are chained together to create a response sentence
-* def to_string(self) - Provides a string version of the node for debugging and writing to brain tree in text mode
-* def to_xml(self, bot, clientid) - Provides an xml version of the node. This is used for a variety of purposes including writing aiml files as part of learnf and writing XML version of the braintree to file
+* `def parse_expression(self, graph, expression)` - Parses an ET.Element xml structure into the node, throwing appropriate exceptions as needed
+* `def resolve_to_string(self, bot, clientid)` - Resolves the node to a string, always called by resolve()
+* `def resolve(self, bot, clientid)` - Called by the brain to resolve individual template nodes to a string. Resolutions are chained together to create a response sentence
+* `def to_string(self)` - Provides a string version of the node for debugging and writing to brain tree in text mode
+* `def to_xml(self, bot, clientid)` - Provides an xml version of the node. This is used for a variety of purposes including writing aiml files as part of learnf and writing XML version of the braintree to file
