@@ -53,6 +53,9 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [xml](#xml)
 
 # Descriptions
+This section provides detailed descriptions and examples for all currently supported AIML Template nodes. The number after the name in [] brackets indicates which version of AIML the tag first appeared.
+
+Most nodes take additional data either as attributes or xml child elements, where this occurs, the examples show all possible variations
 
 ## addtriple<a name="addtriple"> [2.0]
 The 'addtriple' adds another element to the RDF knowledge base. RDF elements comprise of 3 items; subject, predicate and object. For more information see the section on [RDF Support](./RDF)
@@ -73,7 +76,7 @@ Description
 See Also: [deletetriple](#deletetriple), [select](#select), [uniq](#uniq), [RDF Support](./RDF)
 
 ## authorise<a name="authorise"> [1.0]
-Allows a developer to wrap template tags in role authorisation. If the user asking the question does not have the role specified role then they cannot execute the template. For more details see [Security](./Security)
+Allows a developer to wrap template tags in role authorization. If the user asking the question does not have the role specified role then they cannot execute the template. For more details see [Security](./Security)
 
 In the example below, if the role 'root' then they cannot ask for the list of words the Bot knows.
 
@@ -102,10 +105,20 @@ In addition, the tag can take an additional parameter to specify a specific srai
 See Also: [Security](./Security)
 
 ## bot<a name="bot"> [1.0]
+Provides read only access to a list of bot properties. These are typically loaded from the file properties.txt on system start up and are used to define bot personality characteristics
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>WHAT IS YOUR NAME</pattern>
     <template>
+        My name is <bot name="botname" />
+    </template>
+</category>
+
+<category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template>
+        My name is <bot><name>botname</name></bot>
     </template>
 </category>
 ```
@@ -121,10 +134,20 @@ See Also: [get](#get), [set](#set)
 ```
 
 ## date<a name="date"> [1.0]
+Provides a mechanism to automatically generate a range of date and time strings. The format attribute supports Python datetime string formatting. For further information see Python documentation for [datetime](https://docs.python.org/3.6/library/datetime.html)
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>WHAT IS THE DATE</pattern>
     <template>
+        Today is <date format="%B %d, %Y" />
+    </template>
+</category>
+
+<category>
+    <pattern>WHAT IS THE DATE</pattern>
+    <template>
+        Today is <date><format>%B %d, %Y</format></date>
     </template>
 </category>
 ```
