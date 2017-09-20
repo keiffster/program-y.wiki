@@ -253,8 +253,9 @@ See Also: [learn](#learn), [learnf](#learnf)
 ## explode<a name="explode"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>EXPLODE *</pattern>
     <template>
+        <explode><star /></explode>
     </template>
 </category>
 ```
@@ -273,8 +274,16 @@ See Also: [rest](#rest)
 ## extension<a name="extension"> [Program-Y]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>
+        BANK BALANCE *
+    </pattern>
     <template>
+        <srai>
+            SHOW_BALANCE
+            <extension path="programy.extensions.banking.balance.BankingBalanceExtension">
+                <star />
+            </extension>
+        </srai>
     </template>
 </category>
 ```
@@ -282,8 +291,9 @@ See Also: [rest](#rest)
 ## formal<a name="formal"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY NAME IS * * </pattern>
     <template>
+        Hello Mr <formal><star /></formal> <formal><star index="2"/></formal>
     </template>
 </category>
 ```
