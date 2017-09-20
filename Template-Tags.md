@@ -50,25 +50,51 @@
 * [xml](#xml)
 
 ## addtriple<a name="addtriple"> [2.0]
+The 'addtriple' adds another element to the RDF knowledge base. RDF elements comprise of 3 items; subject, predicate and object. For more information see the section on [RDF Support](./RDF)
+
 Description
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>* is a *</pattern>
     <template>
+        <addtriple>
+            <subj><star /></star>
+            <pred>isA</pred>
+            <obj><star index="2"/></obj>
+        <addtriple>
     </template>
 </category>
 ```
-See Also: deletetriple, select, uniq
+See Also: [deletetriple](#deletetriple), [select](#select), [uniq](#uniq)
 
 ## authorise<a name="authorise"> [1.0]
+Allows a developer to wrap template tags in role authorisation. If the user asking the question does not have the role specified role then they cannot execute the template. For more details see [Security](./Security)
+
+In the example below, if the role 'root' then they cannot ask for the list of words the Bot knows.
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>LIST VOCABULARY</pattern>
     <template>
+          <authorise role="root">
+              <vocabulary />
+          </authorise
     </template>
 </category>
+
+In addition, the tag can take an additional parameter to specify a specific srai to execute if authorization fails
+
+<category>
+    <pattern>LIST VOCABULARY</pattern>
+    <template>
+          <authorise role="root" denied_srai="ACCESS_DENIED">
+              <vocabulary />
+          </authorise
+    </template>
+</category>
+
 ```
-See Also: authentication
+See Also: [Security](./Security)
 
 ## bot<a name="bot"> [1.0]
 ```xml
@@ -78,7 +104,7 @@ See Also: authentication
     </template>
 </category>
 ```
-See Also: get, set
+See Also: [get](#get), [set](#set)
 
 ## condition<a name="condition"> [1.0]
 ```xml
@@ -97,7 +123,7 @@ See Also: get, set
     </template>
 </category>
 ```
-See Also: interval
+See Also: [interval](#interval)
 
 ## deletetriple<a name="deletetriple"> [2.0]
 ```xml
@@ -107,7 +133,7 @@ See Also: interval
     </template>
 </category>
 ```
-See Also: addtriple, select, uniq
+See Also: [addtriple](#addtriple), [select](#select), [uniq](#uniq)
 
 ## eval<a name="eval"> [1.0]
 ```xml
@@ -117,7 +143,7 @@ See Also: addtriple, select, uniq
     </template>
 </category>
 ```
-See Also: learn, learnf
+See Also: [learn](#learn), [learnf](#learnf)
 
 ## explode<a name="explode"> [1.0]
 ```xml
@@ -127,7 +153,7 @@ See Also: learn, learnf
     </template>
 </category>
 ```
-See Also: implode
+See Also: [implode](#implode)
 
 ## first<a name="first"> [1.0]
 ```xml
@@ -137,7 +163,7 @@ See Also: implode
     </template>
 </category>
 ```
-See Also: rest
+See Also: [rest](#rest)
 
 ## extension<a name="extension"> [Program-Y]
 ```xml
@@ -174,7 +200,7 @@ See Also: rest
     </template>
 </category>
 ```
-See Also: normalize
+See Also: [normalize](#normalize)
 
 ## get<a name="get"> [1.0]
 ```xml
@@ -184,7 +210,7 @@ See Also: normalize
     </template>
 </category>
 ```
-See Also: bot, set
+See Also: [bot](#bot), [set](#set)
 
 ## id<a name="id"> [1.0]
 ```xml
@@ -203,7 +229,7 @@ See Also: bot, set
     </template>
 </category>
 ```
-See Also: explode
+See Also: [explode](#explode)
 
 ## input<a name="input"> [1.0]
 ```xml
@@ -222,7 +248,7 @@ See Also: explode
     </template>
 </category>
 ```
-See Also: date
+See Also: [date](#date)
 
 ## learn<a name="learn"> [1.0]
 ```xml
@@ -232,7 +258,7 @@ See Also: date
     </template>
 </category>
 ```
-See Also; eval, learnf
+See Also; [eval](#eval), [learnf](#learnf)
 
 ## learnf<a name="learnf"> [1.0]
 ```xml
@@ -242,7 +268,7 @@ See Also; eval, learnf
     </template>
 </category>
 ```
-See Also: eval, learn
+See Also: [eval](#eval), [learn](#learn)
 
 ## log<a name="log"> [Program-Y]
 ```xml
@@ -261,7 +287,7 @@ See Also: eval, learn
     </template>
 </category>
 ```
-See Also: uppercase
+See Also: [uppercase](#uppercase)
 
 ## map<a name="map"> [1.0]
 ```xml
@@ -280,7 +306,7 @@ See Also: uppercase
     </template>
 </category>
 ```
-See Also: denormalize
+See Also: [denormalize](#denormalize)
 
 ## oob<a name="oob"> [1.0]
 ```xml
@@ -290,7 +316,7 @@ See Also: denormalize
     </template>
 </category>
 ```
-See Also: xml
+See Also: [xml](#xml)
 
 ## person<a name="person"> [1.0]
 ```xml
@@ -300,7 +326,7 @@ See Also: xml
     </template>
 </category>
 ```
-See Also: person2
+See Also: [person2](#person2)
 
 ## person2<a name="person2"> [1.0]
 ```xml
@@ -310,7 +336,7 @@ See Also: person2
     </template>
 </category>
 ```
-See Also: person
+See Also: [person](#person)
 
 ## program<a name="program"> [1.0]
 ```xml
@@ -342,7 +368,7 @@ See Also: person
     </template>
 </category>
 ```
-See Also: response
+See Also: [response](#response)
 
 ## response<a name="response"> [1.0]
 ```xml
@@ -352,7 +378,7 @@ See Also: response
     </template>
 </category>
 ```
-See Also: request
+See Also: [request](#request)
 
 ## rest<a name="rest"> [1.0]
 ```xml
@@ -362,7 +388,7 @@ See Also: request
     </template>
 </category>
 ```
-See Also: first
+See Also: [first](#first)
 
 ## set<a name="set"> [1.0]
 ```xml
@@ -372,7 +398,7 @@ See Also: first
     </template>
 </category>
 ```
-See Also: bot, get
+See Also: [bot](#bot), [get](#get)
 
 ## search<a name="search"> [2.0]
 ```xml
@@ -382,7 +408,6 @@ See Also: bot, get
     </template>
 </category>
 ```
-See Also: addtriple, deletetriple, select, uniq
 
 ## sentence<a name="sentence"> [1.0]
 ```xml
@@ -401,7 +426,7 @@ See Also: addtriple, deletetriple, select, uniq
     </template>
 </category>
 ```
-See Also: addtriple, deletetriple, search, uniq
+See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [uniq](#uniq)
 
 ## size<a name="size"> [1.0]
 ```xml
@@ -420,7 +445,7 @@ See Also: addtriple, deletetriple, search, uniq
     </template>
 </category>
 ```
-See Also: star, srai, sraix
+See Also: [star](#star), [srai](#srai), [sraix](#sraix)
 
 ## srai<a name="srai"> [1.0]
 ```xml
@@ -430,7 +455,7 @@ See Also: star, srai, sraix
     </template>
 </category>
 ```
-See Also: star, sr, sraix
+See Also: [star](#star), [sr](#sr), [sraix](#sraix)
 
 ## sraix<a name="sraix"> [2.0]
 ```xml
@@ -440,7 +465,7 @@ See Also: star, sr, sraix
     </template>
 </category>
 ```
-See Also: star, sr, sraix,
+See Also: [star](#star), [sr](#sr), [srai](#srai)
 
 ## star<a name="star"> [1.0]
 ```xml
@@ -450,7 +475,7 @@ See Also: star, sr, sraix,
     </template>
 </category>
 ```
-See Also: sr, srai, sraix
+See Also: [sr](#sr), [srai](#srai), [sraix](#sraix)
 
 ## system<a name="system"> [2.0]
 ```xml
