@@ -125,6 +125,7 @@ Provides read only access to a list of bot properties. These are typically loade
 See Also: [get](#get), [set](#set)
 
 ## condition<a name="condition"> [1.0]
+
 ### Type1
 ```xml
 <condition name="property" value="v">X</condition>,
@@ -142,7 +143,7 @@ See Also: [get](#get), [set](#set)
 <li>Z</li>				<!-- Default value if no condition met -->
 ```
 
-Type 3
+### Type 3
 ```
 <condition>
 <li name='1' value="a">X</li>
