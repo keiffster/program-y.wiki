@@ -333,7 +333,8 @@ See Also: [date](#date)
       </category>
     </learn>
   </template>
-</category>```
+</category>
+```
 See Also; [eval](#eval), [learnf](#learnf)
 
 ## learnf<a name="learnf"> [1.0]
