@@ -21,36 +21,81 @@ This section provides detailed descriptions and examples for all currently suppo
 
 ## bot<a name="bot"> [1.0]
 ```xml
+<category>
+    <pattern>I LIVE IN <bot name="location" /></pattern
+    <template>
+        Hey I live there too!
+    </template>
+</category>
 ```
 See Also: 
 
 ## iset<a name="iset"> [1.0]
 ```xml
+<category>
+    <pattern>I LIVE IN <iset words="ENGLAND, IRELAND, SCOTLAND, WALES" /></pattern
+    <template>
+        Thats great, I live in the UK too!
+    </template>
+</category>
 ```
 See Also: 
 
 ## oneormore<a name="oneormore"> [1.0]
 ```xml
+<category>
+    <pattern>_</pattern
+    <template>
+        XXX
+    </template>
+</category>
+
+<category>
+    <pattern>*</pattern
+    <template>
+        XXX
+    </template>
+</category>
 ```
 See Also: 
 
 ## priority<a name="priority"> [1.0]
 ```xml
+<category>
+    <pattern>$WORD</pattern
+    <template>
+        XXX
+    </template>
+</category>
 ```
 See Also: 
 
 ## regex<a name="regex"> [1.0]
 ```xml
+<category>
+    <pattern><regex pattern="^.*$" /></pattern
+    <template>
+        XXX
+    </template>
+</category>
+
+<category>
+    <pattern><regex template="XXXX" /></pattern
+    <template>
+        XXX
+    </template>
+</category>
 ```
 See Also: 
 
 ## set<a name="set"> [1.0]
 ```xml
-```
-See Also: 
-
-## template<a name="template"> [1.0]
-```xml
+<category>
+    <pattern>I LIVE IN <set name="united_kingdom" /></pattern
+    <template>
+        Thats great, I live in the UK too!
+    </template>
+</category>
 ```
 See Also: 
 
@@ -66,10 +111,29 @@ See Also:
 
 ## word<a name="word"> [1.0]
 ```xml
+<category>
+    <pattern>HELLO</pattern
+    <template>
+        Hi there!
+    </template>
+</category>
 ```
 See Also: 
 
 ## zeroormore<a name="zeroormore"> [1.0]
 ```xml
+<category>
+    <pattern>^</pattern
+    <template>
+        XXX
+    </template>
+</category>
+
+<category>
+    <pattern>#</pattern
+    <template>
+        XXX
+    </template>
+</category>
 ```
 See Also: 
