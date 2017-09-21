@@ -17,7 +17,6 @@
   * [Pattern Matching](./AIML-Pattern-Matching)
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](./Template-Tags)
-  * [New Tags](./New-Tags-Proposal)
   * [Debugging Your AIML](./Debugging-Your-AIML)
 * [Creating Your Own Bot](./Creating-Your-Own-Bot)
 * [Configuration](./Configuration)
