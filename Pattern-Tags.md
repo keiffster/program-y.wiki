@@ -50,6 +50,12 @@ The iset tag is shorthand version of set. You would use an iset when you have a 
 See Also: [bot](#bot) [set](#set)
 
 ## oneormore<a name="oneormore"> [1.0]
+Matches one or more words until either end of sentence or another match is made.
+
+In the example below, the grammar will match any sentence that starts with 'HELLO' and 1 or more additional words
+
+There are 2 one or more characters which are used to control matching precedence. '_' is matched before set, bot iset, regex and words, but * is matched after these. For more details see [AIML Pattern Matching](./AIML-Pattern-Matching)
+ 
 ```xml
 <category>
     <pattern>HELLO _</pattern
@@ -142,6 +148,12 @@ See Also: [topic](#topic)
 See Also: [priority](#priority)
 
 ## zeroormore<a name="zeroormore"> [1.0]
+Matches zero or more words until either end of sentence or another match is made.
+
+In the example below, the grammar will match any sentence that is either 'HELLO' or a sentence that starts with 'HELLO' and 1 or more additional words
+
+There are 2 one or more characters which are used to control matching precedence. '^' is matched before set, bot iset, regex and words, but # is matched after these. For more details see [AIML Pattern Matching](./AIML-Pattern-Matching)
+
 ```xml
 <category>
     <pattern>Hello ^</pattern
