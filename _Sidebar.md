@@ -38,13 +38,6 @@
   * [XMPP](./XMPP-Client)
   * [REST](./REST-Client)
   * [Web Chat](./WebChat-Client)
-  * Skype for Business - 3rd Party
-  * Slack - TBD
-  * Facebook - TBD
-  * Skype - TBD
-  * SMS - TBD
-  * IRC - TBD
-  * HuBot - TBD
   * [Test Runner](./TestRunner-Client)
 * External Services
   * Pandora
