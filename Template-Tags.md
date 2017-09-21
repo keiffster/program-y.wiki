@@ -5,10 +5,10 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [authorise](#authorise)
 * [bot](#bot)
 * [condition](#condition)
-  * Type 1
-  * Type 2
-  * Type 3
-  * Looping
+  * [Type 1](#type1)
+  * [Type 2](#type2)
+  * [Type 3](#type3)
+  * [Looping](#looping)
 * [date](#date)
 * [deletetriple](#deletetriple)
 * [eval](#eval)
@@ -131,7 +131,7 @@ See Also: [get](#get), [set](#set)
 ## condition<a name="condition"> [1.0]
 A condition allows you to control the flow within the processing of the template providing conditional logic around the resulting response that is generated. All conditions work on the value of predicates, either global ones controlled through get/set name or local ones controlled through get/ser var.
 
-### Type1
+### Type1<a name="type1">
 The first type of condition is a boolean statement that executes the included template tags if the value is true and does nothing if the value is false. There are a number of ways the tag can be defined in XML, all 4 of the following statements are syntactically equal returning the value 'X' if the value of the predicate property is 'v'
 
 ```xml
@@ -141,7 +141,7 @@ The first type of condition is a boolean statement that executes the included te
 <condition><name>property</name><value>v</value>X</condition>
 ```
 
-### Type 2
+### Type 2<a name="type2">
 The second type of condition acts like a case or a switch statement in some programming languages. Whereby a single predicate is checked in turn for specific values. As soon as one of the conditions is true, the contained value in then returned. If no value matches, then the parser checks if there is a default value and if so returns that, otherwise it returns no content.
 
 In the example below, both conditions are syntactically equivalent and will return X if predicate called property has value a, and b if it has value Y, otherwise the statement will return the default value Z.
@@ -161,7 +161,7 @@ In the example below, both conditions are syntactically equivalent and will retu
 </condition>
 ```
 
-### Type 3
+### Type 3<a name="type3">
 The third form of a condition statement is very much like a nested set of if statements in most programming languages. Each condition to be checked defined as a 'li' tag is checked in turn. Each statement may have different predicate names and values. As soon as one of the conditions is true further processing of the li items stops.
 
 ```xml
@@ -174,7 +174,7 @@ The third form of a condition statement is very much like a nested set of if sta
 </condition>
 ```
 
-### Looping
+### Looping<a name="looping">
 Type 2 and Type 3 only
 It is possible to loop round in the conditions statement in both Type 2 and Type 3 condition statements. This is controlled through the use of <loop> tag. 
 
@@ -297,6 +297,10 @@ Give a list of words returns the first word. The opposite of rest which returns 
 See Also: [rest](#rest)
 
 ## extension<a name="extension"> [Program-Y]
+An extension provides the mechanism to call out to the underlying Python system Program-Y is developed in. An extension is essentially made up of a full Python module path to a Python class which implements the `programy.extensions.Extension` interface.
+
+For more information on how to build your own extensions see the wiki page [Extensions](./Extensions).
+
 ```xml
 <category>
     <pattern>
