@@ -127,6 +127,14 @@ In the example below, the set file united_kindgom.txt contains the works England
 See Also: [bot](#bot), [iset](#iset)
 
 ## topic<a name="topic"> [1.0]
+A topic element in the grammar allows you to restrict the matching when the topic value also matches. A topic is defined using the set templat tag as follows
+```
+<set name="topic">FISHING</set
+```
+A question matching applies the topic first before seeing if there is a more general match. This is useful when you want to match the same question, for different contexts each of which require a different answer.
+
+In the example below, the match occurs if the user asks the question "How do you know that?" in the context of talking to the bot about fishing. Given that a previous answers has set the topic as part of its response
+
 ```xml
 <category>
     <pattern>HOW DO YOU KNOW THAT</pattern>
@@ -136,7 +144,7 @@ See Also: [bot](#bot), [iset](#iset)
     </template>
 </category>
 ```
-See Also: [that](#that)
+See Also: [that](#that), [set](./Template-Tags#set)
 
 ## that<a name="that"> [1.0]
 ```xml
