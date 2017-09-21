@@ -88,19 +88,25 @@ In the example below, if there existed additional patterns for HELLO *, HELLO * 
 ```
 See Also: [word](#word)
 
-## regex<a name="regex"> [1.0]
+## regex<a name="regex"> [Program-Y]
+An Program-y specific extension to pattern matching which allows you to allow regular expressions instead of specific words. One area where this is useful is in handling the difference between UK-English and American-English spelling.
+
+Regex is availble as 2 options, the first is by specifying the regular expression as the 'pattern' attribute as below 
+
 ```xml
 <category>
-    <pattern><regex pattern="^.*$" /></pattern
+    <pattern>I DID NOT <regex pattern="^REALI[Z|S]E$" /> IT WAS THAT</pattern
     <template>
-        XXX
+        OK, what did you think it was?
     </template>
 </category>
-
+```
+The second option is to specify the name of a template which is stored within regex.txt file in the config folder. This options allows you to reuse the same regular expression in multiple places without having to copy the actual expression to each location
+```
 <category>
-    <pattern><regex template="XXXX" /></pattern
+    <pattern>I DID NOT <regex template="realise" /> IT WAS THAT</pattern
     <template>
-        XXX
+        OK, what did you think it was?
     </template>
 </category>
 ```
