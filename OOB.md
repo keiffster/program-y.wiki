@@ -1,6 +1,6 @@
 Out of band processing is a combination of a dynamically loaded class and associated configuration. For each OOB node that you want to use you need to develop and associated Python class. The base class to subclass and build on is defined as the following
 
-```
+```python
 import xml.etree.ElementTree as ET
 
 class OutOfBandProcessor(object):
@@ -28,7 +28,7 @@ class OutOfBandProcessor(object):
 
 As an example, here we have an Out Of Band capability to send an email from your client device, the OOB AIML is as follows
 
-```
+```xml
 <oob>
     <email>
         <to>recipient</to>
@@ -40,7 +40,7 @@ As an example, here we have an Out Of Band capability to send an email from your
 
 The class that implements this would look similar to the following, the only addition to make this work would be to subclass the class before and implement the execute_oob_command() method to send and email
 
-```
+```python
 class EmailOutOfBandProcessor(OutOfBandProcessor):
 
     def __init__(self):
@@ -75,7 +75,7 @@ class EmailOutOfBandProcessor(OutOfBandProcessor):
 
 To make this work, you add the following configuration to config.aiml
 
-```
+```yaml
     oob:
       email:
         classname: programy.utils.oob.email.EmailOutOfBandProcessor
