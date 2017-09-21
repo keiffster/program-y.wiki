@@ -105,7 +105,7 @@ In addition, the tag can take an additional parameter to specify a specific srai
 See Also: [Security](./Security)
 
 ## bot<a name="bot"> [1.0]
-Provides read only access to a list of bot properties. These are typically loaded from the file properties.txt on system start up and are used to define bot personality characteristics
+Provides read-only access to a list of bot properties. These are typically loaded from the file properties.txt on system startup and are used to define bot personality characteristics
 
 ```xml
 <category>
@@ -125,16 +125,23 @@ Provides read only access to a list of bot properties. These are typically loade
 See Also: [get](#get), [set](#set)
 
 ## condition<a name="condition"> [1.0]
+A condition allows you to control the flow within the processing of the template providing conditional logic around the resulting response that is generated. All conditions work on the value of predicates, either global ones controlled through get/set name or local ones controlled through get/ser var.
 
 ### Type1
+The first type of condition is a boolean statement that executes the included template tags if the value is true and does nothing if the value is false. There are a number of ways the tag can be defined in XML, all 4 of the following statements are syntactically equal returning the value 'X' if the value of the predicate property is 'v'
+
 ```xml
-<condition name="property" value="v">X</condition>,
-<condition name="property"><value>v</value>X</condition>,
-<condition value="v"><name>property</name>X</condition>, and
+<condition name="property" value="v">X</condition>
+<condition name="property"><value>v</value>X</condition>
+<condition value="v"><name>property</name>X</condition>
 <condition><name>property</name><value>v</value>X</condition>
 ```
 
 ### Type 2
+The second type of condition acts like a case or a switch statement in some programming languages. Whereby a single predicate is checked in turn for specific values. As soon as one of the conditions is true, the contained value in then returned. If no value matches, then the parser checks if there is a default value and if so returns that, otherwise it returns no content.
+
+In the example below, both conditions are syntactically equivalent and will return X if predicate called property has value a, and b if it has value Y, otherwise the statement will return the default value Z.
+
 ```xml
 <condition name="property">
     <li value="a">X</li>
@@ -151,6 +158,8 @@ See Also: [get](#get), [set](#set)
 ```
 
 ### Type 3
+The third form of a condition statement is very much like a nested set of if statements in most programming languages. Each condition to be checked defined as a 'li' tag is checked in turn. Each statement may have different predicate names and values. As soon as one of the conditions is true further processing of the li items stops.
+
 ```xml
 <condition>
     <li name='1' value="a">X</li>
@@ -163,7 +172,10 @@ See Also: [get](#get), [set](#set)
 
 ### Looping
 Type 2 and Type 3 only
-`<loop>` tag embedded in `<li>` tag
+It is possible to loop round in the conditions statement in both Type 2 and Type 3 condition statements. This is controlled through the use of <loop> tag. 
+
+In Type 2, if no default value is specified and a loop tag is encountered at the end, then the parser will re-evaluate the entire condition again. Typically this is useful when the child elements of each li tag do more than just return text and instead may carry our operations that set the predicate under test to a different value.
+
 ```xml
 <condition name="property">
     <li value="a">X</li>
@@ -171,6 +183,9 @@ Type 2 and Type 3 only
     <loop />		            <!-- Loop if no condition met -->
 </condition>
 ```
+
+In Type 3, the loop tag is embedded as one of the li child elements and acts like an else statement. If the condition containing the loop proves to be false, then the loop causes the entire condition to be evaluated from the start again.
+
 ```xml
 <condition name="property">
     <li value="a">X</li>
@@ -178,7 +193,6 @@ Type 2 and Type 3 only
     <li>Z</li>			
 </condition>
 ```
-
 
 ## date<a name="date"> [1.0]
 Provides a mechanism to automatically generate a range of date and time strings. The format attribute supports Python datetime string formatting. For further information see Python documentation for [datetime](https://docs.python.org/3.6/library/datetime.html)
@@ -251,6 +265,10 @@ In the example below, if a variable with name 'name' was set to TIMMY, and a var
 See Also: [learn](#learn), [learnf](#learnf)
 
 ## explode<a name="explode"> [1.0]
+Turns the contents of each word contained within the talk into a series single character words separated by spaces.
+
+So for example 'FRED' would explode to 'F R E D', and 'Hello There' would explode to 'H e l l o T h e r e'.
+
 ```xml
 <category>
     <pattern>EXPLODE *</pattern>
@@ -262,10 +280,13 @@ See Also: [learn](#learn), [learnf](#learnf)
 See Also: [implode](#implode)
 
 ## first<a name="first"> [1.0]
+Give a list of words returns the first word. The opposite of rest which returns all but the first word. Usefully for iterating through a series of words in conjunction with the rest tag. Return NIL if there are no more words to return.
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY NAME IS * </pattern>
     <template>
+        Your first name is <first><star /></star>
     </template>
 </category>
 ```
@@ -533,11 +554,16 @@ See Also: [response](#response)
 ```
 See Also: [request](#request)
 
-## rest<a name="rest"> [1.0]
+## rest<a name="rest"> [2.0]
+Given a series of words returns all but the first word. Provides the opposite functionality to the first tag.
+
+For example given a list of words 'HELLO TO  YOU', will return 'TO YOU'. When used in conjunction with first, it allows the developer to iterate through an indefinite list of words. Return NIL if there are no more words to return.
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY NAME IS * </pattern>
     <template>
+        Your middle and/or last names are <rest><star /></rest>
     </template>
 </category>
 ```
