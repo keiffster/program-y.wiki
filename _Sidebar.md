@@ -25,6 +25,7 @@
 * [Out of Band](./OOB)
 * [RDF Support](./RDF)
 * [Dynamic Sets, Maps & Vars](./Dynamics)
+* [Extensions](./Extensions)
 * [Pre & Post Processors](./Processors)
 * [Custom Nodes](./Custom_Nodes)
   * [Pattern Nodes](./Custom_Pattern_Nodes)
