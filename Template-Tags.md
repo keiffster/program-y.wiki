@@ -5,10 +5,10 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [authorise](#authorise)
 * [bot](#bot)
 * [condition](#condition)
-** Type 1
-** Type 2
-** Type 3
-** Looping
+  * Type 1
+  * Type 2
+  * Type 3
+  * Looping
 * [date](#date)
 * [deletetriple](#deletetriple)
 * [eval](#eval)
