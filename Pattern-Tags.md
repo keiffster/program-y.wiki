@@ -141,6 +141,10 @@ See Also: [that](#that)
 See Also: [topic](#topic)
 
 ## word<a name="word"> [1.0]
+The most basic matching operator in AIML, as simple as it sounds, any word without any special character or definition will be matched like for like regardless of case. 
+
+In the example below, this grammar would match HELLO, hello, Hello, and even HeLlO.
+
 ```xml
 <category>
     <pattern>HELLO</pattern
