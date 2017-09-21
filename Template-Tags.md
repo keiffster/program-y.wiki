@@ -11,13 +11,13 @@ This is the list of all currently supported AIML Templates by Program-Y
   * [Looping](#looping)
 * [date](#date)
 * [deletetriple](#deletetriple)
+* [denormalize](#denormalize)
 * [eval](#eval)
 * [explode](#explode)
 * [first](#first)
 * [extension](#extension)
 * [formal](#formal)
 * [gender](#gender)
-* [denormalize](#denormalize)
 * [id](#id)
 * [implode](#implode)
 * [input](#input)
@@ -126,6 +126,7 @@ Provides read-only access to a list of bot properties. These are typically loade
     </template>
 </category>
 ```
+Uses: properties.txt
 See Also: [get](#get), [set](#set)
 
 ## condition<a name="condition"> [1.0]
@@ -235,6 +236,20 @@ Removes an element of knowledge from the RDF data store. The element will either
 ```
 See Also: [addtriple](#addtriple), [select](#select), [uniq](#uniq), [RDF Support](./RDF)
 
+## denormalize<a name="denormalize"> [1.0]
+During pre processing of the input text, the parser converts various characters and combinations of characters into distinct words. For example 'github.com' will be converted to 'github dot com' by looking for matches in the mappings contained in dernormalize.txt
+
+```xml
+<category>
+    <pattern>MY URL IS *</pattern>
+    <template>
+        OK, I have a look at <denormalize><star /></denormalize>
+    </template>
+</category>
+```
+Uses: config/denormalize.txt
+See Also: [normalize](#normalize)
+
 ## eval<a name="eval"> [1.0]
 Typically used as part of learn or learnf tags. Eval evaluates the contained tags returning the textualised content.
 
@@ -318,6 +333,8 @@ For more information on how to build your own extensions see the wiki page [Exte
 ```
 
 ## formal<a name="formal"> [1.0]
+The formal tag will capitialise every distinct word contained between its tags.
+
 ```xml
 <category>
     <pattern>MY NAME IS * * </pattern>
@@ -328,25 +345,22 @@ For more information on how to build your own extensions see the wiki page [Exte
 ```
 
 ## gender<a name="gender"> [1.0]
-```xml
-<category>
-    <pattern>XXX</pattern>
-    <template>
-    </template>
-</category>
-```
+The gender tags uses the contents of the `gender.txt` file to change gender of the text contained. The file is a set and a gender change is only actioned if there is match within the gender set.
 
-## denormalize<a name="denormalize"> [1.0]
 ```xml
-<category>
-    <pattern>XXX</pattern>
+<category>  
+    <pattern>DOES IT BELONG TO *</pattern>  
     <template>
-    </template>
+        No, it belongs to <gender><star/></gender>
+    </template>  
 </category>
 ```
-See Also: [normalize](#normalize)
+Uses: config/gender.txt
 
 ## get<a name="get"> [1.0]
+get name
+get var
+
 ```xml
 <category>
     <pattern>XXX</pattern>
@@ -359,8 +373,9 @@ See Also: [bot](#bot), [set](#set)
 ## id<a name="id"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>Tell me you name</pattern>
     <template>
+        <id />
     </template>
 </category>
 ```
@@ -368,8 +383,9 @@ See Also: [bot](#bot), [set](#set)
 ## implode<a name="implode"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>Implode the acronym *</pattern>
     <template>
+        <implode><star /></implode>
     </template>
 </category>
 ```
@@ -378,8 +394,9 @@ See Also: [explode](#explode)
 ## input<a name="input"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>What was my question</pattern>
     <template>
+        You question was <input />
     </template>
 </category>
 ```
@@ -387,8 +404,13 @@ See Also: [explode](#explode)
 ## interval<a name="interval"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>AGE IN YEARS</pattern>   
     <template>
+        <interval format="%B %d, %Y">
+            <style>years</style>
+            <from><bot name="birthdate"/></from>
+            <to><date format="%B %d, %Y" /></to>
+        </interval>
     </template>
 </category>
 ```
@@ -453,19 +475,35 @@ See Also; [eval](#eval), [learnf](#learnf)
 See Also: [eval](#eval), [learn](#learn)
 
 ## log<a name="log"> [Program-Y]
+Logging levels are, and are equivalent to Python logging
+* error
+* warning
+* debug
+* info
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>HELLO *</pattern>
     <template>
+        <log>You said hello</log>
     </template>
 </category>
+
+<category>
+    <pattern>Goodbye *</pattern>
+    <template>
+        <log level="error">You said goodbye</log>
+    </template>
+</category>
+
 ```
 
 ## lowercase<a name="lowercase"> [1.0]
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>HELLO *</pattern>
     <template>
+        <lowercase><star /></lowercase>
     </template>
 </category>
 ```
