@@ -6,7 +6,7 @@ Program-Y provides 2 key elements of security
 
 Authentication takes place directly within brain within the core code. Each time a user asks a question, the method ask_question() is called. One of its parameters is 'clientid' which is the id associated with the user asking the question. For clients like console this is always 'console' but for more online clients such as webchat, xmpp or twitter, its up to the developer to decide which id to use and how to make sure clientid is set appropriately ( more on this to follow )
  
-```
+```python
     def ask_question(self, bot, clientid, sentence) -> str:
 
         if self.authentication is not None:
@@ -18,7 +18,7 @@ Authentication takes place directly within brain within the core code. Each time
 
 The authentication service is defined in a dynamically loaded class, the base class of which is defined as follows 
 
-```
+```python
 class Authenticator(object):
 
     def __init__(self, configuration: BrainSecurityConfiguration):
@@ -39,7 +39,7 @@ A very simple implementation of this class is a class that only authenticates th
 
 More advanced classes would call an external service to check the client id was truly authenticated.
 
-```
+```python
 class ClientIdAuthenticationService(Authenticator):
 
     def __init__(self, configuration: BrainSecurityConfiguration):
@@ -76,7 +76,7 @@ class ClientIdAuthenticationService(Authenticator):
 
 The configuration to enable this capability is held within brain seection of config.yaml, within the security sub section as follows
 
-```
+```yaml
 brain:
     security:
         authentication:
@@ -97,7 +97,7 @@ Authorisation is currently implemented via basic User, Group and Role model, def
 
 The base class for all authorisation is defined as
 
-```
+```python
 class Authoriser(object):
 
     def __init__(self, configuration: BrainSecurityConfiguration):
@@ -116,7 +116,7 @@ class Authoriser(object):
 
 A basic implementation of this base class which performs User, Group and ROle based authorisation is as follows
 
-```
+```python
 class BasicUserGroupAuthorisationService(Authoriser):
 
     def __init__(self, config: BrainSecurityConfiguration):
@@ -148,7 +148,7 @@ class BasicUserGroupAuthorisationService(Authoriser):
 
 Configuration is defined as
 
-```
+```yaml
     security:
         authorisation:
             classname: programy.utils.security.authorise.usergroupsauthorisor.BasicUserGroupAuthorisationService
@@ -158,7 +158,7 @@ Configuration is defined as
 
 Format of the roles file is as follows
 
-```
+```yaml
 users:
   console:
     roles:
@@ -180,7 +180,7 @@ groups:
 
 To wrap an AIML grammar in authorisation, wrap the template in an 'authorise' tag, an example of which is shown below. Here if 'ALLOW ACCESS' is asked and the user does not have the 'root' role associated with them then grammar defined in denied_srai.
 
-```
+```xml
 	<category>
 		<pattern>ALLOW ACCESS</pattern>
 		<template>
