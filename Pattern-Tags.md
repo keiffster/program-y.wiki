@@ -149,7 +149,9 @@ See Also: [that](#that), [set](./Template-Tags#set), [think](./Template-Tags#thi
 ## that<a name="that"> [1.0]
 A 'that' tag allows the bot to continue a conversation, by matching a response both the question asked, and the response given in the previous sentence.
 
-In the example below, a previous question will have resulted in the response "Eliza for president", if the user then asks "Please go on", the bot can provide a more contextual response as part of a natural conversation with context
+That is always set by the bot and will also be the most recent response given by the bot.
+
+In the example below, a previous question will have resulted in the response "Eliza for president", if the user then asks "Please go on", the bot can provide a more contextual response as part of a natural conversation with context.
 
 ```xml
 <category>
