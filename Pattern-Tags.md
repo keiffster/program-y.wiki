@@ -112,6 +112,10 @@ The second option is to specify the name of a template which is stored within re
 ```
 
 ## set<a name="set"> [1.0]
+Allows a match against a set of related words. Sets are defined as a list of words, and each stored in the /sets folder in config. The name of the set is the name of the file containing the set of works, minus the extension.
+
+In the example below, the set file united_kindgom.txt contains the works England, Ireland, Scotland and Wales. Any of these at the end of the sentence "I live in ..." would therefore match.
+
 ```xml
 <category>
     <pattern>I LIVE IN <set name="united_kingdom" /></pattern
