@@ -34,7 +34,7 @@ In the example below, there will be a match if the user enters a sentence "I LIV
     </template>
 </category>
 ```
-See Also: [iset](#iset) [set](#set)
+See Also: [iset](#iset), [set](#set)
 
 ## iset<a name="iset"> [1.0]
 The iset tag is shorthand version of set. You would use an iset when you have a small number of set members that may only be used once in the entire grammar and you don't want to create a set file and have the set loaded at start time.
@@ -47,7 +47,7 @@ The iset tag is shorthand version of set. You would use an iset when you have a 
     </template>
 </category>
 ```
-See Also: [bot](#bot) [set](#set)
+See Also: [bot](#bot), [set](#set)
 
 ## oneormore<a name="oneormore"> [1.0]
 Matches one or more words until either end of sentence or another match is made.
@@ -124,7 +124,7 @@ In the example below, the set file united_kindgom.txt contains the works England
     </template>
 </category>
 ```
-See Also: [bot](#bot) [iset](#iset)
+See Also: [bot](#bot), [iset](#iset)
 
 ## topic<a name="topic"> [1.0]
 ```xml
