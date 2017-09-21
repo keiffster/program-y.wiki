@@ -129,7 +129,7 @@ See Also: [bot](#bot), [iset](#iset)
 ## topic<a name="topic"> [1.0]
 A topic element in the grammar allows you to restrict the matching when the topic value also matches. A topic is defined using the set templat tag as follows
 ```
-<set name="topic">FISHING</set
+<think><set name="topic">FISHING</set></think>
 ```
 A question matching applies the topic first before seeing if there is a more general match. This is useful when you want to match the same question, for different contexts each of which require a different answer.
 
@@ -144,9 +144,13 @@ In the example below, the match occurs if the user asks the question "How do you
     </template>
 </category>
 ```
-See Also: [that](#that), [set](./Template-Tags#set)
+See Also: [that](#that), [set](./Template-Tags#set), [think](./Template-Tags#think)
 
 ## that<a name="that"> [1.0]
+A 'that' tag allows the bot to continue a conversation, by matching a response both the question asked, and the response given in the previous sentence.
+
+In the example below, a previous question will have resulted in the response "Eliza for president", if the user then asks "Please go on", the bot can provide a more contextual response as part of a natural conversation with context
+
 ```xml
 <category>
     <pattern>PLEASE GO ON</pattern>
