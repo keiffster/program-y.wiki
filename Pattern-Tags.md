@@ -74,6 +74,10 @@ There are 2 one or more characters which are used to control matching precedence
 See Also: [zeroormore](#zeroormore), [Precedence](./AIML-Pattern-Matching)
 
 ## priority<a name="priority"> [1.0]
+Sometimes there is an exact match there we want to process a head of any wild card, set, bot or regex mapping. The priority character provides this mechanism. By preceeding a word with '$' the parser will always check for this word before applying any other matching patterns
+
+In the example below, if there existed additional patterns for HELLO *, HELLO * FRIEND, etc, the priority grammar below would guarantee that HELLO THERE would be captured by that grammar
+
 ```xml
 <category>
     <pattern>HELLO $THERE</pattern
