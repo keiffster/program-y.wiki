@@ -39,7 +39,7 @@
   * [REST](./REST-Client)
   * [Web Chat](./WebChat-Client)
   * [Test Runner](./TestRunner-Client)
-* External Services
+* [External Services](./External_Services)
   * Pandora
   * Pannous
   * [News](./NewsAPI)
