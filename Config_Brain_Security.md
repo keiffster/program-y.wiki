@@ -1,6 +1,6 @@
 # Brain Security Configuration
 
-```
+```yaml
    security:
         authentication:
             classname: programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService
