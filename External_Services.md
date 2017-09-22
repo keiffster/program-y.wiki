@@ -7,7 +7,7 @@ The list of available endpoints that have been implemented and tested with Progr
 * [Pandora](./External-Pandora)
 * [Pannous](./External-Pannous)
 * [Wikipedia](./External-Wikipedia)  
-* [Generic Rest](./External-Rest)
+* [Generic REST](./External-Rest)
 
 ## Building Your Own Service
 Each external service is represented by a Python Object which must inherit from
