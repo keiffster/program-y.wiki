@@ -9,3 +9,7 @@ Both Pattern and Template nodes configuration are stored within a configuration 
 
 The system carries its own internal version of these files in case they are not included in the /config directory. Thes files should never be modifed as they can affect the operation of the program.  However, all provided core bots, Rose, Alice2, Professor and Y-Bot ship with these files. Its these files you should modify or add your own nodes as needed.
 
+  * [Pattern Nodes](./Custom-Pattern-Nodes)
+  * [Template Nodes](./Custom-Template-Nodes)
+
+
