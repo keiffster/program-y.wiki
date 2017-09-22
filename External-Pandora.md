@@ -18,9 +18,9 @@ Where XXXXXXXXXXX is the license key you obtained by registering with Pandora
 in terms of using Pandora service, the following AIML will call Pandora bot and display the response given
 ```xml
 <category>
-    <pattern>WHAT DO YOU KNOW ABOUT *</pattern>
+    <pattern>ASKPANDORA *</pattern>
     <template>
-        <sraix service="pannous">WHAT IS <star/></sraix>
+        <sraix service="PANDORA"><star /></sraix>
     </template>
 </category>
 ```
