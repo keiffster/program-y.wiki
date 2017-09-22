@@ -3,7 +3,7 @@ Programy ( and all AIML 2 compliant Bots ) is driven by a number of content file
 * Multiple Files. Where configuration needs an unknown number of files, these are specified as a directory, file pattern and flag to search further sub directories under the primary directory.
 * Single Files. Where only a known single file is required the configuration option is a full path definition to the file itself.
 
-```
+```yaml
     files:
         aiml:
             files: $BOT_ROOT/aiml
