@@ -104,7 +104,7 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
 
 ## Set Files
 Set files are used by the 'set' tag. The name of the file (minus the extension) becomes the name of the set. For example animals.txt, creates a set called 'animals' made up of all the animals listed in the file. This would then be used in a pattern node as follows
-```
+```xml
 <pattern>
    What is * <set name="animals" />
 </pattern>
@@ -139,7 +139,7 @@ Set files are used by the 'set' tag. The name of the file (minus the extension) 
 
 ## Map Files
 Map files are used by the 'map' tag. The name of the file (minus the extension) becomes the name of the map. For example opposite.txt, creates a set called 'opposite' made up of all the opposite mappings in the file. This would then be used in a template node as follows
-```
+```xml
 <template>
    The opposite of <star /> is <map name="opposite" /><star/></map>
 </template>
