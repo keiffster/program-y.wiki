@@ -38,12 +38,12 @@ When the configuration file is loaded for the first time, the $BOT_ROOT is repla
     * [OOB](./Config_Brain_OOB)
     * [Dynamic Sets, Map & Vars](./Config_Dynamics)
   * [Clients](./Config_Clients)
-    * Console
+    * [Console](./Config_Clients_Console)
     * [REST](./Config_Clients_Rest)
     * [Web Chat](./Config_Clients_WebChat)
     * [Twitter](./Config_Clients_Twitter)
     * [XMPP](./Config_Clients_XMPP)
       * [Google Hangouts]()
-    * Facebook
+
 
 
