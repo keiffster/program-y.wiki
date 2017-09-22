@@ -5,8 +5,9 @@ This service provides access to the Pandora Bot API which is described in full d
 In terms of configuration, all that is required is the following options added to the services section of config.yaml
 ```yaml
     services:
-            classname: programy.services.pannous.PannousService
-            url: http://weannie.pannous.com/api
+        Pandora:
+            classname: programy.services.pandora.PandoraService
+            url: http://www.pandorabots.com/pandora/talk-xml
 ```
 In addition the following addition to license.keys is required
 ```ini
