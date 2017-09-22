@@ -1,4 +1,5 @@
 # Overview
+The WebChat client provides a very basic HTML based chat client. 
 
 ## Running the Client
 
