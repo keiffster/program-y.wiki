@@ -2,7 +2,7 @@
 The parser supports a full set of AIML tags which are defined in the system included pattern_nodes.conf. You can modify this file to change the implementation of the node, or to add you own nodes. NOTE: This should be for advanced users only as changing a node implementation can seriously impact the performance and operation of the parser
 
 
-```
+```yaml
 #AIML 1.0
 root = programy.parser.pattern.nodes.root.PatternRootNode
 word = programy.parser.pattern.nodes.word.PatternWordNode
