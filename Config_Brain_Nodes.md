@@ -1,6 +1,6 @@
 Brain Configuration Node Definitions
 
-```
+```yaml
     nodes:
       pattern_nodes: $BOT_ROOT/config/pattern_nodes.conf
       template_nodes: $BOT_ROOT/config/template_nodes.conf
