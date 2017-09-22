@@ -49,7 +49,7 @@
   * [Getting Started](./Y-Bot-Getting-Started)
   * [Core Grammars](./Y-Bot-Core-Grammar)
   * [Personality](./Y-Bot-Personality)
-  * Extensions
+  * [Extensions](./Extensions)
     * [Banking](./Y-Bot-Banking-Extensions)
     * [Energy](./Y-Bot-Energy-Extensions)
     * [GeoCoding](./Y-Bot-GeoCode-Extensions)
