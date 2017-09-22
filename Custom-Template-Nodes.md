@@ -1,6 +1,6 @@
 The parser supports a full set of AIML tags which are defined in the system included template_nodes.conf. You can modify this file to change the implementation of the node, or to add you own nodes. NOTE: This should be for advanced users only as changing a node implementation can seriously impact the performance and operation of the parser
 
-```
+```ini
 word = programy.parser.template.nodes.word.TemplateWordNode
 authorise = programy.parser.template.nodes.authorise.TemplateAuthoriseNode
 random = programy.parser.template.nodes.rand.TemplateRandomNode
