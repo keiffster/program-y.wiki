@@ -1,5 +1,7 @@
-# VERSION IS NEAR !!!
+# VERSION 1.0.0 IS COMING !!!
 With the release of 0.99.3 I think we are getting into the final stages of v1.0.0 release. This has been a huge effort so thanks to everyone who has, who is and who will contribute to this milestone release. I've spent the last few days going through the documentation and making it as comprehensive as I can. Every Pattern and Template node now has a full description of its use, along with all configuration options, clients, extensions and external services. The final stages will see a more detailed AIML tutorial to get you started.
+
+Based on current commitments it looks like V1.0.0 will be launched 1st October.
 
 # Artificial Intelligence Markup Language
 
