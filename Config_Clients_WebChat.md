@@ -16,20 +16,20 @@ webchat:
   </tr>
   <tr>
     <td>host</td>
-    <td></td>
-    <td></td>
+    <td>DNS name or ip address of the host</td>
+    <td>pandora.com</td>
     <td></td>
   </tr>
   <tr>
     <td>port</td>
-    <td></td>
-    <td></td>
+    <td>Optional port of the bot</td>
+    <td>8080</td>
     <td></td>
   </tr>
   <tr>
     <td>debug</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Execute the REST server in debug mode</td>
+    <td>[True|False]</td>
+    <td>False</td>
   </tr>
 </table>
