@@ -3,7 +3,7 @@
 ## Running the Client
 
 To run the client, use a derivative of the following script
-``bash
+```bash
     #! /bin/sh
     clear
     export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
