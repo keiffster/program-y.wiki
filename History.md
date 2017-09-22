@@ -2,7 +2,7 @@ In a previous life I help build a chatbot for an energy company to help answer b
 
 That bot was based on a Python 2.x version of an AIML 1.0 interpreter that I converted to Python 3 and then heavily modified to support a wide range of additional features and capabilities. Most of which have now been added to AIML 2.0 spec. However no one has yet built a fully functional Python 3.x interpreter, hence this project.
 
-Unfortunately, the people in charge did see the value of long-term investment in the platform both to keep it relevant as new conversations were needed as the business grew and also as a team we became more experience in how our customers interacted with our platform. It's now a shadow of its former self, with poor comprehension and responsiveness
+Unfortunately, the people in charge did not see ( or comprehend ) the value of long-term investment in the platform both to keep it relevant as new conversations were needed as the business grew and also as a team we became more experience in how our customers interacted with our platform. It's now a shadow of its former self, with poor comprehension and responsiveness
 
 So I started from scratch and decided it was be a great experience to build an AIML 2.x fully compliant Bot, again in Python but built using proper software engineering standards and covered from day 1 by comprehensive unit and integration tests. This is Program-Y
 
