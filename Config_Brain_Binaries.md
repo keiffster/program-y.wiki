@@ -1,6 +1,6 @@
 # Brain Configuration Binary File Settings
 
-```
+```yaml
     binaries:
       save_binary: false
       load_binary: false
