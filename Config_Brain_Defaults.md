@@ -1,6 +1,6 @@
 # Brain Configuration Defaults
 
-```
+```yaml
     defaults:
       default-get: unknown
       default-property: unknown
