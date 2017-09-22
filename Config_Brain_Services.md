@@ -3,7 +3,7 @@ Programy provides the ability to define a number of services which can then be c
 
 The configuration has therefore been extracted into the config file, and all that is required in the 'sraix' tag is to define the service name.
 
-```
+```yaml
   brain:
     services:
         REST:
