@@ -48,33 +48,33 @@ As well as modifying the get tag to handle the data, RDF support also seems to h
 
 ### Loading Data
 As described above AIML 2 and therefore Program-Y uses the triples file define in the config as follows
-```
+```yaml
 brain:
     files:
         triples: $BOT_ROOT/config/triples.txt
 ```
 
 ### Creating Data
-In addition to loading data at startup you can dynamically create new triples during program eexeuction with the add triple tag
-```
+In addition to loading data at startup you can dynamically create new triples during program exeuction with the add triple tag
+```xml
 <addtriple>
   <subj>Subject</subj><pred>Predicate</pred><obj>Object</obj>
 </addtriple>
-
-eg.
+```
+The follow example shows how to add characteristics of animals to the RDF set
+```xml
 <addtriple>
   <subj>cow</subj><pred>sound</pred><obj>moo</obj>
 </addtriple>
 <addtriple>
   <subj>dog</subj><pred>sound</pred><obj>woof</obj>
 </addtriple>
-
 ```
 Warning, this data is not persistent and will be list when the program exits
 
 ### Deleting Data
 You can delete any RDF triple stored in memory with the deletetriple tag. This can delete not just those added with addtriple, but also those loaded through the triples file.
-```
+```xml
 <deletetriple>
   <subj></subj><pred></pred><obj></obj>
 </deletetriple>
@@ -87,7 +87,7 @@ If you specify just the subject then all triples for that subject will be delete
 
 #### Simple Query
 The simplest form of query is define the values of all three elements of the RDF triple; subject, predicate and object.
-```
+```xml
 <select>
     <q><subj></subj><pred></pred><obj></obj></q>
 </select>
@@ -96,7 +96,7 @@ If match if made, then the Subject is returned as proof of discovery
 
 #### Simple Query with Variables
 If you want to return more than a single variable or receive a list of elements which match you need to use variables.Variables are defined between the var tag and are always proceeded with the ?. The variables are then specified in the query. 
-```
+```xml
 <select>
     <vars>?x ?y .... </vars>
     <q><subj></subj><pred></pred><obj></obj></q>
@@ -105,7 +105,7 @@ If you want to return more than a single variable or receive a list of elements 
 A variable allows you to get all combinations of triples that match the specified data and then the variables allow you to see every combination of data that matched
 
 As an example, we want to query all animals and how many legs they have
-```
+```xml
 <select>
     <vars>?x ?y</vars>
     <q><subj>?x</subj><pred>legs</pred><obj>?y</obj></q>
@@ -117,7 +117,7 @@ BIRD 2
 LION 4
 ZEBRA 4
 This would actually be returned as a single string as follows, to enable further SRAI processing to take place.
-```
+```xml
 MONKEY 2 BIRD 2 LION 4 ZEBRA 4
 ```
 
@@ -125,7 +125,7 @@ MONKEY 2 BIRD 2 LION 4 ZEBRA 4
 If you need to form more complex queries then RDF support allows you to chain multiple queries together, each one is combined as an 'and' query. We can also see below that there are 2 types of queries
 * q - Returns results that match the parameters
 * notq - Returns results that do not match the parameters
-```
+```xml
 <select>
     <vars>?x ?y .... </vars>
     <q><subj></subj><pred></pred><obj></obj></q>
@@ -136,7 +136,7 @@ If you need to form more complex queries then RDF support allows you to chain mu
 #### Fetching Data
 The 'tuple' element is always a child of the 'get' element as follows, and allows you to query data that was previously generated from an RDF 'select' element
 
-```
+```xml
 <get var="?x">
     <tuple>
         <first><get var="tuples" /></first>
@@ -152,7 +152,7 @@ The encoding to json/pickle is done in the <select> tag, which takes the array o
 
 A select element is used like an SQL SELECT statement to create a data set This is typically included inside a 'set' element to set a variable as defined above and shown as an example below
 
-```
+```xml
 <set var="tuples>
     <select>
         <vars>?x ?y</vars>
