@@ -1,17 +1,23 @@
-# Running the Client
+# Overview
+
+## Running the Client
 
 To run the client, use a derivative of the following script
 
+```bash
     #! /bin/sh
     clear
     export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
     python3 ../../src/programy/clients/rest.py --config ./config.yaml --cformat yaml --logging ./logging.yaml --debug
+```
 
-# Configuration Settings
+### Using Curl
+```bash
+curl 'http://localhost:5000/api/v1.0/ask?question=hello+world&sessionid=1234567890'
+```
 
-    rest:
-      host: 127.0.0.1
-      port: 5000
-      debug: false
 
-    * [REST](./Config_Clients_Rest)
+
+## Configuration Settings
+
+Configuration settings are described in the Wiki page [REST Configuration](./Config_Clients_Rest)
