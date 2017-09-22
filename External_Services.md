@@ -46,7 +46,7 @@ When a sraix tag is encountered the the class defined in classname is loaded and
 <category>
     <pattern>CHECK STATUS OF *<pattern>
     <template>
-        <sraix service="myservice"><star/></sraix>
+        Status of <star /> is <sraix service="myservice"><star/></sraix>
     </template>
 </category>
 ```
