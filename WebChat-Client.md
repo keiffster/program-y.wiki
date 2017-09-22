@@ -1,5 +1,5 @@
 # Overview
-The WebChat client provides a very basic HTML based chat client. 
+The WebChat client provides a very basic HTML based chat client. The client uses a combination of the Python Flask library and some basic Javascript/Ajax on the client. It is by no way meant to be a fully features and production ready web client. Instead, it is designed to show how a web client could be integrated.
 
 ## Running the Client
 
