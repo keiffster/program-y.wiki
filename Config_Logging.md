@@ -4,6 +4,7 @@ Program-Y using Python logging for all logging output. For a full description of
 
 The current logging file is as follows and is a good start which logs all output to /tmp/y-bot.log
 
+```yaml
     version: 1
     disable_existing_loggers: False
 
@@ -21,3 +22,4 @@ The current logging file is as follows and is a good start which logs all output
       level: DEBUG
       handlers:
           - file
+```
