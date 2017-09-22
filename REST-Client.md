@@ -13,3 +13,5 @@ To run the client, use a derivative of the following script
       host: 127.0.0.1
       port: 5000
       debug: false
+
+    * [REST](./Config_Clients_Rest)
