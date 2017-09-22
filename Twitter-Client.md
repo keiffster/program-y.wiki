@@ -1,7 +1,7 @@
-# Overview
+## Overview
 The curent Twitter client uses a polling mechanism as provided by the Python package tweepy, it is envisaged in the future that this will have streaming added to it. This is in the backlog and is likely to make it into a 1.x release
 
-# Running the Client
+## Running the Client
 The client is derived from the following Python class
 ```python
     programy.clients.twitter.TwitterBotClient
@@ -15,7 +15,7 @@ python3 ../../src/programy/clients/twitter.py --config ./config.yaml --cformat y
 ```
 The configuration settings can be found in the wiki page [Twitter Configuration](./Config_Clients_Twitter).
 
-# License Key Settings
+## License Key Settings
 
 In addition to configuration settings, there are a number of Twitter-specific license keys. These are stored in license.keys in the /config file. However, for security reasons, this file is excluded from Github and you'll need to create your own with the following settings
 
@@ -26,6 +26,8 @@ In addition to configuration settings, there are a number of Twitter-specific li
     TWITTER_ACCESS_TOKEN = xxxxxxxxxxxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     TWITTER_ACCESS_TOKEN_SECRET = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
+
+## Permissions
 These keys and secrets come from registering as a developer on Twitter, creating an app and then following the instructions to create Consumer And Access tokens and secrets. Please note that a Bot needs specific permissions, so please make sure that you set the access to 'Read, Write and Access direct messages'
 
 ```
