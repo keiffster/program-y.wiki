@@ -1,7 +1,6 @@
-## Available External Servics
+## Available External Services
 
-* Pandora
-* Pannous
-* [News](./NewsAPI)
-* [Weather](./Met-Officer-Weather-API)
-* Wikipedia  
+* [Pandora](./External-Pandora)
+* [Pannous](./External-Pannous)
+* [Wikipedia](./External-Wikipedia)  
+* [Generic Rest](./External-Rest)
