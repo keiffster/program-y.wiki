@@ -11,15 +11,9 @@ Use a derivative of the following script
 
 # Configuration Settings
 
-You should not need to change anything if you are using Google, if you are using another XMPP Server then you'll need to change the server and port setting, but should not need to modify the xep_XXXX options. These are really for advanced users only
+You should not need to change anything if you are using Google, if you are using another XMPP Server then you'll need to change the server and port setting, but should not need to modify the xep_XXXX options. These are really for advanced users only.
 
-    xmpp:
-        server: talk.google.com
-        port: 5222
-        xep_0030: true
-        xep_0004: true
-        xep_0060: true
-        xep_0199: true
+Configuration settings are decribed in the Wiki page * [XMPP Configuration](./Config_Clients_XMPP)
 
 # License Key Settings
 
@@ -29,5 +23,5 @@ You will need a valid Google account, this needs to be set up with userid and pa
     XMPP_PASSWORD = XXXXXXXXXXX
 
 
-    * [XMPP](./Config_Clients_XMPP)
+    
 
