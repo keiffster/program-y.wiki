@@ -2,7 +2,7 @@
 
 Out of Band processing requires a specific Python class for each oob tag that you use. This class will process the OOB command and carry out the neccassary commands on the client end.
 
-```
+```yaml
     oob:
       default:
         classname: programy.utils.oob.default.DefaultOutOfBandProcessor
