@@ -43,7 +43,7 @@
   * [Pandora](./External-Pandora)
   * [Pannous](./External-Pannous)
   * [Wikipedia](./External-Wikipedia)  
-  * [Generic Rest](./External-Rest)
+  * [Generic REST](./External-Rest)
 * [Y-Bot](./Y-Bot)
   * [Getting Started](./Y-Bot-Getting-Started)
   * [Core Grammars](./Y-Bot-Core-Grammar)
