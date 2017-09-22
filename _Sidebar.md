@@ -40,11 +40,10 @@
   * [Web Chat](./WebChat-Client)
   * [Test Runner](./TestRunner-Client)
 * [External Services](./External_Services)
-  * Pandora
-  * Pannous
-  * [News](./NewsAPI)
-  * [Weather](./Met-Officer-Weather-API)
-  * Wikipedia  
+  *[Pandora](./External-Pandora)
+  * [Pannous](./External-Pannous)
+  * [Wikipedia](./External-Wikipedia)  
+  * [Generic Rest](./External-Rest)
 * [Y-Bot](./Y-Bot)
   * [Getting Started](./Y-Bot-Getting-Started)
   * [Core Grammars](./Y-Bot-Core-Grammar)
