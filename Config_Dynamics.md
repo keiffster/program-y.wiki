@@ -2,7 +2,7 @@
 Dynamic Sets are sets which, instead of loading their content from a text file, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.sets.set.DynamicSet.
 
 Dynamic Sets are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
-```
+```yaml
    dynamic:
         sets:
             number: programy.parser.pattern.nodes.dynamic.sets.numeric.IsNumeric
@@ -14,7 +14,7 @@ For more information on Dynamic Sets please see [Dynamic Sets, Maps & Variables]
 Dynamic Maps are maps which, instead of loading their content from a text file, are instead a Python object. Each object is an instantiation of the interface programy.dynamic.maps.map.DynamicMap.
 
 Dynamic Maps are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
-```
+```yaml
    dynamic:
         maps:
             romantodec: programy.parser.template.nodes.dynamic.maps.roman.MapRomanToDecimal
@@ -27,7 +27,7 @@ Dynamic variables are variables which, instead of loading static content from th
 
 Dynamic variables are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
 
-```
+```yaml
    dynamic:
         variables:
             gettime: programy.parser.template.nodes.dynamic.variables.datetime.GetTime
