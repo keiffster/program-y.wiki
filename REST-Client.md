@@ -2,7 +2,9 @@
 The REST client exposes the bot through a REST compliant API, with a GET endpoint `/api/v1.0/ask`. This endpoint takes 2 parameters
 * q - which is a urlencoded question to ask. 
 * sessionid - A unique identifier for the client
-The client returns a response as a JSON package of the format
+
+The client returns a response as a JSON package of the format containing a response object and the HTTP status code as follows
+
 ```json
 [
   {
