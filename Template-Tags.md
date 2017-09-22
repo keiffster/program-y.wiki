@@ -762,177 +762,288 @@ For example given a list of words 'HELLO TO  YOU', will return 'TO YOU'. When us
 See Also: [first](#first)
 
 ## set<a name="set"> [1.0]
+Within the context of a template the set tag allows the setting of variables both global (name) and local (var)
 ```xml
+<!-- Global variable -->
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY NAME IS *</pattern>
     <template>
+        <set name="myname"><star /></set>
+    </template>
+</category>
+
+<!-- Local Variables -->
+<category>
+    <pattern>MY NAME IS *</pattern>
+    <template>
+        <set var="myname"><star /></set>
     </template>
 </category>
 ```
 See Also: [bot](#bot), [get](#get)
 
-## search<a name="search"> [2.0]
-```xml
-<category>
-    <pattern>XXX</pattern>
-    <template>
-    </template>
-</category>
-```
+## search<a name="search"> [Program-Y, Pandora]
+Create a google search URL of the formats https://www.google.co.uk/search?q=XXXXXXX. Useful short hand for adding Google capabilities to your grammar now that Google does not provide access to its search API.
 
-## sentence<a name="sentence"> [1.0]
+This node is found only within the context of PandoraBot, but has been added to Program-Y to provide compatibility with Pandora defined AIML.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>CAN YOU GOOGLE * FOR ME</pattern>
     <template>
+        <search><star /></search
     </template>
 </category>
-```
-An alternative form with no children implies the use of `<star />
-```
 ```
 
 ## select<a name="select"> [2.0]
+Allows the user to query RDF triples that have been previously added either at system start up from the triples.txt file or via addtriple tag.
+
+The select, uniq, addtriple and deletetriple tags provide a comprehensive knowledge system. For more information check out [RDF](./RDF) on the wiki.
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>FIND ANIMALS WITH TAILS</pattern>
     <template>
+        <search>
+             <vars>?name</vars>
+             <subj>?name</subj><pred>hasA</pred><obj>tail</obj>
+        </search>
     </template>
 </category>
 ```
 See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [uniq](#uniq), [RDF Support](./RDF)
 
-## size<a name="size"> [1.0]
+## sentence<a name="sentence"> [1.0]
+Capitalises the first work of the sentence and sets all other words to lower case
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>Create a sentence with the word *</pattern>
     <template>
+        <sentence>HAVE you Heard ABouT <star/></sentence>
+    </template>
+</category>
+```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>CORRECT THIS *</pattern>
+    <template>
+        <sentence />
+    </template>
+</category>
+```
+
+## size<a name="size"> [1.0]
+Returns the number of categories currently held with in the brain
+```xml
+<category>
+    <pattern>WHAT DO YOU KNOW</pattern>
+    <template>
+        I know <size /> things
     </template>
 </category>
 ```
 
 ## sr<a name="sr"> [1.0]
+Short hand for `<srai><star/></srai>`
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>ANSWER ME *</pattern>
     <template>
+        <sr />
+    </template>
+</category>
+```
+Is syntacially equivalent to 
+```xml
+<category>
+    <pattern>ANSWER ME *</pattern>
+    <template>
+        <srai><star/></srai>
     </template>
 </category>
 ```
 See Also: [star](#star), [srai](#srai), [sraix](#sraix)
 
 ## srai<a name="srai"> [1.0]
-```xml
+The srai element allows your bot to recursively call categories after transforming the user’s input. So you can define a template that calls another category. The acronym “srai” has no official meaning, but is sometimes defined as symbolic reduction or symbolic recursion.
+ ```xml
 <category>
-    <pattern>XXX</pattern>
-    <template>
-    </template>
+    <pattern>HELLO GOOD DAY</pattern>
+    <template><srai>HI</srai></template>
 </category>
+
+<category>
+    <pattern>BONJOUR</pattern>
+    <template><srai>HI</srai></template>
+</category>
+
+<category>
+    <pattern>GUTEN TAG</pattern>
+    <template><srai>HI</srai></template>
+</category>
+
+<category>
+    <pattern>HI</pattern>
+    <template>Hello there!</template>
+</category>      
 ```
 See Also: [star](#star), [sr](#sr), [sraix](#sraix)
 
 ## sraix<a name="sraix"> [2.0]
+The original purpose of the sraix tag was to allow a bot to call another bot and to chain the questions together, however in Program-Y this has been extended to provide the capability to call any external REST API.
+
+For more information about calling existing external services and also how to built and interact with your own, see [External Servics](./External_Services)
 ```xml
 <category>
     <pattern>XXX</pattern>
     <template>
+        <sraix host="http://somehost.com" botid="testbot" hint="test query" apikey="1234567890" service="ask">
+            Ask this question
+        </sraix>
     </template>
 </category>
 ```
 See Also: [star](#star), [sr](#sr), [srai](#srai)
 
 ## star<a name="star"> [1.0]
+The star element is used to echo portions of the user’s input that were captured by wildcards. The index attribute provides the ability to access each individual match in the sentence. Wildcards include the one or more characters * and _, the zero or more characters ^ and #, maps, sets, isets and bot tags.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY FAVORITE * IS *</pattern>
     <template>
+        Your favorite <star /> is <star index="2" />
     </template>
 </category>
 ```
 See Also: [sr](#sr), [srai](#srai), [sraix](#sraix)
 
-## system<a name="system"> [2.0]
+## system<a name="system"> [Program-Y]
+The system tag allows you to make underlying system calls. This is obviously a security concern allowing users unfettered access to the underlying system if they know the operating system and can inject shell scripts.
+
+By default this is disabled, but can be turned on by setting the configuration option `allow_system_aiml` to True.
+
+This tag is included in the original AIML 2.0 specification but is removed in Pandora Bot due to the obvious security restrictions. 
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>LIST ALL AIML FILES</pattern>
     <template>
+        <system>ls -l *.aiml</system>
     </template>
 </category>
 ```
 
-## that<a name="that"> [1.0]
+## that<a name="that"> [2.0]
+A child element of `category`, that when defined that `pattern` will only match if the previous response from the bot matches the contents of `that`. However when used in the context of the template node, `that` provides access to responses provided by the bot. The attribute 'index' provides a numbered index for each previous that.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>HELLO</pattern>
     <template>
+         Hi there
     </template>
 </category>
+
+<category>
+    <pattern>PARDON</pattern>
+    <that>Hi There</that>
+    <template>
+         I said <that/>
+    </template>
+</category>
+
 ```
 See Also: [star](#star), [topic](#topic), [thatstar](#thatstar), [topicstar](#topicstar)
 
 ## thatstar<a name="thatstar"> [1.0]
+The `that` tag can use the full set of wildcard matching that is available in the pattern tag. These matches are accessed in the same way as using `<star/>`, but for that tag, we use `<thatstar/>`
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>YES</pattern>
+    <that>DO YOU LIKE *</that>
     <template>
+        I like <thatstar /> too.
     </template>
 </category>
 ```
 See Also: [star](#star), [topic](#topic), [thatstar](#thatstar), [topicstar](#topicstar) 
 
 ## think<a name="think"> [1.0]
+The think element allows your bot to set predicates without actually displaying the contents of a set element to the user. This is sometimes referred to as “silently” setting a predicate.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY NAME IS *</pattern>
     <template>
+       <think><set name="name"><star /></set></think>
+       I will remember your name.
     </template>
 </category>
 ```
 
 ## topicstar<a name="topicstar"> [1.0]
+The `topic` tag can use the full set of wildcard matching that is available in the pattern tag. These matches are accessed in the same way as using `<star/>`, but for the topic tag, we use `<topicstar/>`
 ```xml
+<topic name=”beverages *”>
 <category>
-    <pattern>XXX</pattern>
-    <template>
-    </template>
-</category>
+    <pattern>WHAT DO I WANT</pattern>
+        <template><topicstar/></template>
+    </category>
+</topic>
 ```
 See Also: [star](#star), [topic](#topic), [that](#that), [thatstar](#thatstar)
 
 ## uniq<a name="uniq"> [2.0]
+Uniq is used in conjection with [select](#select) tag. If the select query returns more than one RDF element, then uniq can be used to reduce that to a single element. Consider uniq as an equivalent to 'first' but for RDF elements.
+
+The select, uniq, addtriple and deletetriple tags provide a comprehensive knowledge system. For more information check out [RDF](./RDF) on the wiki.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>HOW MANY LEGS DOES A MONKEY HAVE</pattern>
     <template>
+        <uniq>
+            <subj>MONKEY</subj>
+            <pred>legs</pred>
+            <obj>?legs</obj>
+        </uniq>
     </template>
 </category>
 ```
-See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [select](#](#)), [RDF Support](./RDF)
+See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#search), [select](#select), [RDF Support](./RDF)
 
 ## uppercase<a name="uppercase"> [1.0]
+Converts all words contained in the tag to uppercase.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY SURNAME IS *</pattern>
     <template>
+        Hello Mr <uppercase><star /></uppercase>
     </template>
 </category>
 ```
 An alternative form with no children implies the use of `<star />
-```
+```xml
+<category>
+    <pattern>MY SURNAME IS *</pattern>
+    <template>
+        Hello Mr <uppercase />
+    </template>
+</category>
 ```
 See Also: [lowercase](#lowercase)
 
 ## vocabulary<a name="vocabulary"> [1.0]
+Returns the number of distinct words known by the Bot.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>HOW BIG IS YOUR BRAINI</pattern>
     <template>
+        I know <vocabulary /> words
     </template>
 </category>
 ```
 See Also: [size](#size)
 
 ## word<a name="word"> [1.0]
+A `<word>` tag as such does not exist, but each individual text word in a sentence is converted into a word node.
 ```xml
 <category>
     <pattern>HELLO</pattern>
@@ -941,10 +1052,14 @@ See Also: [size](#size)
 ```
 
 ## xml<a name="xml"> [1.0]
+Like a word node, there is not `<xml>` tag as such however given that AIML is an XML dialect, and if the parser comes across an xml element it does not undertand, it stores it as pure XML. 
+
+This is extremely useful when you include HTML in you template responses. It allows template and xml nodes to be mixed, such that the template nodes are evaluated to strings and then combined with the xml nodes.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>HIGHLIGHT * IN BOLD</pattern>
     <template>
+        <bold><star /></bold>
     </template>
 </category>
 ```
