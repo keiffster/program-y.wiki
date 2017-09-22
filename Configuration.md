@@ -43,7 +43,6 @@ When the configuration file is loaded for the first time, the $BOT_ROOT is repla
     * [Web Chat](./Config_Clients_WebChat)
     * [Twitter](./Config_Clients_Twitter)
     * [XMPP](./Config_Clients_XMPP)
-      * [Google Hangouts]()
 
 
 
