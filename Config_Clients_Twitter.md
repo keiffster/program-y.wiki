@@ -1,6 +1,6 @@
 # Twitter Client Configuration
 
-```
+```yaml
 twitter:
   polling: true
   polling_interval: 49
