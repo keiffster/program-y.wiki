@@ -29,3 +29,5 @@ You will need a valid Google account, this needs to be set up with userid and pa
     XMPP_PASSWORD = XXXXXXXXXXX
 
 
+    * [XMPP](./Config_Clients_XMPP)
+
