@@ -246,6 +246,15 @@ During pre processing of the input text, the parser converts various characters 
     </template>
 </category>
 ```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>MY URL IS *</pattern>
+    <template>
+        OK, I have a look at <denormalize />
+    </template>
+</category>
+```
 Uses: config/denormalize.txt
 See Also: [normalize](#normalize)
 
@@ -295,6 +304,16 @@ So for example 'FRED' would explode to 'F R E D', and 'Hello There' would explod
     </template>
 </category>
 ```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>EXPLODE *</pattern>
+    <template>
+        <explode />
+    </template>
+</category>
+```
+
 See Also: [implode](#implode)
 
 ## first<a name="first"> [1.0]
@@ -308,6 +327,16 @@ Give a list of words returns the first word. The opposite of rest which returns 
     </template>
 </category>
 ```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>MY NAME IS * </pattern>
+    <template>
+        Your first name is <first />
+    </template>
+</category>
+```
+
 See Also: [rest](#rest)
 
 ## extension<a name="extension"> [Program-Y]
@@ -339,6 +368,15 @@ The formal tag will capitialise every distinct word contained between its tags.
     <pattern>MY NAME IS * * </pattern>
     <template>
         Hello Mr <formal><star /></formal> <formal><star index="2"/></formal>
+    </template>
+</category>
+```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>MY NAME IS * * </pattern>
+    <template>
+        Hello Mr <formal /><formal><star index="2"/></formal>
     </template>
 </category>
 ```
@@ -399,6 +437,15 @@ Given a string of words, concatenates them all into a single string with no spac
     <pattern>Implode the acronym *</pattern>
     <template>
         <implode><star /></implode>
+    </template>
+</category>
+```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>Implode the acronym *</pattern>
+    <template>
+        <implode />
     </template>
 </category>
 ```
@@ -527,6 +574,15 @@ Turns all text contained within the tag to lowercase.
     </template>
 </category>
 ```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>HELLO *</pattern>
+    <template>
+        <lowercase />
+    </template>
+</category>
+```
 See Also: [uppercase](#uppercase)
 
 ## map<a name="map"> [1.0]
@@ -549,6 +605,15 @@ Where denormalize reconstructs a series of words into the actual form, normalize
     <pattern>MY EMAIL ADDRESS IS *</pattern>
     <template>
         Your email address is stored as <normalize><star /><normalize>
+    </template>
+</category>
+```
+An alternative form with no children implies the use of `<star />
+```xml
+<category>
+    <pattern>MY EMAIL ADDRESS IS *</pattern>
+    <template>
+        Your email address is stored as <normalize />
     </template>
 </category>
 ```
@@ -577,6 +642,9 @@ See Also: [xml](#xml)
     </template>
 </category>
 ```
+An alternative form with no children implies the use of `<star />
+```
+```
 See Also: [person2](#person2)
 
 ## person2<a name="person2"> [1.0]
@@ -586,6 +654,9 @@ See Also: [person2](#person2)
     <template>
     </template>
 </category>
+```
+An alternative form with no children implies the use of `<star />
+```
 ```
 See Also: [person](#person)
 
@@ -618,6 +689,9 @@ See Also: [person](#person)
     <template>
     </template>
 </category>
+```
+An alternative form with no children implies the use of `<star />
+```
 ```
 See Also: [response](#response)
 
@@ -672,6 +746,9 @@ See Also: [bot](#bot), [get](#get)
     <template>
     </template>
 </category>
+```
+An alternative form with no children implies the use of `<star />
+```
 ```
 
 ## select<a name="select"> [2.0]
@@ -798,6 +875,9 @@ See Also: [addtriple](#addtriple), [deletetriple](#deletetriple), [search](#sear
     <template>
     </template>
 </category>
+```
+An alternative form with no children implies the use of `<star />
+```
 ```
 See Also: [lowercase](#lowercase)
 
