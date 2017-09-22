@@ -358,19 +358,32 @@ The gender tags uses the contents of the `gender.txt` file to change gender of t
 Uses: config/gender.txt
 
 ## get<a name="get"> [1.0]
-get name
-get var
+The get tag provides access to variables, of which there are 2 types
+* Global. The same variable is accessible to all clients within the context of the same brain. Global variables accessed using the 'name' attribute. 
+* Local. Local to the individual client and only relevant during the current conversation. Local variables are accessed using the 'var' attribute
+Values are set either by the system at start up or as part of the conversation by the use of the [set](#set) tag.
 
 ```xml
+<!-- Access Global Variable -->
 <category>
-    <pattern>XXX</pattern>
+    <pattern>USER COUNT</pattern>
     <template>
+        Total active users is <get name="activeusers" />
+    </template>
+</category>
+
+<!-- Access Local Variable -->
+<category>
+    <pattern>QUESTION COUNT</pattern>
+    <template>
+        You have asked <get var="questioncount" /> questions in this conversation.
     </template>
 </category>
 ```
 See Also: [bot](#bot), [set](#set)
 
 ## id<a name="id"> [1.0]
+Returns the current system defined name of the bot. This is up to the bot developer to define what this string means.
 ```xml
 <category>
     <pattern>Tell me you name</pattern>
@@ -380,7 +393,8 @@ See Also: [bot](#bot), [set](#set)
 </category>
 ```
 
-## implode<a name="implode"> [1.0]
+## implode<a name="implode"> [Program-Y]
+Given a string of words, concatenates them all into a single string with no spaces.
 ```xml
 <category>
     <pattern>Implode the acronym *</pattern>
@@ -392,6 +406,7 @@ See Also: [bot](#bot), [set](#set)
 See Also: [explode](#explode)
 
 ## input<a name="input"> [1.0]
+Returns the entire question asked by the user. This is different to 'star' tag which only returns those values that match one of the wild cards in the pattern.
 ```xml
 <category>
     <pattern>What was my question</pattern>
@@ -402,6 +417,7 @@ See Also: [explode](#explode)
 ```
 
 ## interval<a name="interval"> [1.0]
+Calculates the difference between 2 date and time entities. The value returned can be formatted using standard Python [datetime](https://docs.python.org/3.6/library/datetime.html) formatting information.
 ```xml
 <category>
     <pattern>AGE IN YEARS</pattern>   
@@ -416,7 +432,9 @@ See Also: [explode](#explode)
 ```
 See Also: [date](#date)
 
-## learn<a name="learn"> [1.0]
+## learn<a name="learn"> [2.0]
+Allows the bot to learn new knowledge. Knowledge is held within the bot in the form of categories, when a learn template node is evaluated new categories are added to the braintree and become available to be queried during the context of the conversation. Unlike with learnf, when the bot is restarted, all learn categories are lost.
+
 ```xml
 <category>
     <pattern>REMEMBER * IS MY PET *</pattern>
@@ -445,7 +463,9 @@ See Also: [date](#date)
 ```
 See Also; [eval](#eval), [learnf](#learnf)
 
-## learnf<a name="learnf"> [1.0]
+## learnf<a name="learnf"> [2.0]
+Allows the bot to learn new knowledge. Knowledge is held within the bot in the form of categories when a learn template node is evaluated new categories are added to the braintree and become available to be queried during the context of the conversation. Unlike with learn, when the bot is restarted, all learnf categories are retained and reloaded at startup.
+
 ```xml
 <category>
     <pattern>REMEMBER * IS MY PET *</pattern>
@@ -475,11 +495,12 @@ See Also; [eval](#eval), [learnf](#learnf)
 See Also: [eval](#eval), [learn](#learn)
 
 ## log<a name="log"> [Program-Y]
-Logging levels are, and are equivalent to Python logging
+Allows a AIML developer to embed logging statements into the AIML itself. These statements are then output into the bot log file. Logging levels are as follows, and are equivalent to [Python Logging](https://docs.python.org/3.6/library/logging.html)
 * error
 * warning
 * debug
 * info
+For more information see how to configure and use [Program-Y Logging](/Config_Logging)
 
 ```xml
 <category>
@@ -495,10 +516,10 @@ Logging levels are, and are equivalent to Python logging
         <log level="error">You said goodbye</log>
     </template>
 </category>
-
 ```
 
 ## lowercase<a name="lowercase"> [1.0]
+Turns all text contained within the tag to lowercase.
 ```xml
 <category>
     <pattern>HELLO *</pattern>
@@ -510,29 +531,40 @@ Logging levels are, and are equivalent to Python logging
 See Also: [uppercase](#uppercase)
 
 ## map<a name="map"> [1.0]
+The name of the maps refes to a map stored within the config/maps folder. Each map contains a series of name:value pairs. This node looks for a match of the test given and replaces that text with the value stored in the map. If no value is found then 'unknown' is returned.
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>WHAT NOISE DOES A * MAKE</pattern>
     <template>
+       A <star/> says <map name="animalsounds" /></map>
     </template>
 </category>
 ```
 
 ## normalize<a name="normalize"> [1.0]
+Where denormalize reconstructs a series of words into the actual form, normalize can be used to in the opposite direction and breaks down a string containing special characters and substrings into a series of space seperated words
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>MY EMAIL ADDRESS IS *</pattern>
     <template>
+        Your email address is stored as <normalize><star /><normalize>
     </template>
 </category>
 ```
 See Also: [denormalize](#denormalize)
 
 ## oob<a name="oob"> [1.0]
+OOB refers to Out Of Band. When an oob tag is evaluated, the parser returns the content of the tag back to the client replacing any template tags with their relevant values. OOB is used to return control statements back to the client to allow it to perform additional tasks.
+
+It is the responsibility of the Bot developer to build appropriate OOB functionality on how to handle and process the contents of the oob node returned. For more information see [OOB](./OOB)
+
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>DIAL *</pattern>
     <template>
+        <oob><dial><star /><dial></oob>
     </template>
 </category>
 ```
