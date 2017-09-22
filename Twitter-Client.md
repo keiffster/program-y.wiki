@@ -1,34 +1,32 @@
+# Overview
+The curent Twitter client uses a polling mechanism as provided by the Python package tweepy, it is envisaged in the future that this will have streaming added to it. This is in the backlog and is likely to make it into a 1.x release
+
 # Running the Client
-
-Use a derivative of the following script 
-
-    #! /bin/sh
-    clear
-    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
-    python3 ../../src/programy/clients/twitter.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
-
-# Configuration Settings
-
-    twitter:
-        polling: true
-        polling_interval: 49
-        streaming: false
-        use_status: true
-        use_direct_message: true
-        auto_follow: true
-        storage: file
-        storage_location: $BOT_ROOT/storage/twitter.data
-        welcome_message: Thanks for following me, send me a message and I'll try and help
+The client is derived from the following Python class
+```python
+    programy.clients.twitter.TwitterBotClient
+```
+Use a derivative of the following script to run teh Twitter client.
+```bash
+#! /bin/sh
+clear
+export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
+python3 ../../src/programy/clients/twitter.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+```
+The configuration settings can be found in the wiki page [Twitter Configuration](./Config_Clients_Twitter).
 
 # License Key Settings
 
+In addition to configuration settings, there are a number of Twitter-specific license keys. These are stored in license.keys in the /config file. However, for security reasons, this file is excluded from Github and you'll need to create your own with the following settings
+
+```ini
     TWITTER_USERNAME = programybot
     TWITTER_CONSUMER_KEY = xxxxxxxxxxxxxxxxxxxxxxxxxxxx
     TWITTER_CONSUMER_SECRET = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     TWITTER_ACCESS_TOKEN = xxxxxxxxxxxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     TWITTER_ACCESS_TOKEN_SECRET = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
-# Twitter Permissions
+```
+These keys and secrets come from registering as a developer on Twitter, creating an app and then following the instructions to create Consumer And Access tokens and secrets. Please note that a Bot needs specific permissions, so please make sure that you set the access to 'Read, Write and Access direct messages'
 
 ```
 What type of access does your application need?
@@ -36,5 +34,3 @@ Read only
 Read and Write << default
 Read, Write and Access direct messages << needed!
 ```
-
-    * [Twitter](./Config_Clients_Twitter)
