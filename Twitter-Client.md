@@ -37,4 +37,4 @@ Read and Write << default
 Read, Write and Access direct messages << needed!
 ```
 
-    * [XMPP](./Config_Clients_XMPP)
+    * [Twitter](./Config_Clients_Twitter)
