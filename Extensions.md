@@ -1,3 +1,18 @@
+## Available extensions
+
+Program-Y ships with a number of extensions which are additional grammars that provide a specific set of questions and answers. A number of the extensions such as Banking, Energy etc provide a framework to build your own more detailed platform specific to the extension, whereas the more generic ones such as Weather and News provide fully constructed grammars and a range of questions and answers.
+
+    * [Banking](./Y-Bot-Banking-Extensions)
+    * [Energy](./Y-Bot-Energy-Extensions)
+    * [GeoCoding](./Y-Bot-GeoCode-Extensions)
+    * [Maps](./Y-Bot-Maps-Extensions)
+    * [News](./Y-Bot-NewsAPI-Extensions)
+    * [Survey](./Y-Bot-Surveys-Extensions)
+    * [Telecoms](./Y-Bot-Telecoms-Extensions)
+    * [Weather](./Y-Bot-Weather-Extensions)
+
+## Building Your Own Extension
+
 Inherit from the abstract base class
 
 ```python
