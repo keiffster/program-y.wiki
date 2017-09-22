@@ -1,6 +1,6 @@
 # XMPP Client Configuration
 
-```
+```yaml
 xmpp:
   server: talk.google.com
   port: 5222
