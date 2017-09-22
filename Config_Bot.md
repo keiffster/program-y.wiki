@@ -91,7 +91,7 @@ Bot configuration consists of a number of options which control the overall beha
 </table>
 
 ## Example Configuration Section
-```
+```yaml
 bot:
     license_keys: $BOT_ROOT/config/license.keys
     prompt: >>>
