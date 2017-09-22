@@ -1,6 +1,6 @@
 # Brain Configuration Overrides
 
-```
+```yaml
   brain:
     overrides:
       allow_system_aiml: true
