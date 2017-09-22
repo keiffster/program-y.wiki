@@ -19,38 +19,38 @@ xmpp:
   </tr>
   <tr>
     <td>server</td>
-    <td></td>
-    <td></td>
+    <td>DNS name or ipaddress of the XMPP server to connect to</td>
+    <td>talk.google.com</td>
     <td></td>
   </tr>
   <tr>
     <td>port</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Server port hosting the XMPP protocol</td>
+    <td>5222</td>
+    <td>5222</td>
   </tr>
   <tr>
     <td>xep_0030</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Enable XMPP Extension xep_0030 - Service Discovery</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
   <tr>
     <td>xep_0004</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Enable XMPP Extension xep_0004 - Data Forms</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
   <tr>
     <td>xep_0060</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Enable XMPP Extension xep_0060 - Publish-Subscribe</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
   <tr>
     <td>xep_0199</td>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Enable XMPP Extension xep_0199 - XMPP Ping</td>
+    <td>[True|False]</td>
+    <td>True</td>
   </tr>
 </table>
