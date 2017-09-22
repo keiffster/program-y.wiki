@@ -635,41 +635,60 @@ It is the responsibility of the Bot developer to build appropriate OOB functiona
 See Also: [xml](#xml)
 
 ## person<a name="person"> [1.0]
+Uses the contents of the person.txt map file to transform a matched pronoun string from first to second person
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>I AM *</pattern>  
     <template>
-    </template>
+        You are <person><star/></person>
+    </template>  
 </category>
 ```
 An alternative form with no children implies the use of `<star />
-```
+```xml
+<category>
+    <pattern>I AM *</pattern>  
+    <template>
+        You are <person />
+    </template>  
+</category>
 ```
 See Also: [person2](#person2)
 
 ## person2<a name="person2"> [1.0]
+Uses the contents of the person2.txt map file to transform a matched pronoun string from first to third person
 ```xml
-<category>
-    <pattern>XXX</pattern>
+<category>  
+    <pattern>GIVE THE * TO *</pattern>  
     <template>
-    </template>
+        User has asked me to give the <star/> to <person2><star index="2"/></person2>
+    </template>  
 </category>
 ```
 An alternative form with no children implies the use of `<star />
-```
+```xml
+<category>  
+    <pattern>GIVE THE * TO *</pattern>  
+    <template>
+        You have given it to <person2 />
+    </template>  
+</category>
 ```
 See Also: [person](#person)
 
 ## program<a name="program"> [1.0]
+Returns the name and version number of the Bot
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>VERSION INFO</pattern>
     <template>
+        <program />
     </template>
 </category>
 ```
 
 ## random<a name="random"> [1.0]
+Randomly selects one of the child list elements. Useful to give the bot a more human non deterministic response quality
 ```xml
 <category>
     <pattern>HELLO</pattern>
@@ -683,27 +702,49 @@ See Also: [person](#person)
 ```
 
 ## request<a name="request"> [1.0]
+Returns the users input specified by the number index. This returns all sentences if a multi sentence question is asked.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>WHAT DID I SAY</pattern>
     <template>
+          You said <request index="1" /> and before that
+          you said <request index="2" /> and you just said
+          <request index="0" />
     </template>
 </category>
 ```
-An alternative form with no children implies the use of `<star />
-```
+An alternative form with no attributes implies the use of index="1"
+```xml
+<category>
+    <pattern>WHAT DID I SAY</pattern>
+    <template>
+          You said <request/>
+    </template>
+</category>
 ```
 See Also: [response](#response)
 
 ## response<a name="response"> [1.0]
+Returns the users input specified by the number index. This returns all sentences if a multi sentence question is asked.
 ```xml
 <category>
-    <pattern>XXX</pattern>
+    <pattern>WHAT DID YOU JUST SAY</pattern>
     <template>
+          I said <response index="1" /> and before that
+          I said <response index="2" /> and I just said
+          <response index="0" />
     </template>
 </category>
 ```
-See Also: [request](#request)
+An alternative form with no attributes implies the use of index="1"
+```xml
+<category>
+    <pattern>WHAT DID YOU SAY</pattern>
+    <template>
+          You said <response/>
+    </template>
+</category>
+```See Also: [request](#request)
 
 ## rest<a name="rest"> [2.0]
 Given a series of words returns all but the first word. Provides the opposite functionality to the first tag.
