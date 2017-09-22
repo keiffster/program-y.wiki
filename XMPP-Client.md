@@ -21,7 +21,7 @@ You should not need to change anything if you are using Google, if you are using
         xep_0060: true
         xep_0199: true
 
-# Licennse Key Settings
+# License Key Settings
 
 You will need a valid Google account, this needs to be set up with userid and password only. Do not use an account that has multi-factor authentication ( MFA ) enabled, otherwise it will not work
 
