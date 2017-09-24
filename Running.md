@@ -2,7 +2,9 @@
 
 Make sure you have all of the required Python dependencies installed. This is done using python3-pip and the requirements.txt file
 
-    python3-pip -r requirements.txt
+```bash
+python3-pip -r requirements.txt
+```
 
 # Running the Console Client
 The Console client is found in the Python module programy.clients.console. This takes a number of command line options. 
@@ -18,17 +20,23 @@ The client needs a numbmer of command line options to provide paths to configura
 
 A typical startup script or command line executed from the root of one of the current bot folders, therefore looks something like
 
-    python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+```bash
+python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+```
 
 You will also need to ensure that you have set the PYTHONPATH correctly. The following example is for running a console app from the root of one of the bot folders.
 
-    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:. 
+```bash
+export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:. 
+```
 
 Therefore the easiest way is to use one of the .sh scripts found in the bot folders such as
 
-    /bots/y-bot/y-bot.sh
-    /bots/alice2/alice2.sh
-    /bots/rosie/rosie.sh
+```bash
+/bots/y-bot/y-bot.sh
+/bots/alice2/alice2.sh
+/bots/rosie/rosie.sh
+```
 
 ## Other Clients
 There are several other clients you can use to run Program-Y once you are comfortable in getting started with the Console client. For a full list see [Clients](./Clients)
