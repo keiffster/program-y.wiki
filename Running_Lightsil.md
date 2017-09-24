@@ -1,8 +1,8 @@
 # Start Web Chat Client
 
-```
-> cd bots/y-bot
-> ./y-bot_webchat.sh
+```bash
+cd bots/y-bot
+./y-bot_webchat.sh
 ```
 
 To check Web Chat is running, head back to your Lightsail web page, from there click on the networking tab and you see the public IP address for your instance, e.g 54.165.69.123.
