@@ -28,3 +28,4 @@ A pattern to capture this would look like
         <!-- User defined template logic here... -->
 
     </template>
+</category>
