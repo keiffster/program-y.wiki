@@ -11,7 +11,6 @@
   * [Linux](./Running_Posix)
     * [AWS Lightsail](./Running_Lightsil)
   * [Windows](./Running_Windows)
-* [Getting Started](./Y-Bot-Getting-Started)
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Matching](./AIML-Pattern-Matching)
