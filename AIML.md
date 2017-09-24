@@ -1,6 +1,6 @@
 # AIML References
 * [AIML 2.0 Specification](https://docs.google.com/document/d/1wNT25hJRyupcG51aO89UcQEiG-HkXRXusukADpFnDs4/pub) 
-* [AIML Reference](http://docs.pandorabots.com/about/)
+* [Pandora Bots](http://docs.pandorabots.com/about/)
 * [Chatbots.org](https://www.chatbots.org/)
 * [AIML 2.1 Draft Spec](https://sites.google.com/a/techmaru.com/techmaruhome/technology/aiml-2-1)
 * [AIML Reference](http://callmom.pandorabots.com/static/reference/#elements/-lt-aiml-gt-)
