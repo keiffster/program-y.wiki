@@ -9,6 +9,6 @@ This extension uses Google Maps API to provide a small but useful set of grammar
 * `# DISTANCE * TO *` - As above
 * `# DISTANCE * BETWEEN *` - As above
 * `# DISTANCE BETWEEN * AND *` - As above 
-# `# MILES BETWEEN * AND *` - As above
-# `# MILES FROM * TO *` - As above
-# `# HOW # GET FROM * TO *` - Return a step by step series of directions between the 2 locations
+* `# MILES BETWEEN * AND *` - As above
+* `# MILES FROM * TO *` - As above
+* `# HOW # GET FROM * TO *` - Return a step by step series of directions between the 2 locations
