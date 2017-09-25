@@ -118,7 +118,7 @@ In the example below, the set file united_kindgom.txt contains the works England
 
 ```xml
 <category>
-    <pattern>I LIVE IN <set name="united_kingdom" /></pattern
+    <pattern>I LIVE IN <set name="united_kingdom" /></pattern>
     <template>
         Thats great, I live in the UK too!
     </template>
