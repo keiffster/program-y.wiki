@@ -1,4 +1,4 @@
-# Dynamic Sets
+# Dynamic Sets<a name="dsets">
 Dynamic Sets are sets which, instead of loading their content from a text file, are instead a Python object. 
 
 Dynamic Sets are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
@@ -31,7 +31,7 @@ class DynamicSet(object):
         raise NotImplemented()
 ```
 
-# Dynamic Maps
+# Dynamic Maps<a name="dmaps">
 Dynamic Maps are maps which, instead of loading their content from a text file, are instead a Python object. 
 
 Dynamic Maps are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
@@ -66,7 +66,7 @@ class DynamicMap(object):
         raise NotImplemented()
 ```
 
-# Dynamic Variables
+# Dynamic Variables<a name="dvars">
 Dynamic variables are variables which, instead of loading static content from the bot, are instead a Python object. 
 
 Dynamic variables are loaded through config as defined below, which is a simple name value pair, consisting of the name of the set and the full Python class.
