@@ -24,9 +24,9 @@ In no particular order
 * [XML and HTML](./Tutorial-XML-and-HTML)
 * [Security](./Tutorial-Security)
 
-See here for a full list of all [Pattern Tags](https://github.com/keiffster/program-y/wiki/Pattern-Tags)
+For a full list of all pattern tags, click [Pattern Tags](https://github.com/keiffster/program-y/wiki/Pattern-Tags)
 
-See here for a full list of all [Template Tags](https://github.com/keiffster/program-y/wiki/Template-Tags)
+For a full list of all template tags, click [Template Tags](https://github.com/keiffster/program-y/wiki/Template-Tags)
 
 # Other AIML Tutorials
 * [Tutorials Point](https://www.tutorialspoint.com/aiml/)
