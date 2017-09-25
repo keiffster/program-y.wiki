@@ -4,85 +4,25 @@ In no particular order
 * [Pattern Matching](./Tutorial-Pattern-Matching)
 * (./Tutorial-Sets)
 * (./Tutorial-Regular-Expressions)
+* (./Tutorial-Random-Selection)
+* (./Tutorial-Conditions)
+* (./Tutorial-Maps)
 * (./Tutorial-That)
 * (./Tutorial-Topic)
 * (./Tutorial-Properties)
 * (./Tutorial-Date-And-Time)
-* (.i/Tutorial-System-Information)
-
-## Conversation
-	input
-	request
-	response
-	star
-	topicstar
-	thatstar
-
-
-## SRAI
-	sr
-
-## Maps
-### File based
-### Inbuilt
-* Singular
-* Plural
-* Successor
-* Predecessor
-### Dynamic
-
-## Text Translation
-	lowercase
-	uppercase
-	sentence
-	formal
-
-## Text Manipulation
-	normalize
-	denormalize
-	person
-	person2
-	gender
-	
-## List Processing
-	implode
-	explode
-	first
-	rest
-
-## Logging
-	log
-
-## Knowledge
-
-### Learning
-		learn
-		resetlearn
-		leanrf
-		resetlearnf
-
-### RDF
-		triples
-			add triples
-			delete triple
-			select
-			uniq
-
-## Extensions
-
-## External Servies
-	SRAIX
-	Search
-	system
-
-## Out of Band
-
-## XML/HTML
-
-## Authentication
-
-## Authorisation
-
+* (./Tutorial-System-Information)
+* (./Tutorial-Conversations)
+* (./Tutorial-Symbolic-Reduction)
+* (./Tutorial-Text-Translation)
+* (./Tutorial-Langauge-Grammar-Manipulation)
+* (./Tutorial-List-Processing)
+* (./Tutorial-Knowledge)
+* (./Tutorial-Extensions)
+* (./Tutorial-External-Services)
+* (./Tutorial-Out-of-Band)
+* (./Tutorial-XML-and-HTML)
+* (./Tutorial-Security)
 
 See here for a full list of all [Pattern Tags](https://github.com/keiffster/program-y/wiki/Pattern-Tags)
 
