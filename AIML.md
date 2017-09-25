@@ -4,6 +4,7 @@
 * [Chatbots.org](https://www.chatbots.org/)
 * [AIML 2.1 Draft Spec](https://sites.google.com/a/techmaru.com/techmaruhome/technology/aiml-2-1)
 * [AIML Reference](http://callmom.pandorabots.com/static/reference/#elements/-lt-aiml-gt-)
+* [What's new in AIML 2.0](https://www.botlibre.com/forum-post?id=1156738)
 
 # Sources of AIML Knowledge Files
 * [AIML Foundation Set](https://code.google.com/archive/p/aiml-en-us-foundation-alice/)
