@@ -75,8 +75,9 @@ Hey, I have always wanted to drive one of them.
 
 ## Inbuilt Sets
 * Numeric
+
 ## Dynamic Sets
-[Dynamic Sets](./Dynamics#dsets)
+To read more about dynamic sets, see the wiki page [Dynamic Sets](./Dynamics#dsets)
 
 For more information about the template set tag, see the wiki page [Sets](./Pattern-Tags#set)
 
