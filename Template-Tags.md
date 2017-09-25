@@ -18,6 +18,7 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [extension](#extension)
 * [formal](#formal)
 * [gender](#gender)
+* [get](#get)
 * [id](#id)
 * [implode](#implode)
 * [input](#input)
