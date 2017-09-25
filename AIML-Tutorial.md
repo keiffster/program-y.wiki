@@ -29,6 +29,7 @@ For a full list of all pattern tags, click [Pattern Tags](https://github.com/kei
 For a full list of all template tags, click [Template Tags](https://github.com/keiffster/program-y/wiki/Template-Tags)
 
 # Other AIML Tutorials
+The following is a curated list of AIML tutorials from around the internet. AS we find more we'll keep this list updated
 * [Tutorials Point](https://www.tutorialspoint.com/aiml/)
 * [Pandora Bots](https://www.pandorabots.com/botmaster/en/tutorial?ch=1)
 * [Program-N](http://program-n.sourceforge.net/tutorials/Learning.html)
