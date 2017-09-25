@@ -74,10 +74,34 @@ Hey, I have always wanted to drive one of them.
 ```
 
 ## Inbuilt Sets
-* Numeric
+Program-Y ships with a number of inbuilt sets that programmatically determine if a word is a member of a set. These are system-defined and hard-coded into the Brain. This is due to a number of sets being defined in the AIML 2.0 Draft Spec but not having a true implementation.
+
+However, if you want to create your own programmatic sets, then I would suggest using Dynamic Sets as defined below. In fact, the inbuilt sets described in this section are all implemented as Dynamic Sets, just their implementation is hidden from the user.
+
+Currently, the available inbuilt sets are 
+* Numeric - Determines if a word is a numeric value
+```xml 
+<category>
+    <pattern>PHONE <set name="numeric"></pattern>
+    <template>
+        OK, I am calling <star /> now for you.
+    </template>
+</category>
+```
 
 ## Dynamic Sets
-To read more about dynamic sets, see the wiki page [Dynamic Sets](./Dynamics#dsets)
+Dynamic sets allow the developer to add a programmatically verified set. By implementing a Python class based on a specific interface, the dynamic set can be included in the grammar. When the set tag is parsed as part of the matching process, the class is loaded and the interface is called. At this point, the developer can take the word passed in and implement any logic they feel necessary to determine if the word is part of the specific set.
+
+Dynamic sets are configured in the following section of the config.yaml
+```yaml
+brain:
+    dynamic:
+        sets:
+            numeric: programy.dynamic.sets.numeric.IsNumeric
+            roman:   programy.dynamic.sets.roman.IsRomanNumeral
+```
+To read more about dynamic sets and to create them, see the wiki page [Dynamic Sets](./Dynamics#dsets)
+See also [Dynamic Maps](./Dynamics#dmaps) and [Dynamic Variables](./Dynamics#dvars)
 
 For more information about the template set tag, see the wiki page [Sets](./Pattern-Tags#set)
 
