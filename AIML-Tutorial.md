@@ -1,4 +1,5 @@
-In no particular order
+# Tutorial
+Following these items in sequence will guide you through a comprehensive tutorial for writing AIML, where the content diveates from the core AIML 2.0 spec, this will be highlighted.
 
 * [Getting Started](./Tutorial-Getting-Started)
 * [Pattern Matching](./Tutorial-Pattern-Matching)
