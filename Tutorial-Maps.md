@@ -7,3 +7,5 @@
 * Predecessor
 ### Dynamic
 
+
+[Maps](./Template-Tags#map)
