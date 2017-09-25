@@ -15,3 +15,6 @@
     <get var="somevar" />
 ```
 
+* [set](./Template-Tags#set)
+* [bot](./Template-Tags#bot)
+* [get](.//Template-Tags#get)
