@@ -38,7 +38,7 @@ You can build a lot of simple questions and answers with this form, but it becom
 
 To solve this problem AIML comes with power pattern matching capabilities. Instead of including every possible world in every possible combination, an AIML developer uses special syntax which can be used to match one or more words. This allows the AIML developer to focus on the core aspects of the question. 
 
-The purpose of this is to allow the developer to ignore the unimportant parts of the question and focus only on the core aspects. As with most languages there many different ways to ask the question, but most are just variantions on a core theme. This is where pattern matching helps.
+The purpose of this is to allow the developer to ignore the unimportant parts of the question and focus only on the core aspects. As with most languages there many different ways to ask the question, but most are just variations on a core theme. This is where pattern matching helps.
 
 These matching operators are
 
@@ -50,7 +50,7 @@ These matching operators are
 * Bot. Matches a word again a bot predicate, such as bot name, age, location etc
 * Regex. Matches a one-word regular expression
 
-For more information on pattern matching and operator precedence see [Pattern Matching](./AIML-Pattern-Matching)
+For more information on pattern matching and operator, precedence see [Pattern Matching](./AIML-Pattern-Matching)
 
 ### Operator Precedence 
 In terms of precedence, the parser checks for each type of matching in a specific order defined by the following rules
@@ -71,10 +71,12 @@ In terms of precedence, the parser checks for each type of matching in a specifi
 ```
 
 ## Sets
-### File based
+[Sets](./Pattern-Tags#set)
 ### Inbuilt
+* Numeric
+### File based
 ### Dynamic
-
+[Dynamic Sets](./Dynamics#dsets)
 ## Regex
 Pattern Regex
 ```
@@ -145,9 +147,13 @@ Template Regex
 	sr
 
 ## Maps
-	File based
-	Inbuilt
-	Dynamic
+### File based
+### Inbuilt
+* Singular
+* Plural
+* Successor
+* Predecessor
+### Dynamic
 
 ## Text Translation
 	lowercase
