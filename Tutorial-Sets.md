@@ -105,4 +105,5 @@ To read more about dynamic sets and to create them, see the wiki page [Dynamic S
 See also [Dynamic Maps](./Dynamics#dmaps) and [Dynamic Variables](./Dynamics#dvars)
 
 For more information about the template set tag, see the wiki page [Sets](./Pattern-Tags#set)
-
+***
+[Back to Tutorial](./AIML-Tutorial) | [Back - Pattern Matching](./Tutorial-Pattern-Matching) | [Next - Regular Expressions](./Tutorial-Regular-Expressions)
