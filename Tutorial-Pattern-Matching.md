@@ -36,4 +36,4 @@ In terms of precedence, the parser checks for each type of matching in a specifi
 		*	1 or more
 ```
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back](./Tutorial-Getting-Started) | [Next](./Tutorial-Sets)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Getting Started](./Tutorial-Getting-Started) | [Next - Sets](./Tutorial-Sets)
