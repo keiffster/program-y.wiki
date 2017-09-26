@@ -19,3 +19,5 @@ brain:
 ```
 
 For more information on the regex pattern tag including a full description of how to use it, see the wiki page [Regular Expressions](./Pattern-Tags#regex)
+***
+[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
