@@ -32,4 +32,4 @@ Hi there!
 >>> 
 ```
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Next](./Tutorial-Pattern-Matching)
+[Back to Tutorial](./AIML-Tutorial) | [Next - Pattern Matching](./Tutorial-Pattern-Matching)
