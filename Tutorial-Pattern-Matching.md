@@ -184,5 +184,16 @@ The `star` tag also provides an index to allow you to specifiy which star in the
 ```
 The index is one based and therefore `<star/>` is identical to `<star index="1" />`
 
+The star matches are as follows
+
+* 0 or more. The word or words that matched, this can be empty string or zero words match.
+* 1 or more. The word or words that matched the wildcard.
+* Sets. The word that matched, as was proven to be a member of the set.
+* ISet. The word that matched, as was proven to be a member of the set.
+* Bot. The value of the bot property that matched.
+* Regex. The value of the word which matched the regular expression.
+
+### Multiple Wildcards
+
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Getting Started](./Tutorial-Getting-Started) | [Next - Sets](./Tutorial-Sets)
