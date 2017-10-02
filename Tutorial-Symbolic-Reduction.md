@@ -110,9 +110,45 @@ Hi there!
 ```
 For more details about this tag see [srai tag](./Template-Tags#srai)
 
-## SR Shorthand
+## SRAI Shorthand
+As we saw in the section on Pattern Matching, you can access the words which matched the wildcard using the `<star>` tag. Quite often when developing AIML grammars, you will use a combination of symbolic reduction and pattern matching. AIML provides a shorthand to help with this in the form of the `<sr/>` tag
 
-* [sr tag](./Template-Tags#sr)
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+
+    <category>
+        <pattern>GOOD *</pattern>
+        <template>
+            <srai><sr/></srai>
+       </template>
+    <category>
+
+    <category>
+        <pattern>MORNING</pattern>
+        <template>
+            <srai>Good morning, did you sleep well?</srai>
+       </template>
+    <category>
+
+    <category>
+        <pattern>AFTERNOON</pattern>
+        <template>
+            <srai>Good afternoon, time for lunch?</srai>
+       </template>
+    <category>
+
+    <category>
+        <pattern>EVENING</pattern>
+        <template>
+            <srai>Good evening, bedtime?</srai>
+       </template>
+    <category>
+
+</aiml>
+```
+
+For more details on this tag see [sr tag](./Template-Tags#sr)
 
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Regular Expressions](./Tutorial-Regular-Expressions) | [Next - Random Selection](./Tutorial-Random-Selection)
