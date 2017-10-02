@@ -37,6 +37,22 @@ Imagine all the different ways you can say hello to someone, but the answer is a
 
 </aiml>
 ```
+If we now run the bot with this new grammar, we can see we can ask it various versions of hello and get the same response back
+
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> Hello
+Hi there!
+>>> Hi
+Hi there!
+>>> Good morning
+Hi there!
+>>> 
+```
+
 For more details about this tag see [srai tag](./Template-Tags#srai)
 
 ## SR Shorthand
