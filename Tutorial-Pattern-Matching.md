@@ -156,8 +156,33 @@ In terms of precedence, the parser checks for each type of matching in a specifi
 ```
 
 ## Star matching
+For every type of wildcard matching defined above, the system provides access to the word or words which match the wild card. This is provided through the use of the `<star>` tag.
 
-Use of `<star>` tag
+In the example below, we extend the question we defined earlier about liking the colour red to like any colour.
+Here the tag `star` will contain all of the words that matched after COLOR. This is a simplistic example and will match anything after COLOR and therefore as well as matching colours will match anything else after the colour in the sentence.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>I LIKE THE COLOR *</pattern>
+        <template>I LIKE <star /> TOO </template>
+    <category>
+</aiml>
+```
+
+The `star` tag also provides an index to allow you to specifiy which star in the sentence was matched against which word or words.
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>MY FIRST NAME IS * AND MY SURNAME IS *</pattern>
+        <template>NICE TO MEET YOU <star index="1"/> <star index="2" /></template>
+    <category>
+</aiml>
+```
+The index is one based and therefore `<star/>` is identical to `<star index="1" />`
 
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Getting Started](./Tutorial-Getting-Started) | [Next - Sets](./Tutorial-Sets)
