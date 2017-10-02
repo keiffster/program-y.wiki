@@ -18,3 +18,6 @@
 * [set](./Template-Tags#set)
 * [bot](./Template-Tags#bot)
 * [get](.//Template-Tags#get)
+
+***
+[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
