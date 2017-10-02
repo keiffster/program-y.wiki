@@ -194,6 +194,19 @@ The star matches are as follows
 * Regex. The value of the word which matched the regular expression.
 
 ### Multiple Wildcards
+When multiple wild cards are combined, there are a number of rules the system uses to match zero or more words to each wild card. 
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO * #</pattern>
+        <template></template>
+    <category>
+</aiml>
+```
+
+In the example above, the first word after HELLO is matched to the `*` and then any more words after that are matched to `#`
 
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Getting Started](./Tutorial-Getting-Started) | [Next - Sets](./Tutorial-Sets)
