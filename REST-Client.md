@@ -1,3 +1,5 @@
+Please note there are 2 rest clients, one which uses Flask and one use the async library Sanic. Only the Flask version currently works on all platforms. Sanic struggles to install on Windows, so until further notice only use Sanic on Linux of Max
+
 # Overview
 The REST client exposes the bot through a REST compliant API, with a GET endpoint `/api/v1.0/ask`. This endpoint takes 2 parameters
 * question - which is a urlencoded question to ask. 
