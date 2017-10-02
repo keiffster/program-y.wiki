@@ -24,6 +24,7 @@
         <sentence>HAVE you Heard ABouT <star/></sentence>
     </template>
 </category>
+```
 
 ```xml
 <category>
