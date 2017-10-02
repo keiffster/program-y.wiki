@@ -82,6 +82,8 @@ Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more in
 ```
 
 ### iSet Mactching
+Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more info can be found in [iSets](./Pattern-Tags#iset)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
@@ -93,6 +95,8 @@ Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more in
 ```
 
 ### Bot Matching
+Bots are defined in a later section [Properties Tutorial](./Tutorial-Properties) and more info can be found in [Sets](.//Pattern-Tags#bot)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
@@ -104,11 +108,24 @@ Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more in
 ```
 
 ### Regex Matching
+Bots are defined in a later section [Properties Regular Expressions](./Tutorial-Regular-Expressionsf) and more info can be found in [Regular Expressions](.//Pattern-Tags#regex)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
         <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### Multiple Wild Card Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO * *</pattern>
         <template>Hi there!</template>
     <category>
 </aiml>
