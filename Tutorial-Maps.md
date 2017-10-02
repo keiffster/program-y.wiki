@@ -11,4 +11,4 @@
 [Maps](./Template-Tags#map)
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Random Selection](./Tutorial-Random-Selection) | [Next - Symbolic Reduction](./Tutorial-Properties)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Random Selection](./Tutorial-Random-Selection) | [Next - Properties](./Tutorial-Properties)
