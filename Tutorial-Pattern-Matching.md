@@ -35,5 +35,10 @@ In terms of precedence, the parser checks for each type of matching in a specifi
 		^	0 or more
 		*	1 or more
 ```
+
+## Star matching
+
+Use of `<star>` tag
+
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Getting Started](./Tutorial-Getting-Started) | [Next - Sets](./Tutorial-Sets)
