@@ -36,4 +36,4 @@ In future steps of the tutorial, we will show that by mixing random and conditio
 
 For a detailed description of the random tag, see the Wiki page [Random](./Template-Tags#random)
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Symbolic Reduction](./Tutorial-Symbolic-Reduction) | [Next - Maps(./Tutorial-Maps)
