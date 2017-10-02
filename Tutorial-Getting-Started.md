@@ -37,5 +37,8 @@ Hi, how can I help you today?
 Hi there!
 >>> 
 ```
+Congratulations you have created your first AIML Chatbot and given it enough knowledge to answer a basic question.
+Next we'll look at pattern matching in more details.
+ 
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Bot Template](./Tutorial-Bot-Template) | [Next - Pattern Matching](./Tutorial-Pattern-Matching)
