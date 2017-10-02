@@ -39,26 +39,34 @@ Next we need to modify the configuration files so that
 
 Open config.yaml
 
-Remove references to ../program-y/bots/y-bot/aiml in files section of aiml
-Remove references to ../program-y/bots/y-bot/sets in files section of sets
-Remove references to ../program-y/bots/y-bot/maps in files section of maps
-Remove references to ../program-y/bots/y-bot/rdf in files section of rdf
-Rename templatey.brain to tutorial.brain in binaries section
+* Remove references to ../program-y/bots/y-bot/aiml in files section of aiml
+* Remove references to ../program-y/bots/y-bot/sets in files section of sets
+* Remove references to ../program-y/bots/y-bot/maps in files section of maps
+* Remove references to ../program-y/bots/y-bot/rdf in files section of rdf
+* Rename templatey.brain to tutorial.brain in binaries section
 
 ## On Windows
+
+Open config.yaml
+
+* Remove references to ..\program-y\bots\y-bot\aiml in files section of aiml
+* Remove references to ..\program-y\bots\y-bot\sets in files section of sets
+* Remove references to ..\program-y\bots\y-bot\maps in files section of maps
+* Remove references to ..\program-y\bots\y-bot\rdf in files section of rdf
+* Rename templatey.brain to tutorial.brain in binaries section
 
 # Running the Bot
 
 ## On Linux and Mac
 
 ```bash
-¬	console.sh
+> console.sh
 ```
 
 ## On Windows
 
 ```cmd
-¬	comsole.cmd
+$ comsole.cmd
 ```
 
 You will then see the tutorial start 
