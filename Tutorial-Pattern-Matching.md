@@ -69,53 +69,59 @@ In the example below we watch to match all sentences whic start `HELLO...` but i
 ```
 
 ### Set Matching
-Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more info can be found in [Sets](./Pattern-Tags#set)
+Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more info can be found in [Sets](./Pattern-Tags#set). Sets are essentially collections of common words. When matching, the system looks at the name of the set and then tries to match the given word by checking if it is a member of the set
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
-        <pattern>HELLO</pattern>
-        <template>Hi there!</template>
+        <pattern>I LIKE THE COLOR <set name="colors" /></pattern>
+        <template>I LIKE THAT COLOR TOO!</template>
     <category>
 </aiml>
 ```
 
 ### iSet Mactching
-Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more info can be found in [iSets](./Pattern-Tags#iset)
+Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more info can be found in [iSets](./Pattern-Tags#iset). Similar to sets, isets are inline sets that rather than specify the collection of words in a file, you specify them in line to the XML. Matching is the same as for sets, the word is checked for membership of the iset words listed.
+
+In the example below, the grammar will match either HELLO THERE, HI THERE and YO THERE, providing the same answer for each sentenec.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
-        <pattern>HELLO</pattern>
+        <pattern><iset words="HELLO, HI, YO" /> THERE</pattern>
         <template>Hi there!</template>
     <category>
 </aiml>
 ```
 
 ### Bot Matching
-Bots are defined in a later section [Properties Tutorial](./Tutorial-Properties) and more info can be found in [Sets](.//Pattern-Tags#bot)
+Bots are defined in a later section [Properties Tutorial](./Tutorial-Properties) and more info can be found in [Sets](.//Pattern-Tags#bot). Bots are aware to access a specific bot defined property.
+
+In tbe example below, if the bot has a property called `location` and its value is `Scotland` and the user enters the statement `I LIVE IN SCOTLAND`, the bot will reply `Hey I live there too.`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
-        <pattern>HELLO</pattern>
-        <template>Hi there!</template>
+        <pattern>I LIVE IN <bot name="location" /></pattern>
+        <template>Hey, I live there too!</template>
     <category>
 </aiml>
 ```
 
 ### Regex Matching
-Bots are defined in a later section [Properties Regular Expressions](./Tutorial-Regular-Expressionsf) and more info can be found in [Regular Expressions](.//Pattern-Tags#regex)
+Bots are defined in a later section [Properties Regular Expressions](./Tutorial-Regular-Expressions) and more info can be found in [Regular Expressions](.//Pattern-Tags#regex). A regex is useful to allow a grammar developer to create matches that match against regular expressions.
+
+In the example below, a regular expression is used to match either `COLOR` or COLOUR` this dealing with the difference in English spellings of that word.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
-        <pattern>HELLO</pattern>
-        <template>Hi there!</template>
+        <pattern>I LIKE THE <regex pattern="COL[O|OU]R" /> RED</pattern>
+        <template>I like the colour red too!</template>
     <category>
 </aiml>
 ```
