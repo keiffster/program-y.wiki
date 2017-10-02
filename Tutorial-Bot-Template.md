@@ -1,6 +1,6 @@
 # Template
 
-We will start by creating a basic file structure to contain our tutorial files. A template already exists in Github call [Template-y](http://github.io/keiffster/template-y). This contains the following folder structure
+We will start by creating a basic file structure to contain our tutorial files. A template already exists in Github call [Template-y](https://github.com/keiffster/template-y). This contains the following folder structure
 
 Download this folder from Github and either use directly, or make a copy so that you always keep Tutorial files as they were when downloaded. We then rename the folder from template-y to tutorial-y.
 
