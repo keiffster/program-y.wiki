@@ -86,5 +86,5 @@ Sorry, I don’t have an answer for that.
 
 We are now ready to start creating out AIML grammars
 
-Tutorial | Back - | Next |
-
+***
+[Back to Tutorial](./AIML-Tutorial) | [Next - Getting Started](./Tutorial-Getting-Started)
