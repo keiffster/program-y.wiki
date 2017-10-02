@@ -66,7 +66,7 @@ Open config.yaml
 ## On Windows
 
 ```cmd
-$ comsole.cmd
+$ console.cmd
 ```
 
 You will then see the tutorial start 
