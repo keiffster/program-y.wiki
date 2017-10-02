@@ -20,4 +20,4 @@
 * [get](.//Template-Tags#get)
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Maps](./Tutorial-Maps) | [Next - Symbolic Reduction](./Tutorial-Conditionals)
