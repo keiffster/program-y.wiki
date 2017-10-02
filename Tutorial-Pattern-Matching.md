@@ -19,17 +19,25 @@ These matching operators are
 For more information on pattern matching and operator, precedence see [Pattern Matching](./AIML-Pattern-Matching)
 
 ### 0 or More Matching
+The special characters `#` or `^` where added in AIML 2.0 and mean matching zero or more words before either the next specific match or the end of the sentence.
+
+For example `HELLO #` would match any sentence that starts with the word `HELLO` and has zero or more words.
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
-        <pattern>HELLO</pattern>
+        <pattern>HELLO #</pattern>
         <template>Hi there!</template>
     <category>
 </aiml>
 ```
 
 ### 1 or More Matching
+The special characters `_` or `*` are used to match one of more words after the specified word before the next specific match or the end of the sentence. 
+
+For example `HELLO *` will match any two word or more sentence starting with `HELLO`
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
@@ -41,17 +49,28 @@ For more information on pattern matching and operator, precedence see [Pattern M
 ```
 
 ### Priority Matching
+The priority special char `$` is normally used when a zero or more, or one or more special character is included and you want to seperate out a specific word, but allow all other zero or one or more combinations to pass through
+
+In the example below we watch to match all sentences whic start `HELLO...` but if any sentence starts `HELLO FRIEND` we give a slightly different answer to every other combination. In this example we use zero or more match.
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
     <category>
-        <pattern>HELLO $THERE</pattern>
+        <pattern>HELLO $FRIEND #</pattern>
+        <template>Hi there, friend!</template>
+    <category>
+
+    <category>
+        <pattern>HELLO *</pattern>
         <template>Hi there!</template>
     <category>
 </aiml>
 ```
 
 ### Set Matching
+Sets are defined in a later section [Sets Tutorial](./Tutorial-Sets) and more info can be found in [Sets](./Pattern-Tags#set)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <aiml version="2.0">
