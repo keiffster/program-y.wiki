@@ -18,6 +18,83 @@ These matching operators are
 
 For more information on pattern matching and operator, precedence see [Pattern Matching](./AIML-Pattern-Matching)
 
+### 0 or More Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### 1 or More Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### Priority Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO $THERE</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### Set Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### iSet Mactching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### Bot Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
+### Regex Matching
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>Hi there!</template>
+    <category>
+</aiml>
+```
+
 ### Operator Precedence 
 In terms of precedence, the parser checks for each type of matching in a specific order defined by the following rules
 
