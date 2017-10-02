@@ -35,3 +35,5 @@ Hi there!
 In future steps of the tutorial, we will show that by mixing random and conditional statements in the same template response you can provide a higher level of humanness by creating contextual and/or non-deterministic responses.
 
 For a detailed description of the random tag, see the Wiki page [Random](./Template-Tags#random)
+***
+[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
