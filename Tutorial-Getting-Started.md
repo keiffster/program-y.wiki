@@ -20,7 +20,13 @@ When you boil it down to the basics, all AIML interactions are made up of 2 part
 </aiml>
 ```
 
-AIML uses the pattern to match the incoming text you type into Y-Bot, and if it finds a match it executes and prints out the template. Running the bot with the above grammar and entering Hello as a question will show the following response
+Create a file in the \aiml folder called `hello.aiml` and xml from above into the file, then save it
+
+AIML uses the pattern to match the incoming text you type into Y-Bot, and if it finds a match it executes and prints out the template. 
+
+To run the bot, use the .sh or .cmd script from the previous section depending upon whether you are on Linux, Mac or Windows.
+
+Running the bot with the above grammar and entering Hello as a question will show the following response.
 
 ```
 Loading, please wait...
