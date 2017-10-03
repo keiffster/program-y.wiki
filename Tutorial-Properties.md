@@ -1,6 +1,29 @@
 ## Properties
-```
+```xml
     <bot name="someproperty" />
+```
+
+```yaml
+brain:
+    files:
+        properties: $BOT_ROOT/config/properties.txt
+```
+
+```text
+name:Y-Bot
+firstname:Y
+middlename:AIML
+lastname:BoT
+fullname:Y-Bot
+
+nationality:Scottish
+ethnicity:Electronic
+gender:male
+species:robot
+personality:helpful and fun
+type:asexual
+lattitude:asexual
+orientation:electronic devices
 ```
 
 ## Variables
