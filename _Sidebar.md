@@ -25,6 +25,7 @@
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](./Template-Tags)
   * [Debugging Your AIML](./Debugging-Your-AIML)
+  * [Cookbook](./AIML-Cookbook)
 * [Logging](./Config_Logging)
 * [Creating Your Own Bot](./Creating-Your-Own-Bot)
 * [Security](./Security)
