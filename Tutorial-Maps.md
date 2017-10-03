@@ -121,14 +121,48 @@ Hi, how can I help you today?
 ```
 
 ## Dynamic Maps
-A more generalised version of the inbuilt maps are dynamic maps. 
+A more generalised version of the inbuilt maps is dynamic maps. Dynamic Maps are maps which, instead of loading their content from a text file, are instead a Python object. 
 
+Dynamic Maps are loaded through config as defined below, which is a simple name-value pair, consisting of the name of the set and the full Python class.
 
-Infact all inbuilt maps are built using dynamic values, but they are loaded automatically and no not need to be specified in the dynamics section
+```yaml
+   dynamic:
+        maps:
+            romantodec: programy.parser.template.nodes.dynamic.maps.roman.MapRomanToDecimal
+            dectoroman: programy.parser.template.nodes.dynamic.maps.roman.MapDecimalToRoman
+```
 
-### Create Your Own Dynamic Map
+The name is then used in the template 'map' tag as follows
 
+```xml
+    <template>
+       <star /> is <map name="dectoroman"><star /></map> in Roman Numerals
+    </template
+````
 
-For more information on maps see the wiki page [Maps](./Template-Tags#map)
+Each object is an instantiation of the interface programy.dynamic.maps.map.DynamicMap. The method 'map_value' is called by the bot with the value to be mapped to a new value. At this point the developer has the the option to implement the mapping anyway they feel free. It could be algorithmic, a call to a database or a call to an external service.
+
+```python
+from abc import ABCMeta, abstractmethod
+
+class DynamicMap(object):
+    __metaclass__ = ABCMeta
+
+    def __init__(self, config):
+        self._config = config
+
+    @property
+    def config(self):
+        return self._config
+
+    @abstractmethod
+    def map_value(self, bot, clientid, value):
+        raise NotImplemented()
+```
+
+It's worth noting that all inbuilt maps are built using dynamic values, but they are loaded automatically and no not need to be specified in the dynamics section.
+
+For more information on these tags, see the page [Dynamic Maps](./Dynamics#dmaps) and for more information on maps in general see the wiki page [Maps](./Template-Tags#map)
+
 ***
 [Back to Tutorial](./AIML-Tutorial) | [Back - Random Selection](./Tutorial-Random-Selection) | [Next - Properties](./Tutorial-Properties)
