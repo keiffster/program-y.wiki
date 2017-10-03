@@ -12,8 +12,9 @@
 Default value
 
 ## Looping
+[Looping](./Template-Tags#looping)
 
-[Conditions](./Template-Tags#condition)
+To see more information on conditional statements, see the wiki page [Conditions](./Template-Tags#condition).
 
 
 ***
