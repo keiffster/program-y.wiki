@@ -2,4 +2,4 @@
 	interval
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Conditions](./Tutorial-Conditions) | [Next - System Information](./Tutorial-System-Information)
