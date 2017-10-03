@@ -1,4 +1,4 @@
-## Text Manipulation
+# Grammar Manipulation
 	normalize
 	denormalize
 	person
@@ -6,4 +6,4 @@
 	gender
 	
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Text Translation](./Tutorial-Text-Translation) | [Next - List Processing](./Tutorial-List-Processing)
