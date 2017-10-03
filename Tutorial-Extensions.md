@@ -1,4 +1,4 @@
 ## Extensions
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Knowledge Management](./Tutorial-Knowledge-Management) | [Next - External Services](./Tutorial-External-Services)
