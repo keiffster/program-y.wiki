@@ -1,7 +1,4 @@
 ## Properties
-```xml
-    <bot name="someproperty" />
-```
 
 ```yaml
 brain:
@@ -21,9 +18,31 @@ ethnicity:Electronic
 gender:male
 species:robot
 personality:helpful and fun
-type:asexual
-lattitude:asexual
-orientation:electronic devices
+```
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+    <category>
+        <pattern>WHAT IS YOUR NAME</pattern>
+        <template>My name is <bot name="name" /></template>
+    <category>
+    <category>
+        <pattern>ARE YOU A MAN OR A WOMAN</pattern>
+        <template>I am considered <bot name="gender" /> by many</template>
+    <category>
+</aiml>
+```
+
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> What is your name
+My name is Y-Bot
+>>> Are you a man or a woman
+I am considered male by many
 ```
 
 ## Variables
