@@ -14,4 +14,4 @@
 			uniq
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - List Processing](./Tutorial-List-Processing) | [Next - Extensions](./Tutorial-Extensions)
