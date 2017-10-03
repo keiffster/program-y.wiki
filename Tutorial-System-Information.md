@@ -36,4 +36,4 @@
 </category>
 ```
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Date And Time](./Tutorial-Date-And-Time) | [Next - That](./Tutorial-That)
