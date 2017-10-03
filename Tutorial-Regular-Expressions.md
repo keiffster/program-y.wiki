@@ -75,6 +75,9 @@ Wow, I like red too!
 >>> 
 ```
 
+### Duplicate Entries
+Be careful not to have these 2 grammars active in the same brain otherwise when the AIML is loaded you will get a duplicate warning. For more information on how to debug your aiml, see [Debugging Your AIML](./Debugging-Your-AIML)
+
 For more information on the regex pattern tag including a full description of how to use it, see the wiki page [Regular Expressions](./Pattern-Tags#regex)
 
 ***
