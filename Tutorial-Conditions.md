@@ -36,4 +36,4 @@ To see more information on conditional statements, see the wiki page [Conditions
 
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Symbolic Reduction](./Tutorial-Symbolic-Reduction)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Sets](./Tutorial-Sets) | [Next - Date And Time](./Tutorial-Date-And-Time)
