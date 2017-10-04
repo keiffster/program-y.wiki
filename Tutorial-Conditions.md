@@ -30,6 +30,37 @@ Hi, how can I help you today?
 Default value
 
 ## Looping
+
+```xml
+<aiml>
+
+	<category>
+		<pattern>TYPE2 LOOP</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+		    <condition name="var1">
+		        <li value="value1">X</li>
+		        <li value="value2">Y <think><set name="var1">value3</set></think><loop /></li>
+		        <li value="value3">Z</li>
+		    </condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE3 LOOP</pattern>
+		<template>
+		    <think><set name="var2">value2</set></think>
+            <condition>
+                <li name='var1' value="value1">A</li>
+                <li value="value2"><name>var2</name>B<think><set name="var2">value3</set><set name="var4">value4</set></think><loop /></li>
+                <li name="var3"><value>value3</value>C</li>
+                <li><name>var4</name><value>value4</value>D</li>
+            </condition>
+		</template>
+	</category>
+
+</aiml>
+```
 [Looping](./Template-Tags#looping)
 
 To see more information on conditional statements, see the wiki page [Conditions](./Template-Tags#condition).
