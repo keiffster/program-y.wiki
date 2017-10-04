@@ -49,6 +49,17 @@ Hi, how can I help you today?
 		    <condition><name>var1</name><value>value3</value>Z</condition>
 		</template>
 	</category>
+
+	<category>
+		<pattern>TYPE1 VARIANT1 NO MATCH</pattern>
+		<template>
+		    <think><set name="var1">XXX</set></think>
+		    <condition name="var1" value="value1">X</condition>
+		    <condition name="var1" value="value2">Y</condition>
+		    <condition name="var1" value="value3">Z</condition>
+		</template>
+	</category>
+
 ```
 
 [Block](./Template-Tags#type1)
