@@ -19,12 +19,136 @@ Hi, how can I help you today?
 ```
 
 ## Block Condition
+```xml
+	<category>
+		<pattern>TYPE1 VARIANT2</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+		    <condition name="var1"><value>value1</value>X</condition>
+		    <condition name="var1"><value>value2</value>Y</condition>
+		    <condition name="var1"><value>value3</value>Z</condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE1 VARIANT3</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+		    <condition value="value1"><name>var1</name>X</condition>
+		    <condition value="value2"><name>var1</name>Y</condition>
+		    <condition value="value3"><name>var1</name>Z</condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE1 VARIANT4</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+		    <condition><name>var1</name><value>value1</value>X</condition>
+		    <condition><name>var1</name><value>value2</value>Y</condition>
+		    <condition><name>var1</name><value>value3</value>Z</condition>
+		</template>
+	</category>
+```
+
 [Block](./Template-Tags#type1)
 
 ## Single-predicate Condition
+```xml
+	<category>
+		<pattern>TYPE2 VARIANT1 NO DEFAULT</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+		    <condition name="var1">
+		        <li value="value1">X</li>
+		        <li value="value2">Y</li>
+		        <li value="value3">Z</li>
+		    </condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE2 VARIANT1 WITH DEFAULT</pattern>
+		<template>
+		    <think><set name="var1">XXX</set></think>
+		    <condition name="var1">
+		        <li value="value1">X</li>
+		        <li value="value2">Y</li>
+		        <li value="value3">Z</li>
+		        <li>DEF</li>
+		    </condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE2 VARIANT2 NO DEFAULT</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+		    <condition name="var1">
+		        <li> <value>value1</value>X</li>
+		        <li> <value>value2</value>Y</li>
+		        <li> <value>value3</value>Z</li>
+		    </condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE2 VARIANT2 NO MATCH</pattern>
+		<template>
+		    <think><set name="var1">XXX</set></think>
+		    <condition name="var1">
+		        <li> <value>value1</value>X</li>
+		        <li> <value>value2</value>Y</li>
+		        <li> <value>value3</value>Z</li>
+		    </condition>
+		</template>
+	</category>
+```
 [Single Predicate](./Template-Tags#type2)
 
 ## Multi-predicate Condition
+```xml
+	<category>
+		<pattern>TYPE3 VARIANT1 NO DEFAULT</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+            <condition>
+                <li name='var1' value="value2">A</li>
+                <li value="value2"><name>var2</name>B</li>
+                <li name="var3"><value>value3</value>C</li>
+                <li><name>var4</name><value>value4</value>D</li>
+            </condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE3 VARIANT1 WITH DEFAULT</pattern>
+		<template>
+		    <think><set name="var1">XXX</set></think>
+            <condition>
+                <li name='var1' value="value2">A</li>
+                <li value="value2"><name>var2</name>B</li>
+                <li name="var3"><value>value3</value>C</li>
+                <li><name>var4</name><value>value4</value>D</li>
+                <li>DEF</li>
+            </condition>
+		</template>
+	</category>
+
+	<category>
+		<pattern>TYPE3 VARIANT1 NO MATCH</pattern>
+		<template>
+		    <think><set name="var1">XXX</set></think>
+            <condition>
+                <li name='var1' value="value2">A</li>
+                <li value="value2"><name>var2</name>B</li>
+                <li name="var3"><value>value3</value>C</li>
+                <li><name>var4</name><value>value4</value>D</li>
+            </condition>
+		</template>
+	</category>
+
+```
 [Multi Predicate](./Template-Tags#type3)
 
 Default value
