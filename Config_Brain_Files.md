@@ -11,6 +11,7 @@ Programy ( and all AIML 2 compliant Bots ) is driven by a number of content file
             directories: true
             errors: /tmp/y-bot_errors.txt
             duplicates: /tmp/y-bot_duplicates.txt
+            conversation: /tmp/y-bot_conversation.txt
         sets:
             files: $BOT_ROOT/sets
             extension: .txt
