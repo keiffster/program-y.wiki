@@ -96,7 +96,9 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
     <td>None</td>
   </tr>
 </table>
+
 This will change the configuration options to look like, adding the file option and dropping extension and directories as they are no longer relevant in this context
+
 ```yaml
     files:
         aiml:
@@ -105,7 +107,9 @@ This will change the configuration options to look like, adding the file option 
             duplicates: /tmp/y-bot_duplicates.txt
             conversation: /tmp/y-bot_conversation.txt
 ```
-There is also alternative configuration for errors, duplicates and conversation which allow the file type and encoding to be specified. For each of these options the path to a single file can be replaced wiht
+
+There is also alternative configuration for errors, duplicates and conversation which allow the file type and encoding to be specified. For each of these options, the path to a single file can be replaced with
+
 <table>
   <tr>
     <th>Name</th>
@@ -138,7 +142,9 @@ There is also alternative configuration for errors, duplicates and conversation 
     <td>False</td>
   </tr>
 </table>
+
 This changes the configuration to look like 
+
 ```yaml
     files:
         aiml:
