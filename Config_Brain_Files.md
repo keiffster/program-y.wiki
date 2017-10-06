@@ -26,6 +26,7 @@ Programy ( and all AIML 2 compliant Bots ) is driven by a number of content file
         person: $BOT_ROOT/config/person.txt
         person2: $BOT_ROOT/config/person2.txt
         properties: $BOT_ROOT/config/properties.txt
+        variables: $BOIT_ROOT/config/variables.txt
         rdf:
             files:  $BOT_ROOT/rdf
             extension: .txt
@@ -309,10 +310,16 @@ There is a range of substitution files which each map to its own template tag. T
     <td>$BOT/config/person2.txt</td>
     <td>None</td>
   </tr>
-   <tr>
+  <tr>
     <td>properties</td>
     <td>Full system path to the list of values to be handled by the 'get' tag</td>
     <td>$BOT/config/properties.txt</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>variables</td>
+    <td>When a new client is identified, their conversation variables ( accessible as `name='xx'` ) are loaded. Useful to set initial conditions that can change as the conversation unfolds. E.g Login, mood etc </td>
+    <td>$BOT/config/variables.txt</td>
     <td>None</td>
   </tr>
   <tr>
