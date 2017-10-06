@@ -95,19 +95,71 @@ The alternative is to load a single aiml file by using the 'file' attribute ( no
     <td>/usr/data/aiml/animal.aiml</td>
     <td>None</td>
   </tr>
+</table>
+This will change the configuration options to look like, adding the file option and dropping extension and directories as they are no longer relevant in this context
+```yaml
+    files:
+        aiml:
+            file: $BOT_ROOT/aiml/animal.aiml
+            errors: /tmp/y-bot_errors.txt
+            duplicates: /tmp/y-bot_duplicates.txt
+            conversation: /tmp/y-bot_conversation.txt
+```
+There is also alternative configuration for errors, duplicates and conversation which allow the file type and encoding to be specified. For each of these options the path to a single file can be replaced wiht
+<table>
   <tr>
-    <td>errors</td>
-    <td>Path to a file to write all errors as they are found</td>
-    <td>/usr/data/errors.txt</td>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Default</th>
+  </tr>
+  <tr>
+    <td>file</td>
+    <td>Path to specific file to store the data</td>
+    <td>/tmp/errors.csv</td>
     <td>None</td>
   </tr>
   <tr>
-    <td>duplicates</td>
-    <td>Path to a file to write all duplicates as they are found</td>
-    <td>/usr/data/errors.txt</td>
-    <td>None</td>
+    <td>format</td>
+    <td>Format of file</td>
+    <td>[txt|csv]</td>
+    <td>txt</td>
+  </tr>
+  <tr>
+    <td>encoding</td>
+    <td>File encoding format</td>
+    <td>utf-8</td>
+    <td>utf-8</td>
+  </tr>
+  <tr>
+    <td>delete_on_start</td>
+    <td>Delete the file on system start up, allowing new clean file to be used</td>
+    <td>[True|False]</td>
+    <td>False</td>
   </tr>
 </table>
+This changes the configuration to look like 
+```yaml
+    files:
+        aiml:
+            files: $BOT_ROOT/aiml
+            extension: .aiml
+            directories: true
+            errors:
+              file: /tmp/y-bot_errors.csv
+              format: csv
+              encoding: utf-8
+              delete_on_start: true
+            duplicates:
+              file: /tmp/y-bot_duplicates.csv
+              format: csv
+              encoding: utf-8
+              delete_on_start: true
+            conversation:
+              file: /tmp/y-bot-conversation.csv
+              format: csv
+              delete_on_start: true
+ ```
 
 ## Set Files
 Set files are used by the 'set' tag. The name of the file (minus the extension) becomes the name of the set. For example animals.txt, creates a set called 'animals' made up of all the animals listed in the file. This would then be used in a pattern node as follows
