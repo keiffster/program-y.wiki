@@ -73,6 +73,12 @@ There are 2 variants of this config, the first loads all aiml files found in the
     <td>/usr/data/errors.txt</td>
     <td>None</td>
   </tr>
+  <tr>
+    <td>conversation</td>
+    <td>Path to a file to write all question/response pairs as they are asked and responded to</td>
+    <td>/tmp/converation.txt</td>
+    <td>None</td>
+  </tr>
 </table>
 
 The alternative is to load a single aiml file by using the 'file' attribute ( note the missing 's' ). In this case directories and extension are ignored and the 'file' attribute must refer to a valid aiml file
