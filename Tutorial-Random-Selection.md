@@ -32,7 +32,7 @@ Yo
 Hi there!
 ```
 
-## Mixing Conditional Statement
+## Complex Conditional Statements
 The `<li>` tag can contain any other template tags, which provides the option to build complex conditional and logic statements. In the example below HELLO is expanded to add a little more variance and humanism to the response.
 ```xml
     <category>
