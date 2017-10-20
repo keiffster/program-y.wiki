@@ -32,7 +32,32 @@ Yo
 Hi there!
 ```
 
-In future steps of the tutorial, we will show that by mixing random and conditional statements in the same template response you can provide a higher level of humanness by creating contextual and/or non-deterministic responses.
+## Mixing Conditional Statement
+The `<li>` tag can contain any other template tags, which provides the option to build complex conditional and logic statements. In the example below HELLO is expanded to add a little more variance and humanism to the response.
+```xml
+    <category>
+        <pattern>
+            HELLO
+        </pattern>
+        <template>
+            <random>
+                <li>Hello!</li>
+                <li>Hi there!</li>
+                <li>Greetings!</li>
+                <li>Hiya!</li>
+                <li>
+                    <think><set name="dayphase"><srai>DAY PHASE</srai></set></think>
+                    <condition name="dayphase">
+                        <li value="Morning">Good morning.</li>
+                        <li value="Noon">Good afternoon.</li>
+                        <li value="Afternoon">Good afternoon.</li>
+                        <li value="Night">Good evening.</li>
+                        <li>Hello!</li>
+                    </condition>
+                </li>
+            </random>
+        </template>
+```
 
 For a detailed description of the random tag, see the Wiki page [Random](./Template-Tags#random)
 ***
