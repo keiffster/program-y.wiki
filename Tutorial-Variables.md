@@ -11,3 +11,6 @@
 ```
 
 For more information on using variables see [set](./Template-Tags#set) and [get](.//Template-Tags#get) and for more information on how to use properties see [bot](./Template-Tags#bot)
+
+***
+[Back to Tutorial](./AIML-Tutorial) | [Back - Properties](./Tutorial-Properties) | [Next - Conditionals](./Tutorial-Conditionals)
