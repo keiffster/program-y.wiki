@@ -202,4 +202,4 @@ To see more information on conditional statements, see the wiki page [Conditions
 
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Properties](./Tutorial-Properties) | [Next - Date And Time](./Tutorial-Date-And-Time)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Variables](./Tutorial-Variables) | [Next - Date And Time](./Tutorial-Date-And-Time)
