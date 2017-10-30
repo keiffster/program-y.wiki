@@ -6,8 +6,7 @@ Varaibles are accessed by using the `get` and `set` aiml tags
 
 ### Global
 Global variables are typically used to save long-running state such as the name of the user asking the questions or information that the bot would use later on in the conversation. The are defined by using the `name` attribute of the `get` and `set` AIML tags
-
-```
+```xml
     <category>
         <pattern>MY NAME IS *</pattern>
         <template>
@@ -18,7 +17,7 @@ Global variables are typically used to save long-running state such as the name 
     <get name="someproperty" />
 ```
 Some time later during another part of the conversation
-```
+```xml
     <category>
         <pattern>HOW ARE YOU</pattern>
         <template>
@@ -28,9 +27,15 @@ Some time later during another part of the conversation
 ```
 
 ### Local
-```
-    <set var="somevar">somevalue</set>
-    <get var="somevar" />
+Local variables differ from Global variables in that they are not persisted for the entire conversation, instead, they are only relevant for the specific question they are contained within. They can be used to store temporary data that is passed between various elements of the template processing.
+```xml
+    <category>
+        <pattern></pattern>
+        <template>
+            <think><get name="xxxx" /></think>
+            <get name="xxxx" />
+        </template>
+    </category>
 ```
 
 For more information on using variables see [set](./Template-Tags#set) and [get](.//Template-Tags#get) and for more information on how to use properties see [bot](./Template-Tags#bot)
