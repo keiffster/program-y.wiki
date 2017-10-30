@@ -1,5 +1,11 @@
 ## Variables
+Variables provide a way to retain values during the execution of a conversation. There are 2 types of variables
+* Global - Retain the value for the duration of the conversation and are persistent between bot execution
+* Local - Only relevant to the current question and answer. Not persisted between not executions.
+Varaibles are accessed by using the `get` and `set` aiml tags
+
 ### Global
+
 ```
     <set name="someproperty">somevalue</set>
     <get name="someproperty" />
