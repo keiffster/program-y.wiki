@@ -10,6 +10,7 @@ Following these items in sequence will guide you through a comprehensive tutoria
 * [Random Selection](./Tutorial-Random-Selection)
 * [Maps](./Tutorial-Maps)
 * [Properties](./Tutorial-Properties)
+* [Variables](./Tutorial-Variables)
 * [Conditionals](./Tutorial-Conditions)
 * [Date and Time](./Tutorial-Date-And-Time)
 * [System Information](./Tutorial-System-Information)
