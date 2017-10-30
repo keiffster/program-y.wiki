@@ -37,6 +37,7 @@ Local variables differ from Global variables in that they are not persisted for 
         </template>
     </category>
 ```
+Local variables are useful when used in Conditional statements as defined in the next statement
 
 For more information on using variables see [set](./Template-Tags#set) and [get](.//Template-Tags#get) and for more information on how to use properties see [bot](./Template-Tags#bot)
 
