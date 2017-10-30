@@ -49,4 +49,4 @@ I am considered male by many
 
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Maps](./Tutorial-Maps) | [Next - Conditionals](./Tutorial-Conditions)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Maps](./Tutorial-Maps) | [Next - Variables](./Tutorial-Variables)
