@@ -5,11 +5,28 @@ Variables provide a way to retain values during the execution of a conversation.
 Varaibles are accessed by using the `get` and `set` aiml tags
 
 ### Global
+Global variables are typically used to save long-running state such as the name of the user asking the questions or information that the bot would use later on in the conversation. The are defined by using the `name` attribute of the `get` and `set` AIML tags
 
 ```
-    <set name="someproperty">somevalue</set>
+    <category>
+        <pattern>MY NAME IS *</pattern>
+        <template>
+            Hello <star />, nice to meet you.
+            <think><set name="username"><star /></set></think>
+        </template>
+    </category>
     <get name="someproperty" />
 ```
+Some time later during another part of the conversation
+```
+    <category>
+        <pattern>HOW ARE YOU</pattern>
+        <template>
+            I am very well <get name="username" />, how are you.
+        </template>
+    </category>
+```
+
 ### Local
 ```
     <set var="somevar">somevalue</set>
