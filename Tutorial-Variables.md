@@ -30,13 +30,19 @@ Some time later during another part of the conversation
 Local variables differ from Global variables in that they are not persisted for the entire conversation, instead, they are only relevant for the specific question they are contained within. They can be used to store temporary data that is passed between various elements of the template processing.
 ```xml
     <category>
-        <pattern></pattern>
+        <pattern>MY NAME IS *</pattern>
         <template>
-            <think><get name="xxxx" /></think>
-            <get name="xxxx" />
+            <think>
+                <set var="firstname"><first><star/></first></set>
+                <set var="remaining"><rest><star/></rest></set>
+            </think>
+            Hello <get var="firstname" />, how are you. I like your name,
+            I think <get var="firstname" /> is a great first name
         </template>
     </category>
 ```
+In this example we parse the entered string into local variables firstname and remaining, so that we can use firstname multiples times without each time having to parse the string.
+
 Local variables are useful when used in Conditional statements as defined in the next statement
 
 For more information on using variables see [set](./Template-Tags#set) and [get](.//Template-Tags#get) and for more information on how to use properties see [bot](./Template-Tags#bot)
