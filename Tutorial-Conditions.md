@@ -1,4 +1,8 @@
 # Conditions
+Within AIML version 2.0 there exists 3 distinct types of conditions an AIMl developer can use to control/alter the flow and create loops within their grammar template processing.
+* Block Conditions
+* Single Predicate Condition
+* Multi-predicate Condition
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
