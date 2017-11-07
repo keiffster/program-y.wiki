@@ -66,21 +66,18 @@ Your starting files section of the configuration should not look like this
 ```yaml
     files:
         aiml:
-            files: |
-                    $BOT_ROOT/aiml
+            files:  $BOT_ROOT/aiml
             extension: .aiml
             directories: true
             errors: $BOT_ROOT/temp/errors.txt
             duplicates: $BOT_ROOT/temp/duplicates.txt
             conversation: $BOT_ROOT/temp/conversation.txt
         sets:
-            files: |
-                    $BOT_ROOT/sets
+            files:  $BOT_ROOT/sets
             extension: .txt
             directories: false
         maps:
-            files: |
-                    $BOT_ROOT/maps
+            files:  $BOT_ROOT/maps
             extension: .txt
             directories: false
         denormal: ../program-y/bots/y-bot/config/denormal.txt
@@ -90,8 +87,7 @@ Your starting files section of the configuration should not look like this
         person2: ../program-y/bots/y-bot/config/person2.txt
         properties: ../program-y/bots/y-bot/config/properties.txt
         rdf:
-            files:  |
-                    $BOT_ROOT/rdf
+            files:  $BOT_ROOT/rdf
             extension: .txt
             directories: false
 ```
@@ -105,6 +101,37 @@ Open config.yaml
 * Remove references to ..\program-y\bots\y-bot\maps in files section of maps
 * Remove references to ..\program-y\bots\y-bot\rdf in files section of rdf
 * Rename templatey.brain to tutorial.brain in binaries section
+
+Your starting files section of the configuration should not look like this
+```yaml
+    files:
+        aiml:
+            files: $BOT_ROOT\aiml
+            extension: .aiml
+            directories: true
+            errors: $BOT_ROOT\temp\y-bot_errors.txt
+            duplicates: $BOT_ROOT\temp\y-bot_duplicates.txt
+        sets:
+            files: $BOT_ROOT\sets
+            extension: .txt
+            directories: false
+        maps:
+            files: $BOT_ROOT\maps
+            extension: .txt
+            directories: false
+        denormal: $BOT_ROOT\config\denormal.txt
+        normal: $BOT_ROOT\config\normal.txt
+        gender: $BOT_ROOT\config\gender.txt
+        person: $BOT_ROOT\config\person.txt
+        person2: $BOT_ROOT\config\person2.txt
+        properties: $BOT_ROOT\config\properties.txt
+        rdf:
+            files:  $BOT_ROOT\rdf
+            extension: .txt
+            directories: false
+        preprocessors: $BOT_ROOT\config\preprocessors.conf
+        postprocessors: $BOT_ROOT\config\postprocessors.conf
+```
 
 # Running the Bot
 
