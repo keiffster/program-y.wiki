@@ -62,6 +62,40 @@ Open config.yaml
 * Remove references to ../program-y/bots/y-bot/rdf in files section of rdf
 * Rename templatey.brain to tutorial.brain in binaries section
 
+Your starting files section of the configuration should not look like this
+```yaml
+    files:
+        aiml:
+            files: |
+                    $BOT_ROOT/aiml
+            extension: .aiml
+            directories: true
+            errors: $BOT_ROOT/temp/errors.txt
+            duplicates: $BOT_ROOT/temp/duplicates.txt
+            conversation: $BOT_ROOT/temp/conversation.txt
+        sets:
+            files: |
+                    $BOT_ROOT/sets
+            extension: .txt
+            directories: false
+        maps:
+            files: |
+                    $BOT_ROOT/maps
+            extension: .txt
+            directories: false
+        denormal: ../program-y/bots/y-bot/config/denormal.txt
+        normal: ../program-y/bots/y-bot/config/normal.txt
+        gender: ../program-y/bots/y-bot/config/gender.txt
+        person: ../program-y/bots/y-bot/config/person.txt
+        person2: ../program-y/bots/y-bot/config/person2.txt
+        properties: ../program-y/bots/y-bot/config/properties.txt
+        rdf:
+            files:  |
+                    $BOT_ROOT/rdf
+            extension: .txt
+            directories: false
+```
+
 ## On Windows
 
 Open config.yaml
