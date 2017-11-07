@@ -33,7 +33,24 @@ python ..\programy\src\programy\clients\console.py --config .\config.windows.yam
 
 # Configuration
 
-Next we need to modify the configuration files so that 
+Next we need to modify the configuration files so that so that we remove all y-bot grammar files. The reason for this, is that the tutorial uses the template bot set up found in Template-Y, but for the tutorial the instructions are intended to help reduce the amount of information and data which is loaded.
+
+Where an instruction states to remove something from a section, it means only remove the reference stated and leave the other others, so for examples
+
+Remove references to ..\program-y\bots\y-bot\aiml in files section of aiml
+
+Change this section in the config from 
+```yaml
+            files: |
+                    ../program-y/bots/y-bot/aiml
+                    $BOT_ROOT/aiml
+```
+to
+```yaml
+            files: |
+                    $BOT_ROOT/aiml
+```
+This will mean you start with a completely empty bot with no grammar and then the tutorial will help you build it up
 
 ## On Linux and Mac
 
