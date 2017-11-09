@@ -1,7 +1,3 @@
-# Version 1.0.0 Release 
-
-2.5 years of development, 28 releases on GitHub, numerous contributions from people all round the world. Finally I get to release V1.0.0 of Program-Y. Its been a huge pleasure to work on this, just as much as I hope people enjoy using it.
-
 # Program-Y
 
 Program Y is an AIML interpreter written in Python 3. It includes an entire Python framework for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
