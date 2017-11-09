@@ -15,41 +15,63 @@ We will use both options interchangeably during the tutorial pages
 ## Block Condition
 A block condition allows you to wrap AIML template tags with a condition tag, and the children and then only evaluated if the condition is true. Each conditional value is either a global or local variable which has typically either been set previously in the processing by a set tag or has been set at startup using default values.
 
+The following examples show all the different variants representing the name/var value pair. In each example, the think tag is used to set the value of either a global ( name ) or local ( var ) variable. The value is then checked by each of the conditional statements and the appropriate text then returned as the template.
+
 ```xml
+        <!-- Example using global variable with name and value as attributes -->
+	<category>
+		<pattern>TYPE1 VARIANT1</pattern>
+		<template>
+		    <think><set name="var1">value2</set></think>
+                    You chose 
+		    <condition name="var1" value="value1">X</condition>
+		    <condition name="var1" value="value2">Y</condition>
+		    <condition name="var1" value="value3">Z</condition>
+		</template>
+	</category>
+
+        <!-- Example using global variable with name as attribute and value as child -->
 	<category>
 		<pattern>TYPE1 VARIANT2</pattern>
 		<template>
-		    <think><set name="var1">value2</set></think>
+		    <think><set name="var1">value1</set></think>
+                    You chose 
 		    <condition name="var1"><value>value1</value>X</condition>
 		    <condition name="var1"><value>value2</value>Y</condition>
 		    <condition name="var1"><value>value3</value>Z</condition>
 		</template>
 	</category>
 
+        <!-- Example using global variable with name as child and value as an attribute -->
 	<category>
 		<pattern>TYPE1 VARIANT3</pattern>
 		<template>
-		    <think><set name="var1">value2</set></think>
+		    <think><set name="var1">value3</set></think>
+                    You chose 
 		    <condition value="value1"><name>var1</name>X</condition>
 		    <condition value="value2"><name>var1</name>Y</condition>
 		    <condition value="value3"><name>var1</name>Z</condition>
 		</template>
 	</category>
 
+        <!-- Example using global variable and value as children -->
 	<category>
 		<pattern>TYPE1 VARIANT4</pattern>
 		<template>
 		    <think><set name="var1">value2</set></think>
+                    You chose 
 		    <condition><name>var1</name><value>value1</value>X</condition>
 		    <condition><name>var1</name><value>value2</value>Y</condition>
 		    <condition><name>var1</name><value>value3</value>Z</condition>
 		</template>
 	</category>
 
+        <!-- Example showing what happens if noting is matched, nothing is displayed -->
 	<category>
 		<pattern>TYPE1 VARIANT1 NO MATCH</pattern>
 		<template>
 		    <think><set name="var1">XXX</set></think>
+                    You chose 
 		    <condition name="var1" value="value1">X</condition>
 		    <condition name="var1" value="value2">Y</condition>
 		    <condition name="var1" value="value3">Z</condition>
@@ -62,8 +84,18 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>>
+>>> TYPE1 VARIANT1
+You chose Y
+>>> TYPE1 VARIANT2
+You chose X
+>>> TYPE1 VARIANT3
+You chose Z
+>>> TYPE1 VARIANT4
+You chose Y
+>>> TYPE1 VARIANT1 NO MATCH
+You chose
 ```
+
 For more information on this type of condition see [Block](./Template-Tags#type1)
 
 ## Single-predicate Condition
