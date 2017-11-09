@@ -6,9 +6,9 @@ Within AIML version 2.0 there exists 3 distinct types of conditions an AIMl deve
 
 As is typical with most AIML tags, there are 2 variants of how the name and value pair are presented. These are either
 * Attributes of the condition tag 
-** ```<condition name="var1" value="val1"></condition>```
+  * ```<condition name="var1" value="val1"></condition>```
 * Child tags of the condition tag 
-** ```<condition><name>var1</name><value>val1</value</condition>```
+  * ```<condition><name>var1</name><value>val1</value</condition>```
 We will use both options during the tutorial pages
 
 ## Block Condition
