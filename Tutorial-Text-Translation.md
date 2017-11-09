@@ -1,3 +1,9 @@
+* lowercase
+* uppercase
+* sentence
+* formal
+
+## Lowercase
 
 ```xml
 <category>
@@ -8,6 +14,16 @@
 </category>
 ```
 
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> XXX
+YYY
+
+## Uppercase
+
 ```xml
 <category>
     <pattern>MY SURNAME IS *</pattern>
@@ -16,6 +32,16 @@
     </template>
 </category>
 ```
+
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> XXX
+YYY
+
+## Sentence
 
 ```xml
 <category>
@@ -26,6 +52,16 @@
 </category>
 ```
 
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> XXX
+YYY
+
+## Formal
+
 ```xml
 <category>
     <pattern>MY NAME IS * * </pattern>
@@ -33,6 +69,14 @@
         Hello Mr <formal><star /></formal> <formal><star index="2"/></formal>
     </template>
 </category>
+
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> XXX
+YYY
 ```
 
 ***
