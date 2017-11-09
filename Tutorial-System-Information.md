@@ -3,7 +3,9 @@ There are a number of AIML tags which provide access to underlying system inform
 * id - Gives the client id
 * program - Gives the version of the Bot
 * size - Returns the number of categories loaded
-* vocabulary - 
+* vocabulary - Returns the total number of distinct words known by the bot
+
+## ID
 
 ```xml
 <category>
@@ -23,6 +25,8 @@ Hi, how can I help you today?
 My client id is Console
 ```
 
+## Program
+
 ```xml
 <category>
     <pattern>VERSION INFO</pattern>
@@ -41,6 +45,7 @@ Hi, how can I help you today?
 I am currently at version Y-Bot 0.0.1
 ```
 
+## Size
 
 ```xml
 <category>
@@ -59,6 +64,8 @@ Hi, how can I help you today?
 >>> WHAT DO YOU KNOW
 My brain contains 8268 categories.
 ```
+
+## Vocabulary
 
 ```xml
 <category>
