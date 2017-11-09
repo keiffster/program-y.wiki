@@ -9,7 +9,8 @@ As is typical with most AIML tags, there are 2 variants of how the name and valu
   * ```<condition name="var1" value="val1"></condition>```
 * Child tags of the condition tag 
   * ```<condition><name>var1</name><value>val1</value</condition>```
-We will use both options during the tutorial pages
+
+We will use both options interchangeably during the tutorial pages
 
 ## Block Condition
 A block condition allows you to wrap AIML template tags with a condition tag, and the children and then only evaluated if the condition is true. Each conditional value is either a global or local variable which has typically either been set previously in the processing by a set tag or has been set at startup using default values.
