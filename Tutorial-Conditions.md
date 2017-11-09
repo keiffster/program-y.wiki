@@ -192,7 +192,15 @@ You chose
 For more information on this type of condition see [Single Predicate](./Template-Tags#type2)
 
 ## Multi-predicate Condition
+A multi predicate condition is very much like a multi step if - elseif - elseif - else statement in most programming languages. Each condition is independent and each has their own variable and value. The bot evaluates each condition in term until one resolves to true and then use the value of the li tag as the template value.
+
+If no condition evaluates to true then the bot looks for an li with no name and value and uses that as the default value. Otherwise if none is found no value is returned from the condition.
+
+The following examples show the various types of Single predicate condition statement.
+
 ```xml
+        <!-- An example which shows multiple conditions some with different variables, others with the -->
+        <!-- same variable but different values. No default values is defined                          -->
 	<category>
 	    <pattern>TYPE3 VARIANT1 NO DEFAULT</pattern>
 	    <template>
@@ -207,6 +215,8 @@ For more information on this type of condition see [Single Predicate](./Template
 	    </template>
 	</category>
 
+        <!-- An example which shows multiple conditions some with different variables, others with the -->
+        <!-- same variable but different values. A default value is defined                            -->
 	<category>
 	    <pattern>TYPE3 VARIANT1 WITH DEFAULT</pattern>
 	    <template>
@@ -222,6 +232,9 @@ For more information on this type of condition see [Single Predicate](./Template
 	    </template>
 	</category>
 
+        <!-- An example which shows multiple conditions some with different variables, others with the -->
+        <!-- same variable but different values. No default value is defined. There is no match in     -->            
+        <!-- example, and nothing evaluates so nothing is returned from the condition                  -->
 	<category>
 	    <pattern>TYPE3 VARIANT1 NO MATCH</pattern>
 	    <template>
@@ -246,9 +259,9 @@ No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
 >>> TYPE3 VARIANT1 NO DEFAULT
-You chose 
+You chose A
 >>> TYPE3 VARIANT1 WITH DEFAULT
-You chose 
+You chose DEF
 >>> TYPE3 VARIANT1 NO MATCH
 You chose 
 ```
@@ -258,6 +271,11 @@ For more information on this type of condition see [Multi Predicate](./Template-
 Default value
 
 ## Looping
+Looping adds the final element to the condition structures and allows the condition to be re-evaluated repeatedly until one of the values evaluates to true.
+
+In the first example below, the first pass through the condition, var1 = value2, this chooses the second li element, which returns 'Y' and then sets a value var1 = value3. In then also contains a loop tag, which causes the entire condition to be re-evaluated. This time as var1 = value3 the third li tag evaluates to true and the content 'Z' is returned. 
+
+In the second example, the initial value of var2 = value2. Which means the second li statement evaluates to true and B is used as the content. The li statement also contains to tags which set 2 variables, var2 = value 3 and var4 = value 4. The loop tag then forces the entire condition statement to be re-evaluated. This time the var4 = value4 forces the 4th li tag to evaluate to true this time to append D to the output.
 
 ```xml
 <aiml>
@@ -265,6 +283,7 @@ Default value
 		<pattern>TYPE2 LOOP</pattern>
 		<template>
 		    <think><set name="var1">value2</set></think>
+                    You chose 
 		    <condition name="var1">
 		        <li value="value1">X</li>
 		        <li value="value2">Y <think><set name="var1">value3</set></think><loop /></li>
@@ -277,13 +296,15 @@ Default value
 	    <pattern>TYPE3 LOOP</pattern>
 	    <template>
 	        <think><set name="var2">value2</set></think>
+                You chose 
                 <condition>
                     <li name='var1' value="value1">A</li>
                     <li value="value2">
                         <name>var2</name>
                         B
                         <think>
-                            <set name="var2">value3</set><set name="var4">value4</set>
+                            <set name="var2">value3</set>
+                            <set name="var4">value4</set>
                         </think>
                         <loop />
                     </li>
@@ -304,10 +325,11 @@ No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
 >>> TYPE2 LOOP
-
+You chose Y Z
 >>> TYPE3 LOOP
-
+You chose B D
 ```
+By combining additional AIML elements you can implement complex conditional and looping statements such as counting elements of a list, repeat calling of an external service until it responds without error etc.
 
 For more information on how looping works, see the documentation on [Looping](./Template-Tags#looping)
 
