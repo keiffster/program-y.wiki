@@ -1,10 +1,9 @@
-## Knowledge
+## Learning
 
-### Learning
-		learn
-		resetlearn
-		leanrf
-		resetlearnf
+* learn
+* leanrf
+* resetlearn
+* resetlearnf
 
 ```xml
 <category>
@@ -25,11 +24,12 @@ YYY
 ```
 
 ### RDF
-		triples
-			add triples
-			delete triple
-			select
-			uniq
+* addtriples
+* deletetriple
+* select
+* uniq
+* get
+  * tuple
 
 ```xml
 <category>
