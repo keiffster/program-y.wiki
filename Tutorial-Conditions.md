@@ -104,8 +104,15 @@ You chose
 For more information on this type of condition see [Block](./Template-Tags#type1)
 
 ## Single-predicate Condition
-A single predicate condition allows you to create a construct which resembles the programming construct if then else or switch 
+A single predicate condition allows you to create a construct which resembles the programming construct if then else or switch. Each li element of the condition is evaluated in turn, and processing stops as soon as the first element evaluates to true, then content of that element then used in the template. All further li elements are ignored.
+
+If no li element evaluates to true the bot checks for a default value which is represented as an li tag without any name of value attributes/children. The content of this tag is then used.
+
+The following examples show the various types of Single predicate condition statement.
+
 ```xml
+        <!-- Example of a single predicate condition using a global variable defined as                     -->
+        <!-- an attribute and the value also an attribute of the li tag. The condition has no default value -->
 	<category>
 		<pattern>TYPE2 VARIANT1 NO DEFAULT</pattern>
 		<template>
@@ -119,6 +126,8 @@ A single predicate condition allows you to create a construct which resembles th
 		</template>
 	</category>
 
+        <!-- Example of a single predicate condition using a global  variable defined as                   -->
+        <!-- an attribute and the value also an attribute of the li tag. The condition has a default value -->
 	<category>
 		<pattern>TYPE2 VARIANT1 WITH DEFAULT</pattern>
 		<template>
@@ -133,10 +142,12 @@ A single predicate condition allows you to create a construct which resembles th
 		</template>
 	</category>
 
+        <!-- Example of a single predicate condition using a global variable defined as                      -->
+        <!-- an attribute and the value defined as a child of the li tag. The condition has no default value -->
 	<category>
 		<pattern>TYPE2 VARIANT2 NO DEFAULT</pattern>
 		<template>
-		    <think><set name="var1">value2</set></think>
+		    <think><set name="var1">value3</set></think>
                     You chose 
 		    <condition name="var1">
 		        <li> <value>value1</value>X</li>
@@ -146,6 +157,7 @@ A single predicate condition allows you to create a construct which resembles th
 		</template>
 	</category>
 
+        <!-- In this example we show what happens when this is no match and no default value -->
 	<category>
 		<pattern>TYPE2 VARIANT2 NO MATCH</pattern>
 		<template>
@@ -168,11 +180,11 @@ No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
 >>> TYPE2 VARIANT1 NO DEFAULT
-You chose
+You chose Y
 >>> TYPE2 VARIANT1 WITH DEFAULT
-You chose
+You chose DEF
 >>> TYPE2 VARIANT2 NO DEFAULT
-You chose
+You chose Z
 >>> TYPE2 VARIANT2 NO MATCH
 You chose
 ```
