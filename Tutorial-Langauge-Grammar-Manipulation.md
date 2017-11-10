@@ -19,9 +19,9 @@ brain:
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
+    <pattern>MY EMAIL IS *</pattern>
     <template>
-        <normalize><star /></normalize>
+        OK, I'll email you on <normalize><star /></normalize>
     </template>
 </category>
 ```
@@ -31,8 +31,8 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> My email is keiffster@gmail.com
+OK, I'll email you on keiffster at gmail dot com
 ```
 
 ## Denormalize
@@ -46,9 +46,9 @@ brain:
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
+    <pattern>EMAIL ME AT *</pattern>
     <template>
-        <denormalize><star /></denormalize>
+        OK, sending an email to <denormalize><star /></denormalize>
     </template>
 </category>
 ```
@@ -58,8 +58,8 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> Email me at keiffster at gmail dot com
+OK, sending an email to keiffster@gmail.com
 ```
 
 ## Person
@@ -73,20 +73,19 @@ brain:
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
+    <pattern>I AM *</pattern>  
     <template>
-        <person><star /></person>
-    </template>
-</category>
-```
+        You are <person><star/></person>
+    </template>  
+</category>```
 	
 ```bash
 Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> I am waiting for you
+You are waiting for me
 ```
 
 
@@ -100,11 +99,11 @@ brain:
 ```        
 
 ```xml
-<category>
-    <pattern>HELLO *</pattern>
+<category>  
+    <pattern>GIVE THE * TO *</pattern>  
     <template>
-        <person2><star /></person2>
-    </template>
+        User has asked me to give the <star/> to <person2><star index="2"/></person2>
+    </template>  
 </category>
 ```
 	
@@ -113,8 +112,8 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> Give the password to me
+User has asked me to give the password to them
 ```
 
 ## Gender
@@ -128,10 +127,8 @@ brain:
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
-    <template>
-        <gender><star /></gender>
-    </template>
+    <pattern>DOES IT BELONG TO *</pattern>  
+    <template>No, it belongs to <gender><star/></gender></template>  
 </category>
 ```
 	
@@ -140,8 +137,8 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> Does it belong to her
+No, it belongs to him
 ```
 
 ***
