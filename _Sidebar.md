@@ -24,7 +24,7 @@
   * [Pattern Matching](./AIML-Pattern-Matching)
   * [Pattern Tags](./Pattern-Tags)
   * [Template Tags](./Template-Tags)
-  * [Persistence)(./Persistence)
+  * [Persistence](./Persistence)
   * [Debugging Your AIML](./Debugging-Your-AIML)
   * [Cookbook](./AIML-Cookbook)
 * [Logging](./Config_Logging)
