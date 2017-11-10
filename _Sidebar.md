@@ -1,6 +1,7 @@
 * [Home](./Home)
 * [Loebner Prize](./Loebner-Prize)
 * [Reporting an Issue](./Reporting-An-Issue) 
+* [AIML's Missing Features](./AIMLs-Missing-Features)
 * [Installation](./Installation)
   * [OSX](./Install_OSX)
   * [Linux](./Install_Linux)
