@@ -1,36 +1,16 @@
+The ability to process a string of words individually is a key component of any language parsing tool and AIML is no different. AIML provides 2 tags to split and combine single words into a string of individual letters separated by spaces, and then 2 functions which operate on any string of words or letters separated by strings.
 
-## List Processing
-
-* implode
-* explode
-* first
-* rest
-
-## Implode
-
-```xml
-<category>
-    <pattern>HELLO *</pattern>
-    <template>
-        <implode><star /></implode>
-    </template>
-</category>
-```
-	
-```bash
-Loading, please wait...
-No bot root argument set, defaulting to [.]
-Y-Bot version 0.0.1, initiated March 14, 2017
-Hi, how can I help you today?
->>> XXX
-YYY
-```
+* explode - Convert a single word into a string of individual letters separated by spaces.
+* implode - Take a string of letters or words separated by spaces and combine into a single string with no spaces.
+* first - Return the first element of a string of space-separated words.
+* rest - Return all but the first element of a string of space-separated words.
 
 ## Explode
+Convert a single word into a string of individual letters separated by spaces.
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
+    <pattern>WHAT ARE THE LETTERS OF *</pattern>
     <template>
         <explode><star /></explode>
     </template>
@@ -42,15 +22,37 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> WHAT ARE THE LETTERS OF IBM
+I B M
 ```
 
-## First
+## Implode
+Take a string of letters or words separated by spaces and combine into a single string with no spaces.
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
+    <pattern>IMPLODE </pattern>
+    <template>
+        <implode><star /></implode>
+    </template>
+</category>
+```
+	
+```bash
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Y-Bot version 0.0.1, initiated March 14, 2017
+Hi, how can I help you today?
+>>> IMPLODE I B M
+IBM
+```
+
+## First
+Return the first element of a string of space-separated words.
+
+```xml
+<category>
+    <pattern>FIRST WORD OF *</pattern>
     <template>
         <first><star /></first>
     </template>
@@ -62,15 +64,16 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> FIRST WORD OF THE QUICK BROWN FOX
+THE
 ```
 
 ## Rest
+Return all but the first element of a string of space-separated words.
 
 ```xml
 <category>
-    <pattern>HELLO *</pattern>
+    <pattern>EVERYTHING BUT THE FIRST WORD OF * </pattern>
     <template>
         <rest><star /></rest>
     </template>
@@ -82,8 +85,8 @@ Loading, please wait...
 No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
->>> XXX
-YYY
+>>> Everything but the first word of the quick brown fox
+quick brown fox
 ```
 
 ***
