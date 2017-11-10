@@ -4,6 +4,14 @@ On this page, we'll start to publish common ways to achieve things using AIML. T
 
 # Variables
 
+## Bot variables
+
+## Global variables
+
+## Local Variables
+
+## Saving Variables
+
 # Control Structures
 
 ## How do I loop
