@@ -3,6 +3,35 @@ AIML is a great language for development of Chat Bots, but it's not complete and
 ## Persistent RDF
 The RDF tags addtriple and deletetriple do not have the 'f' equivalent of learn, namely learnf, which if used write the AIML XMl to a file which can be loaded as part of the core grammar at next restart. We need to look at adding addtriplef and deletetriplef which provide a way to persist new RDF facts within the internal RDF data store.
 
+## Improved RDF Query
+Currently the RDF implementation ( also known as triples ) only supports the AND'ing of chained queries. So the only types of queries are X and Y, NOT X and NOT Y  or Not X AND Y. There is also no support for nested queries. We should look to include both an OR and NOT operators and nested query support so that developers have access to full Boolean logic when querying facts
+```xml
+    <select>
+        <and>
+           <q><subj></subj><pred></pred><obj></obj>
+           <q><subj></subj><pred></pred><obj></obj>
+        </and>
+    </select>
+
+    <select>
+        <or>
+           <q><subj></subj><pred></pred><obj></obj>
+           <q><subj></subj><pred></pred><obj></obj>
+        </or>
+    </select>
+
+    <select>
+        <and>
+           <q><subj></subj><pred></pred><obj></obj>
+            <or>
+               <q><subj></subj><pred></pred><obj></obj>
+               <q><subj></subj><pred></pred><obj></obj>
+            </or>
+        </and>
+    </select>
+
+```
+
 ## Dynamic Maps, Sets
 As bot development grows the size of sets and maps can grow considerably, for performance these are all held in memory. Ideally, sets and maps instead need to have an option to reference an external data source. The data source can then test for ownership or mapping, consuming significantly less memory.
 
