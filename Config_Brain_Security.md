@@ -5,9 +5,11 @@
         authentication:
             classname: programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService
             denied_srai: AUTHENTICATION_FAILED
+            denied_text: Access denied
         authorisation:
             classname: programy.utils.security.authorise.usergroupsauthorisor.BasicUserGroupAuthorisationService
             denied_srai: AUTHORISATION_FAILED
+            denied_text: You are not authorised to ask that
             usergroups: $BOT_ROOT/config/roles.yaml
 ```
 ## Authentication
