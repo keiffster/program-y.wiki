@@ -30,6 +30,13 @@
     <td>AUTHENTICATION_FAILED</td>
     <td>None</td>
   </tr>
+  <tr>
+    <td>denied_text</td>
+    <td>Rather the specify an SRAI element, specifying this instead results in just the actual text being returned without any further processing</td>
+    <td>Access Denied</td>
+    <td>None</td>
+  </tr>
+
 </table>
 
 ## Authorisation
@@ -50,6 +57,12 @@
     <td>denied_srai</td>
     <td>If authorisation fails, then the interpreter excutes the grammar defined in this setting as an SRAI operation. Your aiml files should contain this as a category pattern with appropraite text showing access denied</td>
     <td>AUTHORISATION_FAILED </td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>denied_text</td>
+    <td>Rather the specify an SRAI element, specifying this instead results in just the actual text being returned without any further processing</td>
+    <td>Access Denied</td>
     <td>None</td>
   </tr>
   <tr>
