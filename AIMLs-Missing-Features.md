@@ -48,6 +48,7 @@ Program-Y currently does this through the use of [logging](./Template-Tags#log) 
 <category>
     <pattern>HELLO *</pattern>
     <template>
+        Hi There!
         <log>You said hello</log>
     </template>
 </category>
