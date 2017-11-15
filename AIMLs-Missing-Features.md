@@ -36,4 +36,19 @@ Currently the RDF implementation ( also known as triples ) only supports the AND
 As bot development grows the size of sets and maps can grow considerably, for performance these are all held in memory. Ideally, sets and maps instead need to have an option to reference an external data source. The data source can then test for ownership or mapping, consuming significantly less memory.
 
 ## Dynamic Variables
-Personally, I don't believe you have to do everything in AIML. The calculation of the value of a variable can and should be offloaded to external systems if and when required. From something as simple as calculating the square root of a number to such things as date/time conversions across timezones, or the lookup of a value that has a temporal element so that it changes over time. Dynamic vars could easily be added that reference an internal notation that can then call system code to calculate the value
+Personally, I don't believe you have to do everything in AIML. The calculation of the value of a variable can and should be offloaded to external systems if and when required. From something as simple as calculating the square root of a number to such things as date/time conversions across time zones, or the lookup of a value that has a temporal element so that it changes over time. Dynamic vars could easily be added that reference an internal notation that can then call system code to calculate the value
+
+## Logging
+For non-developers or those not wishing to delve into the code, its hard with any AIML implementation to do detailed debugging. Without a fully fledged debugger with breakpoints and watch points the next best thing is to allow logging of progress and output. Specifically in a way that does not affect the output.
+
+Following a typical Python/Java logging model, we should be able to embed logging statements into the AIML code that writes to a known location. The statements do not appear in the output and therefore have no impact on SRAI pattern recognition.
+
+Program-Y currently does this through the use of [logging](./Template-Tags#log) tags added to the xml language.
+```xml
+<category>
+    <pattern>HELLO *</pattern>
+    <template>
+        <log>You said hello</log>
+    </template>
+</category>
+```
