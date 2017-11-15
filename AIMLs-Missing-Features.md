@@ -53,3 +53,25 @@ Program-Y currently does this through the use of [logging](./Template-Tags#log) 
     </template>
 </category>
 ```
+
+## Scripting
+AIML 1.0 used to contain a `javascript` element, but was removed in AIMl 2.0 for good reasons and should not be brought back due to security issues. However there is a definite need to be able to call/execute scripts/snippets of code on the host system.
+
+Program-Y does this through the `extension` tag but this is very Python specific. It would therefore be nice to see AIML introduce a capability to allow external scripts but with an appropriate security model included.
+
+```xml
+<category>
+    <pattern>
+        CONVERT * DEGREES CELSIUS TO FAHRENHIET
+    </pattern>
+    <template>
+        <star/>C is 
+        <script name="convertCelsiusToFarenheit" language="python"><star/></script>
+        F
+    </template>
+</category>
+```
+In a scripts file contained within config with have the appropriate mapping
+```text
+convertCelsiusToFarenheit=programy.tools.converters.degrees.ConvertCelsiusToFarenheit
+```
