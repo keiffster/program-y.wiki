@@ -31,7 +31,7 @@ In addition to Pandorabots additions Program-Y also ships with a number of addit
 * srai
 * think
 
-## AIML 1.0.1 + Pandora Tags
+## AIML 1.0.1 plus Pandora Tags
 * All tags included in 1.0.1 plus
 * date
 * request
@@ -83,7 +83,7 @@ In addition to Pandorabots additions Program-Y also ships with a number of addit
 * uppercase
 * vocabulary
 
-## AIML 2.0 + Pandora Tags
+## AIML 2.0 plus Pandora Tags
 * All 2.0 tags plus the following
 * addtriple
 * deletetriple
@@ -94,7 +94,7 @@ In addition to Pandorabots additions Program-Y also ships with a number of addit
 * search
 * sraix
 
-## AIML 2.0 + Pandora + Programy Tags
+## AIML 2.0 plus Pandora plus Programy Tags
 * log
 * iset
 * authorise
