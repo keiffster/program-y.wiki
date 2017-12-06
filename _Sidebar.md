@@ -1,4 +1,5 @@
 * [Home](./Home)
+* [Guiding Principles](./Guiding-Principles)
 * [Loebner Prize](./Loebner-Prize)
 * [Reporting an Issue](./Reporting-An-Issue) 
 * [AIML's Missing Features](./AIMLs-Missing-Features)
