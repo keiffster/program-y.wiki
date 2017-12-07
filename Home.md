@@ -1,6 +1,6 @@
 # Program-Y
 
-Program Y is an AIML interpreter written in Python 3. It includes an entire Python framework for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
+Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
 
 Program Y is fully cross platform, running on 
 
