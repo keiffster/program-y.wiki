@@ -6,7 +6,6 @@
 * [Installation](./Installation)
   * [OSX](./Install_OSX)
   * [Linux](./Install_Linux)
-    * [AWS Lightsail](./AWS-Lightsail)
   * [Windows](./Install_Windows)
 * [Configuration](./Configuration)
 * [Running](./Running)
