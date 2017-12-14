@@ -56,6 +56,7 @@
   * [Template Nodes](./Custom-Template-Nodes)
 * [The Brain Tree](./The-Brain-Tree)
 * [Available Bots](./Available-Bots)
+* [Utilities](./Utilities)
 * [Building It Yourself](./Build-It-Yourself)
 * [Contributing](./Contributing)
 * [Roadmap](./Roadmap)
