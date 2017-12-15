@@ -6,6 +6,7 @@
 * [Installation](./Installation)
   * [OSX](./Install_OSX)
   * [Linux](./Install_Linux)
+    * [AWS](./Install_Linux_AWS)
   * [Windows](./Install_Windows)
 * [Configuration](./Configuration)
 * [Running](./Running)
