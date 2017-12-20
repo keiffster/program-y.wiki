@@ -920,7 +920,7 @@ The star element is used to echo portions of the user’s input that were captur
 ```
 See Also: [sr](#sr), [srai](#srai), [sraix](#sraix)
 
-## system<a name="system"> [Program-Y]
+## system<a name="system"> [1.0]
 The system tag allows you to make underlying system calls. This is obviously a security concern allowing users unfettered access to the underlying system if they know the operating system and can inject shell scripts.
 
 By default this is disabled, but can be turned on by setting the configuration option `allow_system_aiml` to True.
