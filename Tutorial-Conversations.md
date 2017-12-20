@@ -8,6 +8,7 @@ There are a number of tags which can be used to support contextual conversations
 * thatstar - Similar to star but returns the wildcard matches for that
 
 ## input
+Returns the entire question asked by the user. This is different to 'star' tag which only returns those values that match one of the wild cards in the pattern.
 ```
     <category>
         <pattern>Patriots Rock</pattern>
@@ -18,6 +19,7 @@ There are a number of tags which can be used to support contextual conversations
 ```
 
 ## request
+Returns the users input specified by the number index. This returns all sentences if a multi sentence question is asked.
 ```
     <category>
         <pattern>WHAT DID I JUST SAY</pattern>
@@ -35,6 +37,7 @@ There are a number of tags which can be used to support contextual conversations
 ```
 
 ## response
+Returns the users input specified by the number index. This returns all sentences if a multi sentence question is asked.
 ```
     <category>
         <pattern>WHAT DID YOU JUST SAY</pattern>
@@ -52,6 +55,7 @@ There are a number of tags which can be used to support contextual conversations
 ```
 
 ## star
+The star element is used to echo portions of the user’s input that were captured by wildcards. The index attribute provides the ability to access each individual match in the sentence. Wildcards include the one or more characters * and _, the zero or more characters ^ and #, maps, sets, isets and bot tags.
 ```
     <category>
         <pattern>I LIKE *</pattern>
@@ -69,6 +73,7 @@ There are a number of tags which can be used to support contextual conversations
 ```
 
 ## topicstar
+The topic tag can use the full set of wildcard matching that is available in the pattern tag. These matches are accessed in the same way as using <star/>, but for the topic tag, we use <topicstar/>
 ```
     <topic name="* APPLES">
       <category>
@@ -81,6 +86,7 @@ There are a number of tags which can be used to support contextual conversations
 ```
 
 ## thatstar
+The that tag can use the full set of wildcard matching that is available in the pattern tag. These matches are accessed in the same way as using <star/>, but for that tag, we use <thatstar/>
 ```
     <category>
         <pattern>I LIKE IT TOO</pattern>
