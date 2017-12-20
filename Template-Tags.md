@@ -745,7 +745,8 @@ An alternative form with no attributes implies the use of index="1"
           You said <response/>
     </template>
 </category>
-```See Also: [request](#request)
+```
+See Also: [request](#request)
 
 ## rest<a name="rest"> [2.0]
 Given a series of words returns all but the first word. Provides the opposite functionality to the first tag.
