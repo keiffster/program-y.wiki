@@ -1,4 +1,3 @@
-## that
 The `that` tag allows you to create conversations, along with `topic` you can create multi-part questions and answers, where follow-on questions can use the context of the previous response to influence the context of the next response/question.
 
 Imagine a conversation in which you asked the bot a question, "What other AIs do you know" and it responded with "I have spoken to HAL before". If you then asked "Was he friendly" the conversation needs to know how to respond in the context of referring to the previous question about HAL. 
