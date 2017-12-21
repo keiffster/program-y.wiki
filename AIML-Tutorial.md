@@ -21,6 +21,7 @@ Following these items in sequence will guide you through a comprehensive tutoria
 * [Grammar Manipulation](./Tutorial-Langauge-Grammar-Manipulation)
 * [List Processing](./Tutorial-List-Processing)
 * [Knowledge Management](./Tutorial-Knowledge)
+* [Learning](/Tutorial-Learning)
 * [Extensions](./Tutorial-Extensions)
 * [External Services](./Tutorial-External-Services)
 * [Out of Band](./Tutorial-Out-of-Band)
