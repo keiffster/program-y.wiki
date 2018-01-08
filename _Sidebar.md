@@ -8,6 +8,7 @@
   * [Linux](./Install_Linux)
     * [AWS](./Install_Linux_AWS)
   * [Windows](./Install_Windows)
+  * [Docker](./Install_Docker)
 * [Configuration](./Configuration)
 * [Running](./Running)
   * [OSX](./Running_Posix)
