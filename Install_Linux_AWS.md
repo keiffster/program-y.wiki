@@ -43,6 +43,11 @@ git remote add program-y https://github.com/keiffster/program-y
 git pull program-y master
 ```
 
+Next make sure that the script is executable, so lets set the executable flag
+```
+chmod +x /opt/program-y/bots/y-bot/servusai.sh
+```
+
 Next we need Pip, and the Python 3 version of it
 ```bash
 sudo apt-get install python3-pip
