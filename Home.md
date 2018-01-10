@@ -4,6 +4,11 @@ Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. I
 
 A demonstration version can be found at [Program-Y Demonstration](http://35.176.114.251:8080/)
 
+## Coming Next
+I'm pretty excited about the content of 1.6 that I started working on the key eyes over the Christmas holidays. AIML can be a tough learning curve and there is a lot of new concepts to learn. To help with this I have been working on creating a number of new utilities. You can read about them and specifically a new Dialog Generator [here](./Coming-Next)
+
+## About Program-Y
+
 Program Y is fully cross platform, running on 
 
 * Mac OSX 
