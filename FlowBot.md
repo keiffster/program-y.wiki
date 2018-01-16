@@ -301,3 +301,23 @@ When the conversation finishes, the bot calls EXECUTE 'FLOWNAME', This grammar i
 ### Next/Condition
 
 A list of pairs consisting of a Destination tag which should be a valid step in a subsequent item and a condition for which the step should be moved to. Typically this is one of the items from a Select statement. The first of the pairs should be =* which is the default Step if no other validation succeeds or exists.
+
+## Execution
+
+Botflow is contained within the src\utils\botflow, there is a basic shell script for running the util
+```bash
+#!/usr/bin/env bash
+
+clear
+
+export PYTHONPATH=./src:.
+
+python3 src/botflow.py -flow "../../../bots/botflow/flow/flightbook.csv" -topic flightbook -aiml "../../../bots/botflow/aiml"
+```
+This will execute the neccassary flow generator for a flight booking bot contained within bots\botflow folder.
+
+The script takes 4 parameters
+* -flow - CSV Flow file to load and process
+* -topic - Topic name
+* -lib - Library of aiml files. Flowbot uses prewritten aiml files for validation, these are copied into your aiml folder during the generation process
+* -aiml - Directory to create aiml files in
