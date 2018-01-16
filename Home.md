@@ -5,7 +5,7 @@ Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. I
 A demonstration version can be found at [Program-Y Demonstration](http://35.176.114.251:8080/)
 
 ## Dialog Flow Generator
-A new feature in 1.6 is Bot Dialog ( or Flow ) Generator. AIML can be a tough learning curve at times, and trying to learn the various mechanisms for controlling flow, validating input and handling execution requires some effort. I am so pleased to announce the first release of FlowBot, a data-driven dialogue flow generator that you can read all about [here](./FlowBot)
+A new feature in v1.8.0 ( released today 16th Jan 2018 ) is Bot Dialog ( or Flow ) Generator. AIML can be a tough learning curve at times, and trying to learn the various mechanisms for controlling flow, validating input and handling execution requires some effort. I am so pleased to announce the first release of FlowBot, a data-driven dialogue flow generator that you can read all about [here](./FlowBot)
 
 ## About Program-Y
 
