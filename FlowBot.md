@@ -253,18 +253,18 @@ Each preceeding line should then match these columns headers as follows
 BotFlow currently supports the follow types of variable
 
 * Int. An integer value that can have optional min and max restrictors
-** Int         - Int no min or max value
-** Int(m)      - Int with a max value
-** Int(n,m)    - Int with a min n, and max m value
-** If the validation fails then the same question is asked for again
+  * Int         - Int no min or max value
+  * Int(m)      - Int with a max value
+  * Int(n,m)    - Int with a min n, and max m value
+  * If the validation fails then the same question is asked for again
 
 *  Select. A list of items for the user to select from.
-** Select(Item1, Item2, ... Itemn)
-** If the validation fails then the same question is asked for again
+  * Select(Item1, Item2, ... Itemn)  
+  * If the validation fails then the same question is asked for again
 
 *  Date. A date value in the format dd/mm/yyyy
-** A future release will allow the developer to set the date validation format
-** If the validation fails then the same question is asked for again
+  * A future release will allow the developer to set the date validation format
+  * If the validation fails then the same question is asked for again
 
 ### Entry/Exit
 Flowbot creates a single entry step called START 'FLOWNAME', which you can call from outside of the flowbot grammar. Typically you would include in your grammar the following
