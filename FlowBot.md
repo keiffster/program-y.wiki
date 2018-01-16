@@ -257,11 +257,9 @@ BotFlow currently supports the follow types of variable
   * Int(m)      - Int with a max value
   * Int(n,m)    - Int with a min n, and max m value
   * If the validation fails then the same question is asked for again
-
 *  Select. A list of items for the user to select from.
   * Select(Item1, Item2, ... Itemn)  
   * If the validation fails then the same question is asked for again
-
 *  Date. A date value in the format dd/mm/yyyy
   * A future release will allow the developer to set the date validation format
   * If the validation fails then the same question is asked for again
