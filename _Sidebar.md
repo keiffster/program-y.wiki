@@ -13,7 +13,6 @@
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
-    * [AWS Lightsail](./Running_Lightsil)
   * [Windows](./Running_Windows)
 * [Clients](./Clients)
   * [Console](./Console-Client)
