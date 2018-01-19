@@ -28,5 +28,43 @@ On this page, we'll start to publish common ways to achieve things using AIML. T
 
 ## While Loop
 
+# Handling Empty Responses
+```xml
+<?xml version="1" encoding="UTF-8" ?>
+<aiml>
 
+        <category>
+                <!-- This is your entry into the conversation -->
+                <!-- The * matches everything you ask Wikipedia and gets passed into the topic -->
+               <pattern>ASK WIKIPEDIA * </pattern>
+               <template>
+            <think><set name="topic">ASKWIKIPEDIA</set></think>
+            <srai>YASKWIKIPEDIA <star /></srai>
+        </template>
+        </category>
+
+    <topic name="ASKWIKIPEDIA">
+        <category>
+            <!-- This is the grammar that calls Wikipedia -->
+             <!-- If wikipedia returns a response it will be displayed -->
+            <pattern>YASKWIKIPEDIA *</pattern>
+            <template>
+                <srai>ASKWIKIPEDIA <star /></srai>
+            </template>
+        </category>
+
+        <category>
+            <!-- This is the grammar that will get called if Wikipedia return an empty string -->
+            <!-- Y-Bot never returns NULL as content
+            <pattern>YEMPTY</pattern>
+            <template>
+                <think><set name="topic"></set></think>
+                <!-- You need to modify this to do whatever you want to if wikipedia returns empty string -->
+                Nothing from Wikipedia
+            </template>
+        </category>
+    </topic>
+
+</aiml>
+```
 
