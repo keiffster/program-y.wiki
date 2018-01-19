@@ -35,6 +35,7 @@
 * [Creating Your Own Bot](./Creating-Your-Own-Bot)
 * [Security](./Security)
 * [Out of Band](./OOB)
+* [Multi Language](./Multi-Language)
 * [RDF Support](./RDF)
 * [External Services](./External_Services)
   * [Pandora](./External-Pandora)
