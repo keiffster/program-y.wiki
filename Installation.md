@@ -4,7 +4,9 @@ Program-Y has been designed from the start to be cross-platform and can be devel
 
 There are 2 ways you can install Program-Y, either
 * PyPi
-  * [Installation with Pip](./Install_Pip)
+  * [Installation with Pip on OSX](./Install_Pip_OSX)
+  * [Installation with Pip on Linux](./Install_Pip_Linux)
+  * [Installation with Pip on Windows](./Install_Pip_Windows)
 * Direct from GitHub
   * [Installation of OSX](./Install_OSX)
   * [Installation of Linux](./Install_Linux)
