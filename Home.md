@@ -4,6 +4,23 @@ Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. I
 
 A demonstration version can be found at [Program-Y Demonstration](http://35.176.114.251:8080/)
 
+## Product Backlog
+I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
+
+* Support for Redis Cache ( required for Sanic based REST & Web Clients )
+* Facebook Messenger Client
+* Slack Client
+* Skype for Business Client
+* Telegram Client
+* Message Queue Client
+* Import conversation logs to a Database
+* Log Conversation logs directly to a Database
+  * Mongo
+  * MySql
+  * Postgres
+* Conversation Log analytics
+* Improved Web Chat Client ( mainly UI/UX )
+
 ## Dialog Flow Generator
 A new feature in v1.8.0 ( released today 16th Jan 2018 ) is Bot Dialog ( or Flow ) Generator. AIML can be a tough learning curve at times, and trying to learn the various mechanisms for controlling flow, validating input and handling execution requires some effort. I am so pleased to announce the first release of FlowBot, a data-driven dialogue flow generator that you can read all about [here](./FlowBot)
 
