@@ -14,8 +14,11 @@
   * [Twitter](./Twitter-Client)
   * [XMPP](./XMPP-Client)
   * [REST](./REST-Client)
+  * [Socket](./Socket-Client) available in 1.9
+  * [Telegram](./Telegram-Client) available in 1.9
   * [Web Chat](./WebChat-Client)
   * [Test Runner](./TestRunner-Client)
+  * [Multi Client Bot](./Multi-Client) coming soon
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Matching](./AIML-Pattern-Matching)
