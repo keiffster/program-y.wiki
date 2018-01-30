@@ -5,7 +5,7 @@ There are several other clients you can use to run Program-Y once you are comfor
   * [XMPP](./XMPP-Client)
   * [REST](./REST-Client)
   * [Web Chat](./WebChat-Client)
-  * Slack - TBD
-  * Facebook - TBD
-  * Skype - TBD
+  * [Socket](./Socket-Client)
+  * [Telegram](./Telegram-Client)
   * [Test Runner](./TestRunner-Client)
+  * [Multi Client Bot](./Multi-Client)
