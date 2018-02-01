@@ -43,3 +43,4 @@ The only grammar all other clients apart from the REST service require is the fo
 
 </aiml>
 ```
+Now no matter what you send to each client, the question is passed to the REST service and the response from the REST service displayed.
