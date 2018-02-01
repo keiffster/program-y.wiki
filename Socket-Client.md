@@ -59,3 +59,4 @@ You can call it with the following script
 #!/usr/bin/env bash
 python3 socket_client.py 127.0.0.1 9999 hello 123456789
 ```
+The parameters to the python script are ip address, port, message and clientid respectively.
