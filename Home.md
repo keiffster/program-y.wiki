@@ -9,6 +9,7 @@ v1.9 is in the final stages of testing and scheduled for release in the next few
 * Facebook Client
 * Telegram Client
 * TCP Socket Client
+* Project Admin Tool
 * PyPi Installation (pip)
 * Chinese Support
 * Performance enhancements
