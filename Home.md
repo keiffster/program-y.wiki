@@ -4,6 +4,16 @@ Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. I
 
 A demonstration version can be found at [Program-Y Demonstration](http://www.servus.ai:8080/)
 
+## Latest Release
+v1.9 is in the final stages of testing and scheduled for release in the next few days. Look out for new features including
+* Facebook Client
+* Telegram Client
+* TCP Socket Client
+* PyPi Installation (pip)
+* Chinese Support
+* Performance enhancements
+* Bug fixes
+
 ## Product Backlog
 I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
 
@@ -19,12 +29,9 @@ I've started pulling together the product backlog for 2018, some are things I wa
 * Conversation Log analytics
 * Improved Web Chat Client ( mainly UI/UX )
 
-## Dialog Flow Generator
-A new feature in v1.8.0 ( released today 16th Jan 2018 ) is Bot Dialog ( or Flow ) Generator. AIML can be a tough learning curve at times, and trying to learn the various mechanisms for controlling flow, validating input and handling execution requires some effort. I am so pleased to announce the first release of FlowBot, a data-driven dialogue flow generator that you can read all about [here](./FlowBot)
-
 ## About Program-Y
 
-Program Y is fully cross platform, running on 
+Program Y is fully cross-platform, running on 
 
 * Mac OSX 
 * Linux 
