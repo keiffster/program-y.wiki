@@ -1,12 +1,12 @@
-Useful tool when installing via pip from PyPi
+The Admin Tool is a useful tool when installing via pip from PyPi. It can create a complete empty Program-y AIML Project with a basic AIML Grammar ( which says 'Hello' only ) and all the neccassary folders set up along with a shell or command script to start the bot running.
 
-Creates a blank Program-y AIML Project
-
+To run the admin tool, you can call it directly from the command line with the following 
 ```bash
-python programy.admin.admin.AdminTool
+python3 programy.admin.admin.AdminTool
 ```
 
 ## Command Line Options
+Admin Tool takes a number of command line options which control what it creates and the format ( i.e shell or cmd script depending upon operating system etc )
 
 * --create. What to create. Options are 'app' and 'script'
 * --location. Destination for new structure
