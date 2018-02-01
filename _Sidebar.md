@@ -19,7 +19,7 @@
   * [Telegram](./Telegram-Client) available in 1.9
   * [Web Chat](./WebChat-Client)
   * [Test Runner](./TestRunner-Client)
-  * [Multi Client Bot](./Multi-Client) coming soon
+  * [Multi Client Bot](./Multi-Client) available in 1.9
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Matching](./AIML-Pattern-Matching)
