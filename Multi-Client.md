@@ -18,3 +18,29 @@ It would be very inefficient to load the same grammar multiples times for each c
 In summary, at the core of this solution is the use of the REST client. This client loads the entire grammar and is used to answer all questions. Through the use of `<sraix>` tag, all other clients have a single grammar which passes ALL questions to the REST service and displayed the returned answer. The only grammar processing each client then has to do is startup, shutdown and error handling if the REST service is unavailable.
 
 ## SRAIX Tag
+The sraix allows a bot to call another bot using a well defined yet simple REST interface.
+
+```yaml
+brain:
+    services:
+        PROGRAMY:
+            classname: programy.services.programy.ProgramyRESTService
+            method: GET
+            host: 0.0.0.0
+            port: 8989
+            url: /api/v1.0/ask
+```
+The only grammar all other clients apart from the REST service require is the following. Which passes any text received by the individual client to the REST service and displays the result
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+
+    <category>
+        <pattern>*</pattern>
+        <template>
+            <sraix service="PROGRAMY"><star /></sraix>
+        </template>
+    </category>
+
+</aiml>
+```
