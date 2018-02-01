@@ -1,13 +1,17 @@
-Socket Client
+The socket client provides a quick and easy way to call a Program-Y server via raw TCP sockets. The bot client exposes a single TCP socket that you can then send a json payload over and receive a json payload back
 
+To configure the client, use the following configuration items in config.yaml
 ```yaml
 socket:
   host: 127.0.0.1
   port: 9999
   queue: 5
+  max_buffer: 1024
   debug: true
 ```
+queue, max_buffer and debug are optional and control the number of socket readers, the size of the socket buffer and whether the client runs in debug mode or not respectively.
 
+To run the client you can use the following shell script
 ```bash
 #! /bin/sh
 clear
@@ -15,7 +19,7 @@ export PYTHONPATH=../../src:.
 python3 ../../src/programy/clients/tcpsocket.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
 ```
 
-In src\utils\socket_client there is a python script for calling the socket client, the code is
+To help with testing, or even developing your own client to the bot client, in programy\src\utils\socket_client there is a python script for calling the socket client, the code is
 ```python
 # client.py
 import socket
