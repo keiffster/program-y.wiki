@@ -5,6 +5,7 @@
 * [AIML's Missing Features](./AIMLs-Missing-Features)
 * [Installation](./Installation)
 * [Configuration](./Configuration)
+  * [Admin Tool](./Admin-Tool) Available in 1.9
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
