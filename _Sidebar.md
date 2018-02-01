@@ -14,6 +14,7 @@
   * [Twitter](./Twitter-Client)
   * [XMPP](./XMPP-Client)
   * [REST](./REST-Client)
+  * [Facebook](./Facebook-Client) available in 1.9
   * [Socket](./Socket-Client) available in 1.9
   * [Telegram](./Telegram-Client) available in 1.9
   * [Web Chat](./WebChat-Client)
