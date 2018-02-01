@@ -8,10 +8,8 @@ A demonstration version can be found at [Program-Y Demonstration](http://www.ser
 I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
 
 * Support for Redis Cache ( required for Sanic based REST & Web Clients )
-* Facebook Messenger Client
 * Slack Client
 * Skype for Business Client
-* Telegram Client
 * Message Queue Client
 * Import conversation logs to a Database
 * Log Conversation logs directly to a Database
