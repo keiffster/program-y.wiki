@@ -42,35 +42,85 @@ git init .
 git remote add program-y https://github.com/keiffster/program-y
 git pull program-y master
 ```
-
-Next make sure that the script is executable, so lets set the executable flag
-```
-chmod +x /opt/program-y/bots/y-bot/servusai.sh
-```
-
-Next we need Pip, and the Python 3 version of it
+Next, we need Pip and the Python 3 version of it. Once this is installed we can install all of the necessary Python dependencies.
 ```bash
 sudo apt-get install python3-pip
 pip3 install --upgrade pip
 pip3 install -r requirements.txt 
 ```
+We can now install and configured all of the clients starting with the REST service.
 
-Now we have a full Y-Bot install and all dependencies installed, lets create Linux daemon to keep running Y-Bot when we log out
+# REST Service
+The first service to get up and running is the REST service, this loads the core Y-Bot Grammar and will also be
+called by all other clients in our multi-client configuration.
+We can first test it works locally by using the shell script `servusai-rest.sh`
+
+```bash
+$ ./servusai-rest.sh
+Initiating REST Service...
+Loading, please wait...
+No bot root argument set, defaulting to [/opt/program-y/bots/y-bot]
+REST Client running on 0.0.0.0:8989
+REST Client running in http mode, careful now !
+```
+Here we can see that it's running in HTTP mode, on port 8989. This is fine as we are not exposing the REST service at this time to the outside world. Instead, it will be called by all other services so HTTP is fine.
+
+We can now create Linux daemon to keep running the REST Client when we log out
 ```bash
 cd bots/y-bot
-sudo cp servusai.service /etc/systemd/system/servusai.service
+sudo cp servusai-rest.service /etc/systemd/system/servusai-rest.service
 sudo systemctl daemon-reload
-sudo systemctl enable servusai.service
-sudo systemctl start servusai.service
-systemctl status servusai.service
+sudo systemctl enable servusai-rest.service
+sudo systemctl start servusai-rest.service
+systemctl status servusai-rest.service
 ```
 
 If we make any further mods we can restart the server and pick up the new config and code changes with the following
 ```bash
-sudo systemctl restart servusai.service
+sudo systemctl restart servusai-re.service
 ```
 
 If anything goes wrong, you can check the systemd logs with the following command
 ```bash
 journalctl -u servusai.service
+```
+## Console Console
+Now we havea REST service running against a full Y-Bot grammar, lets tests it's working. Servusai ships with a fully configured Console client that connects to the REST Client. 
+```bash
+$ cd ../console
+$ ./console.sh
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+None, App: v1.0.0 Grammar v1.0.0, initiated March 14, 2017
+Hi, how can I help you today?
+>>> hello
+Hiya!
+>>> what are you
+I'm a full-time virtual assistant.
+>>> 
+```
+This shows that its connected, working and the REST client is responding correctly. Lets configure all of the other clients
+
+# Web Chat Client
+First we check its working locally using the script `web.sh`
+```bash
+$ cd ../web
+$ ./web.sh
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+Initiating Webchat Client...
+WebChat Client running on 0.0.0.0:8080
+Webchat Client running in http mode, careful now !
+```
+Again, the above output shows that the webchat client is running and waiting for us to connect on https://servus.com
+
+NOTE: I have the Lighsail instance running nginx which handles the SSL config and redirects all HTTP traffic to HTTPS
+
+If all working, lets also make this a service
+```bash
+sudo cp servusai-web.service /etc/systemd/system/servusai-web.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-web.service
+sudo systemctl start servusai-web.service
+systemctl status servusai-web.service
 ```
