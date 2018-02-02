@@ -23,6 +23,7 @@ I've started pulling together the product backlog for 2018, some are things I wa
 * Slack Client
 * Skype for Business Client
 * Message Queue Client
+* Kik Client
 * Import conversation logs to a Database
 * Log Conversation logs directly to a Database
   * Mongo
