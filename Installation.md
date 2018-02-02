@@ -3,13 +3,13 @@
 Program-Y has been designed from the start to be cross-platform and can be developed and executed on a wide range of platforms, including OSX, Linux and Windows. In addition, there are also specific instructions on how to get Program-Y running on Amazon Web Services lightweight web container, Lightsail.
 
 <!--
-* Installation from PyPi
+## Installation from PyPi
   * [Installation with Pip on OSX](./Install_Pip_OSX)
   * [Installation with Pip on Linux](./Install_Pip_Linux)
   * [Installation with Pip on Windows](./Install_Pip_Windows)
 -->
 
-* Installation Direct from GitHub
+## Installation Direct from GitHub
   * [Installation of OSX](./Install_OSX)
   * [Installation of Linux](./Install_Linux)
     * [Installation of AWS Lightsail](./Install_Linux_AWS)
