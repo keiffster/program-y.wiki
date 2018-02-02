@@ -2,7 +2,7 @@
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
 
-A demonstration version can be found at [Program-Y Demonstration](http://www.servus.ai:8080/)
+A demonstration version can be found at [Program-Y Demonstration](http://www.servus.ai/)
 
 ## Latest Release
 v1.9 is in the final stages of testing and scheduled for release in the next few days. Look out for new features including
