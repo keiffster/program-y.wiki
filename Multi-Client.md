@@ -44,3 +44,8 @@ The only grammar all other clients apart from the REST service require is the fo
 </aiml>
 ```
 Now no matter what you send to each client, the question is passed to the REST service and the response from the REST service displayed.
+
+## Servusai Example
+Programy ships with an example project called `servusai` which demonstrates how to use the core grammar contained in Y-Bot, exposed as a REST service and enabled for all other clients as per the instructions above to expose a multi client bot.
+
+As an aside, Servusai is the domain that hosts the [Program-Y Demonstration](http://www.servus.ai:8080/) on a AWS Lightsail instance.
