@@ -124,3 +124,48 @@ sudo systemctl enable servusai-web.service
 sudo systemctl start servusai-web.service
 systemctl status servusai-web.service
 ```
+
+## Telegram Client
+```bash
+sudo cp servusai-telegram.service /etc/systemd/system/servusai-telegram.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-telegram.service
+sudo systemctl start servusai-telegram.service
+systemctl status servusai-telegram.service
+```
+
+## Google Talk Client (XMPP Client)
+```bash
+sudo cp servusai-xmpp.service /etc/systemd/system/servusai-xmpp.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-xmpp.service
+sudo systemctl start servusai-xmpp.service
+systemctl status servusai-xmpp.service
+```
+
+## Twitter Client
+```bash
+sudo cp servusai-twitter.service /etc/systemd/system/servusai-twitter.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-twitter.service
+sudo systemctl start servusai-twitter.service
+systemctl status servusai-twitter.service
+```
+
+## Facebook Client
+```bash
+sudo cp servusai-facebook.service /etc/systemd/system/servusai-facebook.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-facebook.service
+sudo systemctl start servusai-facebook.service
+systemctl status servusai-facebook.service
+```
+
+## Socket Client
+```bash
+sudo cp servusai-socket.service /etc/systemd/system/servusai-socket.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-socket.service
+sudo systemctl start servusai-socket.service
+systemctl status servusai-socket.service
+```
