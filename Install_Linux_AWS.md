@@ -163,6 +163,16 @@ systemctl status servusai-xmpp.service
 Again, the last command tells us if the service is up and running.
 
 ## Twitter Client
+So the pattern starts to become familiar now
+
+```bash
+$ cd ../twitter
+$ ./twitter.sh
+Loading Twitter client, please wait. See log output for progress...
+No bot root argument set, defaulting to [.]
+Twitter client running as [programybot]...
+```
+Now we have confirmed it will run on the server we can install it as a service
 ```bash
 sudo cp servusai-twitter.service /etc/systemd/system/servusai-twitter.service
 sudo systemctl daemon-reload
@@ -171,20 +181,45 @@ sudo systemctl start servusai-twitter.service
 systemctl status servusai-twitter.service
 ```
 
-## Facebook Client
-```bash
-sudo cp servusai-facebook.service /etc/systemd/system/servusai-facebook.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-facebook.service
-sudo systemctl start servusai-facebook.service
-systemctl status servusai-facebook.service
-```
-
 ## Socket Client
+Again lets head over to the socket client and test it locally first
+```bash
+$ cd ../socket
+$ ./socket.sh
+Loading, please wait...
+No bot root argument set, defaulting to [.]
+TCP Socket server now listening on 127.0.0.1:9999
+```
+So that confirms its running, now we can install it as a service
 ```bash
 sudo cp servusai-socket.service /etc/systemd/system/servusai-socket.service
 sudo systemctl daemon-reload
 sudo systemctl enable servusai-socket.service
 sudo systemctl start servusai-socket.service
 systemctl status servusai-socket.service
+```
+And hey presto, we should see that the service is running.
+
+Note that if you keep getting the same tweets responded to, then its likely the storage directory defined in config.yaml is either defined incorrectly or missing. 
+
+## Facebook Client
+Facebook is probably one of the more complicated clients to get up and running due to the need to define an SSL url that is a fully defined DNS url
+
+I run nginx as my webserver in front of all the web based clients including the Facebook webhook URL. You will need to configure you server appropriately to expose the port for Facebook client and also ensure its running HTTPS, otherwise Facebook won't like it. So once you have done that lets run the local client first
+
+```bash
+$ cd ../facebook
+$ ./facebook.sh
+No bot root argument set, defaulting to [.]
+Facebook Client loaded
+Facebook Client running on 127.0.0.1:5000
+Facebook Client running in http mode, careful now !
+```
+Again we can see that its running, so we can go ahead and install it as a service
+```bash
+sudo cp servusai-facebook.service /etc/systemd/system/servusai-facebook.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-facebook.service
+sudo systemctl start servusai-facebook.service
+systemctl status servusai-facebook.service
 ```
