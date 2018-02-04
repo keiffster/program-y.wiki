@@ -5,7 +5,7 @@ Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. I
 A demonstration version can be found at [Program-Y Demonstration](http://www.servus.ai/)
 
 ## Latest Release
-v1.9 is in the final stages of testing and scheduled for release in the next few days. Look out for new features including
+v1.9 is not released, features include:
 * Facebook Client
 * Telegram Client
 * TCP Socket Client
