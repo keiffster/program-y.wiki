@@ -56,6 +56,7 @@ called by all other clients in our multi-client configuration.
 We can first test it works locally by using the shell script `servusai-rest.sh`
 
 ```bash
+$ cd bots/servusai/rest
 $ ./servusai-rest.sh
 Initiating REST Service...
 Loading, please wait...
@@ -67,7 +68,6 @@ Here we can see that it's running in HTTP mode, on port 8989. This is fine as we
 
 We can now create Linux daemon to keep running the REST Client when we log out
 ```bash
-cd bots/y-bot
 sudo cp servusai-rest.service /etc/systemd/system/servusai-rest.service
 sudo systemctl daemon-reload
 sudo systemctl enable servusai-rest.service
@@ -126,6 +126,15 @@ systemctl status servusai-web.service
 ```
 
 ## Telegram Client
+Next client is the Telegram client, so head over that folder and lets check its all working by running the local script.
+```bash
+$ cd ../telegram
+$ ./telegram.sh
+Loading Telegram client, please wait. See log output for progress...
+No bot root argument set, defaulting to [.]
+Telegram client running....
+```
+If that works, then we are ready to unstall the client as another daemon
 ```bash
 sudo cp servusai-telegram.service /etc/systemd/system/servusai-telegram.service
 sudo systemctl daemon-reload
@@ -133,8 +142,17 @@ sudo systemctl enable servusai-telegram.service
 sudo systemctl start servusai-telegram.service
 systemctl status servusai-telegram.service
 ```
+As this point we should see that the server started and is running. Head over to your favourite Telegram client and you can start chatting with Servus AI at @servusai
 
 ## Google Talk Client (XMPP Client)
+Another good client ot have running is the XMPP client. In this instance, it is configured to run as Google Talk Client.
+$ cd ../xmpp
+$ ./xmpp.sh
+Loading XMPP client, please wait. See log output for progress...
+No bot root argument set, defaulting to [.]
+XMPP client running [programy@gmail.com]
+```
+Once we have proved it is all working, we can install it as a service like all the other ones we have done already.
 ```bash
 sudo cp servusai-xmpp.service /etc/systemd/system/servusai-xmpp.service
 sudo systemctl daemon-reload
@@ -142,6 +160,7 @@ sudo systemctl enable servusai-xmpp.service
 sudo systemctl start servusai-xmpp.service
 systemctl status servusai-xmpp.service
 ```
+Again, the last command tells us if the service is up and running.
 
 ## Twitter Client
 ```bash
