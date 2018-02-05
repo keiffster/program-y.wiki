@@ -7,7 +7,7 @@ A live version can be found at
 * [Servus.ai Facebook](http://www.facebook.com/servusai)
 * Servus.ai Telegram - @servusai
 * Google Talk - programy@google.com
-*
+
 ## Latest Release
 v1.9 is now released, features include:
 * Facebook Client
