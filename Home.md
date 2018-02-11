@@ -5,7 +5,7 @@ Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. I
 Live versions of Program-y can be found on the following platforms:
 * [Servus.ai Webchat](http://www.servus.ai/)
 * [Servus.ai Facebook](http://www.facebook.com/servusai)
-* [Twitter](https://twitter.com/servusai)
+* [@Servusai Twitter](https://twitter.com/servusai)
 * Servus.ai Telegram - @servusai
 * Google Talk - programy@google.com
 
