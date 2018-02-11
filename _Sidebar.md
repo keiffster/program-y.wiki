@@ -5,7 +5,7 @@
 * [AIML's Missing Features](./AIMLs-Missing-Features)
 * [Installation](./Installation)
 * [Configuration](./Configuration)
-  * [Admin Tool](./Admin-Tool) Available in 1.9
+  * [Admin Tool](./Admin-Tool)
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
@@ -15,12 +15,12 @@
   * [Twitter](./Twitter-Client)
   * [XMPP](./XMPP-Client)
   * [REST](./REST-Client)
-  * [Facebook](./Facebook-Client) available in 1.9
-  * [Socket](./Socket-Client) available in 1.9
-  * [Telegram](./Telegram-Client) available in 1.9
+  * [Facebook](./Facebook-Client)
+  * [Socket](./Socket-Client)
+  * [Telegram](./Telegram-Client) 
   * [Web Chat](./WebChat-Client)
   * [Test Runner](./TestRunner-Client)
-  * [Multi Client Bot](./Multi-Client) available in 1.9
+  * [Multi Client Bot](./Multi-Client)
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Matching](./AIML-Pattern-Matching)
