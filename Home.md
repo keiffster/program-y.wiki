@@ -21,6 +21,12 @@ v1.9 is now released, features include:
 * Performance enhancements
 * Bug fixes
 
+### Next Release (Mid-Late Feb)
+V1.10.0 currently has plans to deliver
+* Twilio SMS Client
+* Redis Cache Integration for Conversations
+* Bug Fixes
+
 ## Product Backlog
 I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
 
