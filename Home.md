@@ -23,6 +23,7 @@ v1.9 is now released, features include:
 
 ### Next Release (Mid-Late Feb)
 V1.10.0 currently has plans to deliver
+* Slack Client
 * Twilio SMS Client
 * Redis Cache Integration for Conversations
 * Bug Fixes
