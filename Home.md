@@ -100,3 +100,10 @@ Enjoy and please leave any feedback for me and I'll get back to you.
 For a full tutorial on running, using and developing your own AIML Grammars go to [Getting Started with YBot](./Getting-Started-with-YBot)
 
 If you are interested in the internals and how Y-Bot is constructed then check out the following page [Y-Bot](./Y-Bot)
+
+## Getting Help
+
+* Email: info@servusai.com
+* Twitter: [@servusai](https://twitter.com/keiffster)
+* Facbook: [servusai](https://www.facebook.com/servusai)
+* Slack: [servusai](http://servusaicom.slack.com)
