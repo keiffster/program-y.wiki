@@ -225,7 +225,40 @@ systemctl status servusai-facebook.service
 ```
 
 ## Slack Client
-Coming in v1.10.0 release
+So the pattern starts to become familiar now
+
+```bash
+$ cd ../slack
+$ ./slack.sh
+Loading Slack client, please wait. See log output for progress...
+No bot root argument set, defaulting to [.]
+Starter Bot connected and running!
+```
+Now we have confirmed it will run on the server we can install it as a service
+```bash
+sudo cp servusai-slack.service /etc/systemd/system/servusai-slack.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-slack.service
+sudo systemctl start servusai-slack.service
+systemctl status servusai-slack.service
+```
 
 ## Twilio SMS Client
-Coming in v1.10.0 release
+So the pattern starts to become familiar now
+
+```bash
+$ cd ../twilio
+$ ./twilio.sh
+No bot root argument set, defaulting to [.]
+Twilio Client loaded
+Twilio Client running on 127.0.0.1:5000, receiving on +44777777777
+Twilio Client running in http mode, careful now !
+```
+Now we have confirmed it will run on the server we can install it as a service
+```bash
+sudo cp servusai-twilio.service /etc/systemd/system/servusai-twilio.service
+sudo systemctl daemon-reload
+sudo systemctl enable servusai-twilio.service
+sudo systemctl start servusai-twilio.service
+systemctl status servusai-twilio.service
+```
