@@ -223,3 +223,9 @@ sudo systemctl enable servusai-facebook.service
 sudo systemctl start servusai-facebook.service
 systemctl status servusai-facebook.service
 ```
+
+## Slack Client
+Coming in v1.10.0 release
+
+## Twilio SMS Client
+Coming in v1.10.0 release
