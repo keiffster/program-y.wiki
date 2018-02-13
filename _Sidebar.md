@@ -58,6 +58,7 @@
 * [Custom Nodes](./Custom_Nodes)
   * [Pattern Nodes](./Custom-Pattern-Nodes)
   * [Template Nodes](./Custom-Template-Nodes)
+* [Redis Cache Integration](./Redis-Integration)
 * [The Brain Tree](./The-Brain-Tree)
 * [Available Bots](./Available-Bots)
 * [Utilities](./Utilities)
