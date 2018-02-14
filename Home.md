@@ -25,6 +25,8 @@ v1.9 is now released, features include:
 V1.10.0 currently has plans to deliver
 * Slack Client
 * Twilio SMS Client
+* Viber Client
+* LINE Client
 * Redis Cache Integration for Conversations
 * Bug Fixes
 
