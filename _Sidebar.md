@@ -13,6 +13,7 @@
 * [Clients](./Clients)
   * [Console](./Console-Client)
   * [Facebook](./Facebook-Client)
+  * [LINE](./LINE-Client) available in v1.10
   * [Multi Client Bot](./Multi-Client)
   * [REST](./REST-Client)
   * [Slack](./Slack-Client) available in v1.10
@@ -21,6 +22,7 @@
   * [Telegram](./Telegram-Client) 
   * [Twilio SMS](./Twilio-Client) available in v1.10
   * [Twitter](./Twitter-Client)
+  * [Viber](./Viber-Client) available in v1.10
   * [Web Chat](./WebChat-Client)
   * [XMPP](./XMPP-Client)
 * [AIML](./AIML)
