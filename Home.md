@@ -75,14 +75,19 @@ Program Y is extremely extensible, you can
 * Add Dynamic Sets in Python 
 * Add Dynamic Maps in Python 
 * Add Dynamic Variables in Python 
-* Run a variety of clients, including  Console 
-* REST 
-* Web Chat 
-* Twitter 
-* Google Hangouts (XMPP) 
-* SMS ( coming soon ) 
-* Facebook ( coming ) 
-* Slack ( coming soon ) 
+* Run a variety of clients, including  
+  * Console 
+  * REST 
+  * Web Chat 
+  * Twitter 
+  * Google Hangouts (XMPP) 
+  * SMS
+  * Facebook
+  * Slack
+  * Hangouts
+  * Telegram
+  * Viber
+  * LINE
  
 Program-Y comes with a base set of grammars for various industry sectors, including 
   
