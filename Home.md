@@ -22,7 +22,6 @@ Live versions of Program-y can be found on the following platforms:
 I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
 
 * Support for Redis Cache ( required for Sanic based REST & Web Clients )
-* Slack Client
 * Skype for Business Client
 * Message Queue Client
 * Kik Client
