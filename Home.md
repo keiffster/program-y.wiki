@@ -74,6 +74,7 @@ Program Y is extremely extensible, you can
   * Telegram
   * Viber
   * LINE
+  * Kik
  
 Program-Y comes with a base set of grammars for various industry sectors, including 
   
