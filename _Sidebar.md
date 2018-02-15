@@ -13,6 +13,7 @@
 * [Clients](./Clients)
   * [Console](./Console-Client)
   * [Facebook](./Facebook-Client)
+  * [Kik](./Kik-Client)
   * [LINE](./LINE-Client)
   * [Multi Client Bot](./Multi-Client)
   * [REST](./REST-Client)
