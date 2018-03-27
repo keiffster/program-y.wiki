@@ -7,17 +7,15 @@ Live versions of Program-y can be found on the following platforms:
 * [Servus.ai Facebook](http://www.facebook.com/servusai)
 * [@Servusai Twitter](https://twitter.com/servusai)
 * Servus.ai Telegram - @servusai
-* Google Talk - programy@google.com
+* Slack - @servusai
+* Kik - servusai
+* Line - servusai
+* Google Talk/XMPP - programybot@google.com
+* SMS - Contact for details, we have a live SMS number 
+* REST - Contact for details
+* TCP Socket - Contact for details
+* Viber - Pending approval
 
-## Latest Release V1.10.1
-* Slack Client
-* Twilio SMS Client
-* Viber Client
-* LINE Client
-* Redis Cache Integration for Conversations
-* Bug Fixes
-* Performance enhancements
-* Kik Client (added in 1.10.1)
 
 ## Product Backlog
 I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
