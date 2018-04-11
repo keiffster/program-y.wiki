@@ -42,6 +42,8 @@
 * [Out of Band](./OOB)
 * [Multi Language](./Multi-Language)
 * [RDF Support](./RDF)
+* [Rich Media](./Rich-Media)
+* [Asynchronous Events](./Async-Events)
 * [External Services](./External_Services)
   * [Pandora](./External-Pandora)
   * [Pannous](./External-Pannous)
