@@ -4,4 +4,4 @@
 	system
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - External Services](./Tutorial-Extensions) | [Next - Rich Media](./Tutorial-Rich-Media)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Learning](./Tutorial-Learning) | [Next - Rich Media](./Tutorial-Rich-Media)
