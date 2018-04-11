@@ -24,6 +24,7 @@ Following these items in sequence will guide you through a comprehensive tutoria
 * [Learning](./Tutorial-Learning)
 * [Extensions](./Tutorial-Extensions)
 * [External Services](./Tutorial-External-Services)
+* [Rich Media](./Tutorial-Rich-Media)
 * [Out of Band](./Tutorial-Out-of-Band)
 * [XML and HTML](./Tutorial-XML-and-HTML)
 * [Security](./Tutorial-Security)
