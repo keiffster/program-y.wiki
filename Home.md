@@ -17,18 +17,56 @@ Live versions of Program-y can be found on the following platforms:
 * Viber - Pending approval
 
 
-## Product Backlog
-I've started pulling together the product backlog for 2018, some are things I want to add myself, other things are requests from users and other things are just things which a decent virtual agent needs. Please let me know if there is anything on the list that's important to you, or if anything is missing. So, in no particular order:
+### New Features
+Version 2.0 brings some important changes to the overall Program-Y platform and ecosystem including
 
-* Skype for Business Client
-* Message Queue Client
-* Import conversation logs to a Database
-* Log Conversation logs directly to a Database
-  * Mongo
-  * MySql
-  * Postgres
-* Conversation Log analytics
-* Improved Web Chat Client ( mainly UI/UX )
+* Thread Safety across all processing
+* Multiple Bots per Client, useful to mix AIML and ML processing
+* Multiple Brains per Bot, useful to seperate grammars, including langauge specific
+* Wide variety of clients including
+  * Console
+  * Web
+  * Facebook
+  * Twitter
+  * SMS
+  * XMPP (Google Hangouts)
+  * Telegram
+  * Slack
+  * Viber
+  * Kik
+  * Line
+  * TCP Socket
+  * REST
+* Improved Logging which now includes more info about client, bot and brain
+* Support for AIML 2.x Rich Media
+* Support for Emojis
+* Natively support Pypi instalation
+* Asynchronous Scheduling of events, useful to carry out time dependent call backs, such as "remind me 7:00am to wake up" or
+"Set a timer for 20 minutes". The bot will then call back to your client asynchronously with the text or parsed grammar
+
+### Rich Media
+Rich media is an exciting enhancement to AIML proposed by the [AIML Foundation](http://aiml.foundation) which adds a range
+of new capabilities to the AIML langauge to help in building engaging interfaces. Rich media introduces a number of new
+template tags including
+* button
+* card
+* carousel
+* delay
+* image
+* link
+* list
+* location
+* reply
+* split
+* video
+Rather than just returning plain text, using these tags allows you to build conversations that including buttons, clickable links, images, videos
+and more complex UI structures
+
+### Breaking Changes
+Along with this work there are some break changes for anyone actively developing their own extensions or clients. The biggest change is
+that any Python method that used used to take the parameters 'bot, clientid' has been modified and these 2 variables replaced
+with the object client_context. Which stores conversational state, including the client making the call, the bot used to ask the
+question, the brain that processed the grammar and parse depth.
 
 ## About Program-Y
 
