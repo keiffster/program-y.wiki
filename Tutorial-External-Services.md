@@ -4,4 +4,4 @@
 	system
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Back - Extensions](./Tutorial-Extensions) | [Next - Out of Band](./Tutorial-Out-of-Band)
+[Back to Tutorial](./AIML-Tutorial) | [Back - External Services](./Tutorial-Extensions) | [Next - Rich Media](./Tutorial-Rich-Media)
