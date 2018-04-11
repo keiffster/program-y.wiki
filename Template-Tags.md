@@ -4,12 +4,16 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [addtriple](#addtriple)
 * [authorise](#authorise)
 * [bot](#bot)
+* [button](#button)
+* [card](#card)
+* [carousel](#carousel)
 * [condition](#condition)
   * [Block Condition](#type1)
   * [Single-predicate Condition](#type2)
   * [Multi-predicate Condition](#type3)
   * [Looping](#looping)
 * [date](#date)
+* [delay](#delay)
 * [deletetriple](#deletetriple)
 * [denormalize](#denormalize)
 * [eval](#eval)
@@ -20,20 +24,25 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [gender](#gender)
 * [get](#get)
 * [id](#id)
+* [image](#image)
 * [implode](#implode)
 * [input](#input)
 * [interval](#interval)
 * [learn](#learn)
 * [learnf](#learnf)
+* [link](#link)
+* [list](#list)
 * [log](#log)
 * [lowercase](#lowercase)
 * [map](#map)
 * [normalize](#normalize)
 * [oob](#oob)
+* [olist](#olist)
 * [person](#person)
 * [person2](#person2)
 * [program](#program)
 * [random](#random)
+* [reply](#reply)
 * [request](#request)
 * [response](#response)
 * [rest](#rest)
@@ -42,6 +51,7 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [sentence](#sentence)
 * [select](#select)
 * [size](#size)
+* [split](#split)
 * [sr](#sr)
 * [srai](#srai)
 * [sraix](#sraix)
@@ -53,6 +63,7 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [topicstar](#topicstar)
 * [uniq](#uniq)
 * [uppercase](#uppercase)
+* [video](#video)
 * [vocabulary](#vocabulary)
 * [word](#word)
 * [xml](#xml)
@@ -128,6 +139,15 @@ Provides read-only access to a list of bot properties. These are typically loade
 ```
 Uses: properties.txt
 See Also: [get](#get), [set](#set)
+
+## button<a name="button"> [2.1]
+TBD
+
+## card<a name="card"> [2.1]
+TBD
+
+## carousel<a name="carousel"> [2.1]
+TBD
 
 ## condition<a name="condition"> [1.0]
 A condition allows you to control the flow within the processing of the template providing conditional logic around the resulting response that is generated. All conditions work on the value of predicates, either global ones controlled through get/set name or local ones controlled through get/ser var.
@@ -218,6 +238,9 @@ Provides a mechanism to automatically generate a range of date and time strings.
 </category>
 ```
 See Also: [interval](#interval)
+
+## delay<a name="delay"> [2.1]
+TBD
 
 ## deletetriple<a name="deletetriple"> [2.0]
 Removes an element of knowledge from the RDF data store. The element will either have been loaded at startup, or added via the [addtriple](#addtriple) tag.
@@ -314,6 +337,8 @@ An alternative form with no children implies the use of `<star />
     </template>
 </category>
 ```
+## image<a name="image"> [2.1]
+TBD
 
 See Also: [implode](#implode)
 
@@ -479,6 +504,12 @@ Calculates the difference between 2 date and time entities. The value returned c
 ```
 See Also: [date](#date)
 
+## link<a name="link"> [2.1]
+TBD
+
+## list<a name="list"> [2.1]
+TBD
+
 ## learn<a name="learn"> [2.0]
 Allows the bot to learn new knowledge. Knowledge is held within the bot in the form of categories, when a learn template node is evaluated new categories are added to the braintree and become available to be queried during the context of the conversation. Unlike with learnf, when the bot is restarted, all learn categories are lost.
 
@@ -620,6 +651,9 @@ An alternative form with no children implies the use of `<star />
 ```
 See Also: [denormalize](#denormalize)
 
+## olist<a name="olist"> [2.1]
+TBD
+
 ## oob<a name="oob"> [1.0]
 OOB refers to Out Of Band. When an oob tag is evaluated, the parser returns the content of the tag back to the client replacing any template tags with their relevant values. OOB is used to return control statements back to the client to allow it to perform additional tasks.
 
@@ -701,6 +735,9 @@ Randomly selects one of the child list elements. Useful to give the bot a more h
     </template>
 </category>
 ```
+
+## reply<a name="reply"> [2.1]
+TBD
 
 ## request<a name="request"> [1.0]
 Returns the users input specified by the number index. This returns all sentences if a multi sentence question is asked.
@@ -845,6 +882,9 @@ Returns the number of categories currently held with in the brain
     </template>
 </category>
 ```
+
+## split<a name="split"> [2.1]
+TBD
 
 ## sr<a name="sr"> [1.0]
 Short hand for `<srai><star/></srai>`
@@ -1043,6 +1083,9 @@ Returns the number of distinct words known by the Bot.
 </category>
 ```
 See Also: [size](#size)
+
+## video<a name="video"> [2.1]
+TBD
 
 ## word<a name="word"> [1.0]
 A `<word>` tag as such does not exist, but each individual text word in a sentence is converted into a word node.
