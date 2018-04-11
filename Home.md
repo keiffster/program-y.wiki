@@ -18,7 +18,7 @@ Live versions of Program-y can be found on the following platforms:
 
 
 ### New Features
-NOTE: Version 2.0 will be released by end of April 2018
+NOTE: Version 2.0 will be released in the next few days. The current master has the latest release candiate which is under going thorough testing
 
 Version 2.0 brings some important changes to the overall Program-Y platform and ecosystem including
 
