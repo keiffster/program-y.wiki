@@ -1,6 +1,16 @@
 # Overview
 By use News API to pull the latest headlines from a range of news sources, this extension can be used to implement functionality similar to Alexa Flash Breifings and provide a quick summary of the news of choice
 
+# License Keys
+For details of the News API see the API document [here](https://newsapi.org/docs/client-libraries/python)
+
+Before you start you need to obtain a license key from the developer, [here](https://newsapi.org/register)
+
+Once you have been provided with a license key, add it to the file license.keys in in the config folder of your bot. 
+```ini
+NEWSAPI_API_KEY = XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+```
+
 ## Core Grammars
 * `ABC NEWS`
 * `AL JAZEERA NEWS`
