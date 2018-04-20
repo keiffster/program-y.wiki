@@ -1,3 +1,8 @@
+# UPDATE: Where have the bots gone?
+To support closer integration with PyPi I am moving the Bots to their own repos on GitHub. This starts with Y-Bot which is being transfered to https://github.com/keiffster/y-bot. The shell scripts and command files are being modified to support integration both via git clone and pip install.
+
+At this time, if you use git clone to install you need to manually set the PYTHONPATH variable.
+
 # Program-Y
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
@@ -42,7 +47,7 @@ Version 2.0 brings some important changes to the overall Program-Y platform and 
 * Improved Logging which now includes more info about client, bot and brain
 * Support for AIML 2.x Rich Media
 * Support for Emojis
-* Natively support Pypi instalation
+* Natively support Pypi installation
 * Asynchronous Scheduling of events, useful to carry out time dependent call backs, such as "remind me 7:00am to wake up" or
 "Set a timer for 20 minutes". The bot will then call back to your client asynchronously with the text or parsed grammar
 
