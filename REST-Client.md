@@ -34,7 +34,7 @@ To run the client, use a derivative of the following script
 ### Using Curl
 You can test the client using curl using the following command
 ```bash
-curl 'http://localhost:5000/api/v1.0/ask?question=hello+world&sessionid=1234567890'
+curl 'http://localhost:8989/api/rest/v1.0/ask?question=hello+world&userid=1234567890'
 ```
 This will return the following response against Y-Bot
 ```json
@@ -43,7 +43,7 @@ This will return the following response against Y-Bot
     "response": {
       "answer": "Greetings!", 
       "question": "hello world", 
-      "sessionid": "1234567890"
+      "userid": "1234567890"
     }
   }, 
   200
