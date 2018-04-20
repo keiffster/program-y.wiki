@@ -11,9 +11,9 @@ The client returns a response as a JSON package of the format containing a respo
 [
   {
     "response": {
-      "answer": "Greetings!", 
+      "answer": "Hello!", 
       "question": "hello world", 
-      "sessionid": "1234567890"
+      "userid": "1234567890"
     }
   }, 
   200
@@ -41,7 +41,7 @@ This will return the following response against Y-Bot
 [
   {
     "response": {
-      "answer": "Greetings!", 
+      "answer": "Hello!", 
       "question": "hello world", 
       "userid": "1234567890"
     }
