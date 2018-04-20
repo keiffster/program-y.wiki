@@ -18,6 +18,25 @@ Programy is now available on PyPi and can be installed using pip command
 pip3 install programy
 ```
 
+### Virtual Environment
+If you don't want to have ProgramY installed into you primary Python install, or just wanted to experiment with it in a sandbox, then I recommend using Python Virtual Environment as follows
+```bash
+> python3 -m venv ./programy
+
+> cd programy/
+
+> source bin/activate
+
+> pip3 install programy
+
+> python -m programy.chatbot
+```
+When you have finished with your virutal environment then you can deactive it as follows
+```bash
+deactivate
+```
+
+## Running ProgramY
 Once installed, you can test that everything has been installed by running a very basic bot
 ```bash
 python3 -m programy.chatbot
