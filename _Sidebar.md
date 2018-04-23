@@ -4,7 +4,7 @@
 * [Reporting an Issue](./Reporting-An-Issue) 
 * [AIML's Missing Features](./AIMLs-Missing-Features)
 * [Installing Program-y](./Installation)
-  * [Install a Bot](./Bot-Installation)
+  * [Installing a Bot](./Bot-Installation)
 * [Configuration](./Configuration)
   * [Admin Tool](./Admin-Tool)
 * [Running](./Running)
