@@ -10,7 +10,7 @@ To support closer integration with PyPi I am moving the Bots to their own repos 
 
 At this time, if you use git clone to install you need to manually set the PYTHONPATH variable.
 
-In addition Docker files have also been moved into their own repo
+In addition, Docker files have also been moved into their own repo
 
 * [Docker-y](https://github.com/keiffster/docker-y)
 
