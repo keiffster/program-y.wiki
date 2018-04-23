@@ -1,7 +1,18 @@
 # UPDATE: Where have the bots gone?
-To support closer integration with PyPi I am moving the Bots to their own repos on GitHub. This starts with Y-Bot which is being transfered to https://github.com/keiffster/y-bot. The shell scripts and command files are being modified to support integration both via git clone and pip install.
+To support closer integration with PyPi I am moving the Bots to their own repos on GitHub. The following bots are available
+
+* [Y-Bot](https://github.com/keiffster/y-bot)
+* [Servusai](https://github.com/keiffster/servusai-y)
+* [Alice2](https://github.com/keiffster/alice2-y)
+* [Rosie](https://github.com/keiffster/rosie-y)
+* [Professor](https://github.com/keiffster/professor-y)
+* [BotFlow](https://github.com/keiffster/botflow-y)
 
 At this time, if you use git clone to install you need to manually set the PYTHONPATH variable.
+
+In addition Docker files have also been moved into their own repo
+
+* [Docker-y](https://github.com/keiffster/docker-y)
 
 # Program-Y
 
@@ -23,13 +34,13 @@ Live versions of Program-y can be found on the following platforms:
 
 
 ### New Features
-NOTE: Version 2.0 will be released in the next few days. The current master has the latest release candiate which is under going thorough testing
+NOTE: Version 2.0 will be released in the next few days. The current master has the latest release candidate which is undergoing thorough testing
 
 Version 2.0 brings some important changes to the overall Program-Y platform and ecosystem including
 
 * Thread Safety across all processing
 * Multiple Bots per Client, useful to mix AIML and ML processing
-* Multiple Brains per Bot, useful to seperate grammars, including langauge specific
+* Multiple Brains per Bot, useful to separate grammars, including langauge specific
 * Wide variety of clients including
   * Console
   * Web
@@ -44,11 +55,11 @@ Version 2.0 brings some important changes to the overall Program-Y platform and 
   * Line
   * TCP Socket
   * REST
-* Improved Logging which now includes more info about client, bot and brain
+* Improved Logging which now includes more info about the client, bot and brain
 * Support for AIML 2.x Rich Media
 * Support for Emojis
 * Natively support Pypi installation
-* Asynchronous Scheduling of events, useful to carry out time dependent call backs, such as "remind me 7:00am to wake up" or
+* Asynchronous Scheduling of events, used to carry out time-dependent callbacks, such as "remind me 7:00am to wake up" or
 "Set a timer for 20 minutes". The bot will then call back to your client asynchronously with the text or parsed grammar
 
 ### Rich Media
