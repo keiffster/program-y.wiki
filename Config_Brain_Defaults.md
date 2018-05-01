@@ -5,7 +5,7 @@
       default-get: unknown
       default-property: unknown
       default-map: unknown
-      learn-filename: y-bot-learnf.aiml
+      learnf-path: $BOT_ROOT/aiml/learnf
 ```
 
 <table>
@@ -34,9 +34,9 @@
     <td>Unknown</td>
   </tr>
   <tr>
-    <td>learn-filename</td>
-    <td>Full path of the file used to store all learnf tag output</td>
-    <td>/tmp/learnf.aiml</td>
-    <td>learnf.aiml</td>
+    <td>learnf-path</td>
+    <td>Full path of the directory used to store learnf user specific files</td>
+    <td>$BOT_ROOT/aiml/learnf</td>
+    <td>/tmp/learnf</td>
   </tr>
 </table>
