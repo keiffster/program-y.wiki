@@ -44,6 +44,8 @@ This is the list of all currently supported AIML Templates by Program-Y
 * [random](#random)
 * [reply](#reply)
 * [request](#request)
+* [resetlearn](#resetlearn)
+* [resetlearnf](#resetlearnf)
 * [response](#response)
 * [rest](#rest)
 * [set](#set)
@@ -761,6 +763,30 @@ An alternative form with no attributes implies the use of index="1"
 </category>
 ```
 See Also: [response](#response)
+
+## resetlearn<a name="resetlearn"> [2.x]
+Clears all patterns that have been learnt using the `<learn>` tag
+```xml
+<category>
+    <pattern>Forget what I said</pattern>
+    <template>
+         <think><resetlearn /></think>
+         OK, I have forgotten what you taught me
+    </template>
+</category>
+```
+
+## resetlearnf<a name="resetlearnf"> [2.x]
+Clears all patterns that have been learnt using the `<learnf>` tag. This differs from learn in that it deletes all the files that the tag created.
+```xml
+<category>
+    <pattern>Forget what I said</pattern>
+    <template>
+         <think><resetlearnf /></think>
+         OK, I have forgotten what you taught me
+    </template>
+</category>
+```
 
 ## response<a name="response"> [1.0]
 Returns the users input specified by the number index. This returns all sentences if a multi sentence question is asked.
