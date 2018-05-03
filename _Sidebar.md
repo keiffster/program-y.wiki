@@ -7,7 +7,7 @@
   * [Installing a Bot](./Bot-Installation)
 * [Configuration](./Configuration)
   * [Admin Tool](./Admin-Tool)
-  * [Config Write](./Config-Writer)
+  * [Config Writer](./Config-Writer)
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
