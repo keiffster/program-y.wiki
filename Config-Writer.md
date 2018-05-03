@@ -22,7 +22,8 @@ This will write a config.yaml file to the file name in the -f option and create 
 * all - Creates client configurations for all the clients above
 
 ## Examples
+```bash
 python3 -m programy.config.writer --file /tmp/config.yaml --clients all --defaults
 python3 -m programy.config.writer --file /tmp/config.yaml --clients all
 python3 -m programy.config.writer --file /tmp/config.yaml --clients console, twitter --defaults
- 
+```
