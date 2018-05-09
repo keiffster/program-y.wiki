@@ -8,7 +8,7 @@
 * [Configuration](./Configuration)
   * [Admin Tool](./Admin-Tool)
   * [Config Writer](./Config-Writer)
-  * [Not Reload](./Hot-Reload) - Coming soon
+  * [Hot Reload](./Hot-Reload) - Coming soon
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
