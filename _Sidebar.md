@@ -8,7 +8,7 @@
 * [Configuration](./Configuration)
   * [Admin Tool](./Admin-Tool)
   * [Config Writer](./Config-Writer)
-  * [Hot Reload](./Hot-Reload) - Coming soon
+  * [Hot Reload](./Hot-Reload) - NEW
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
@@ -46,7 +46,7 @@
 * [Multi Language](./Multi-Language)
 * [RDF Support](./RDF)
 * [Rich Media](./Rich-Media)
-* [Asynchronous Events](./Async-Events)
+* [Asynchronous Events](./Async-Events) - NEW
 * [External Services](./External_Services)
   * [Pandora](./External-Pandora)
   * [Pannous](./External-Pannous)
