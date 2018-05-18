@@ -1,18 +1,13 @@
-# UPDATE: Where have the bots gone?
-To support closer integration with PyPi I am moving the Bots to their own repos on GitHub. The following bots are available
-
-* [Y-Bot](https://github.com/keiffster/y-bot)
-* [Servusai](https://github.com/keiffster/servusai-y)
-* [Alice2](https://github.com/keiffster/alice2-y)
-* [Rosie](https://github.com/keiffster/rosie-y)
-* [Professor](https://github.com/keiffster/professor-y)
-* [BotFlow](https://github.com/keiffster/botflow-y)
-
-At this time, if you use git clone to install you need to manually set the PYTHONPATH variable.
-
-In addition, Docker files have also been moved into their own repo
-
-* [Docker-y](https://github.com/keiffster/docker-y)
+# NEW RELEASE UPDATE
+Version 2.3 is well underway and will come with 3 major updates plus the usual enhancements and fixes
+* Alexa Client
+* Web Socket Client
+* New Storage Engine
+  * BY unifying all I/O, we are able to provide support for a wide variety of storage options including
+    * SQL (MySQL, Aurora, Postgres, SQL Server etc )
+    * NoSQL (Redis, Mongo)
+    * File System
+    * Logger
 
 # Program-Y
 
