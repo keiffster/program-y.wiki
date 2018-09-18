@@ -1,5 +1,10 @@
 # NEW RELEASE UPDATE
-Version 2.3 is well underway and will come with 3 major updates plus the usual enhancements and fixes
+Version 3.0 Alpha has been released to v3 branch. It can be viewed and downloaded from 
+
+https://github.com/keiffster/program-y/tree/v3
+
+This version includes a number of major changes including
+
 * Alexa Client
 * Web Socket Client
 * New Storage Engine
