@@ -18,21 +18,6 @@ This version includes a number of major changes including
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
 
-Live versions of Program-y can be found on the following platforms:
-* [Servus.ai Webchat](http://www.servus.ai/)
-* [Servus.ai Facebook](http://www.facebook.com/servusai)
-* [@Servusai Twitter](https://twitter.com/servusai)
-* Servus.ai Telegram - @servusai
-* Slack - @servusai
-* Kik - servusai
-* Line - servusai
-* Google Talk/XMPP - programybot@google.com
-* SMS - Contact for details, we have a live SMS number 
-* REST - Contact for details
-* TCP Socket - Contact for details
-* Viber - Pending approval
-
-
 ### New Features
 NOTE: Version 2.0 will be released in the next few days. The current master has the latest release candidate which is undergoing thorough testing
 
