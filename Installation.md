@@ -17,4 +17,4 @@ Program-Y has been designed from the start to be cross-platform and can be devel
   * [Python Dependencies](./Python_Dependencies)
 
 ## Directory Structure (V3)
-From V3 onwards the directory structure has changed to allow a more componentised structure of all the various files. See the (File Storage)[./Storage_File] for more details
+From V3 onwards the directory structure has changed to allow a more componentised structure of all the various files. See the [File Storage](./Storage_File) for more details
