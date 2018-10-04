@@ -9,6 +9,12 @@
   * [Admin Tool](./Admin-Tool)
   * [Config Writer](./Config-Writer)
   * [Hot Reload](./Hot-Reload) - NEW
+* [Storage (v3)](./Storage)
+  * [File](./Storage_File)
+  * [SQL](./Storage_SQL)
+  * [Mongo](./Storage_Mongo)
+  * [Redis](./Storage_Redis)
+  * [Logger](./Storage_Logger)
 * [Running](./Running)
   * [OSX](./Running_Posix)
   * [Linux](./Running_Posix)
