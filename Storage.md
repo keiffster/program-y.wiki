@@ -54,5 +54,85 @@ console:
           postprocessors: file
 
           usergroups: file
+```
 
+In the same 'storage' section we then specify the storage engine 'file'. The name MUST match the same name as the entity storage type as above. For each entity type you specify the specific config in the 'config' subsection as follows
+
+```yaml
+      stores:
+
+          file:
+              type:   file
+              config:
+                categories_storage:
+                  dirs: ./storage/categories
+                  subdirs: true
+                  extension: .aiml
+                errors_storage:
+                  file: ./storage/debug/errors.txt
+                duplicates_storage:
+                  file: ./storage/debug/duplicates.txt
+                learnf_storage:
+                  dirs: ./storage/categories/learnf
+
+                conversation_storage:
+                  dirs: ./storage/conversations
+
+                sets_storage:
+                  dirs: ./storage/sets
+                  extension: txt
+                maps_storage:
+                  dirs: ./storage/maps
+                  extension: txt
+                rdf_storage:
+                  dirs: ./storage/rdfs
+                  subdirs: true
+                  extension: txt
+
+                denormal_storage:
+                  file: ./storage/lookups/denormal.txt
+                normal_storage:
+                  file: ./storage/lookups/normal.txt
+                gender_storage:
+                  file: ./storage/lookups/gender.txt
+                person_storage:
+                  file: ./storage/lookups/person.txt
+                person2_storage:
+                  file: ./storage/lookups/person2.txt
+                regex_storage:
+                  file: ./storage/lookups/regex.txt
+
+                properties_storage:
+                  file: ./storage/properties/properties.txt
+                defaults_storage:
+                  file: ./storage/properties/defaults.txt
+                variables_storage:
+                  dirs: ./storage/variables
+
+                twitter_storage:
+                  dirs: ./storage/twitter
+
+                spelling_storage:
+                  file: ./storage/spelling/corpus.txt
+
+                license_storage:
+                  file: ./storage/licenses/license.keys
+
+                pattern_nodes_storage:
+                  file: ./storage/nodes/pattern_nodes.conf
+                template_nodes_storage:
+                  file: ./storage/nodes/template_nodes.conf
+
+                binaries_storage:
+                  file: ./storage/braintree/braintree.bin
+                braintree_storage:
+                  file: ./storage/braintree/braintree.xml
+
+                preprocessors_storage:
+                  file: ./storage/processing/preprocessors.conf
+                postprocessors_storage:
+                  file: ./storage/processing/postprocessors.conf
+
+                usergroups_storage:
+                  file: ./storage/security/usergroups.yaml
 ```
