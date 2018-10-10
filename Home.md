@@ -13,6 +13,7 @@ This version includes a number of major changes including
     * NoSQL (Redis, Mongo)
     * File System
     * Logger
+* Persistent conversations across clients
 
 # Program-Y
 
