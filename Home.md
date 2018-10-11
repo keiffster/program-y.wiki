@@ -1,7 +1,5 @@
 # NEW RELEASE UPDATE
-Version 3.0 Alpha has been released to v3 branch. It can be viewed and downloaded from 
-
-https://github.com/keiffster/program-y/tree/v3
+Version 3.0  has been released to master.
 
 This version includes a number of major changes including
 
@@ -14,6 +12,9 @@ This version includes a number of major changes including
     * File System
     * Logger
 * Persistent conversations across clients
+
+## Upgrading to Version 3.0
+The biggest change is the directory structure for all files. This has been designed to support the various storage mechanisms now in place. Typically this means moving all you files from what was called 'config' folder to a more appropriately named 'storage' folder and associated sub folders. For full details of how to convert your bot to v3, see [Converting to V3](./Converting_To_V3)
 
 # Program-Y
 
