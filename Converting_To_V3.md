@@ -70,5 +70,6 @@ As simple as moving the 'maps' folder into the 'storage' folder.
 ### rdfs
 Can be as simple as moving the 'rdfs' folder into the 'storage' folder. However older systems stored all RDF entities into a single file called triples.txt. If this is the case, create the 'rdfs' folder move triples.txt into it.
 
-
+## Configuration File
+The configuration file is the biggest change for people upgrading to V3, the new structure can be found in [File Storage Configuration](./Storage_File)
 
