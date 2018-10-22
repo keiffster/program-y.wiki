@@ -20,62 +20,9 @@ The biggest change is the directory structure for all files. This has been desig
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
 
-### New Features
-NOTE: Version 2.0 will be released in the next few days. The current master has the latest release candidate which is undergoing thorough testing
-
-Version 2.0 brings some important changes to the overall Program-Y platform and ecosystem including
-
-* Thread Safety across all processing
-* Multiple Bots per Client, useful to mix AIML and ML processing
-* Multiple Brains per Bot, useful to separate grammars, including langauge specific
-* Wide variety of clients including
-  * Console
-  * Web
-  * Facebook
-  * Twitter
-  * SMS
-  * XMPP (Google Hangouts)
-  * Telegram
-  * Slack
-  * Viber
-  * Kik
-  * Line
-  * TCP Socket
-  * REST
-* Improved Logging which now includes more info about the client, bot and brain
-* Support for AIML 2.x Rich Media
-* Support for Emojis
-* Natively support Pypi installation
-* Asynchronous Scheduling of events, used to carry out time-dependent callbacks, such as "remind me 7:00am to wake up" or
-"Set a timer for 20 minutes". The bot will then call back to your client asynchronously with the text or parsed grammar
-
-### Rich Media
-Rich media is an exciting enhancement to AIML proposed by the [AIML Foundation](http://aiml.foundation) which adds a range
-of new capabilities to the AIML langauge to help in building engaging interfaces. Rich media introduces a number of new
-template tags including
-* button
-* card
-* carousel
-* delay
-* image
-* link
-* list
-* location
-* reply
-* split
-* video
-
-Rather than just returning plain text, using these tags allows you to build conversations that including buttons, clickable links, images, videos
-and more complex UI structures
-
-### Breaking Changes
-Along with this work there are some break changes for anyone actively developing their own extensions or clients. The biggest change is
-that any Python method that used used to take the parameters 'bot, clientid' has been modified and these 2 variables replaced
-with the object client_context. Which stores conversational state, including the client making the call, the bot used to ask the
-question, the brain that processed the grammar and parse depth.
+Program-Y runs most of the time on my personal server, click [Program-Y](https://www.servus.ai) to chat.
 
 ## About Program-Y
-
 Program Y is fully cross-platform, running on 
 
 * Mac OSX 
