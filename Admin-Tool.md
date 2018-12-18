@@ -1,17 +1,60 @@
-The Admin Tool is a useful tool when installing via pip from PyPi. It can create a complete empty Program-y AIML Project with a basic AIML Grammar ( which says 'Hello' only ) and all the neccassary folders set up along with a shell or command script to start the bot running.
+The Admin Tool is a useful tool when installing via pip from PyPi. 
 
 To run the admin tool, you can call it directly from the command line with the following 
 ```bash
-python3 programy.admin.admin.AdminTool
+python3 -m programy.admin.tool
 ```
 
 ## Command Line Options
-Admin Tool takes a number of command line options which control what it creates and the format ( i.e shell or cmd script depending upon operating system etc )
+To get a list of the available command line options use the 'help' command
+```bash
+python3 -m programy.admin.tool help
 
-* --create. What to create. Options are 'app' and 'script'
-* --location. Destination for new structure
-* --replace. Replace current structure
-* --default. Create default files
-* --app. Type of app to create. Otions are 'console', 'webchat', 'rest', 'xmpp', 'twitter' and 'socket'
-* --os. Type of os to support. Options are 'unix' and 'windows'
-* --path. Add PYTHONPATH to script
+Available commands are:
+
+        help
+        list
+        download <bot-name>
+        install <component>
+
+```
+
+To get a list of the available components to download and/or install use the 'list' command
+```bash
+python3 -m programy.admin.tool list
+Available bots are:
+
+        alice2-y
+        professor-y
+        rosie-y
+        talk-y
+        y-bot
+        template-y
+        traintimes-y
+
+        To download use 'python3 -m programy.admin.tool donwload <bot-name>'
+
+Additional components are:
+
+        textblob
+
+        To install use 'python3 -m programy.admin.tool install <component>'
+```
+
+To download a specific bot into the current directory, use the 'download'
+```bash
+python3 -m programy.admin.tool download [bot-name]
+```
+
+To install additional components required for advanced NLP, use the 'install'
+```bash
+python3 -m programy.admin.tool install [component]
+```
+
+NOTE. Program-y now uses TextBlob ( built on NLTK ) for advanced text and sentiment processing. 
+To operate effectively TextBlob ( and therefore NLTK ) requires the download of additional data files, therefore
+you need to run the following command after initial installation
+```bash
+python3 -m programy.admin.tool install textblob
+```
+
