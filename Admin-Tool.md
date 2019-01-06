@@ -19,7 +19,6 @@ Available commands are:
 
 ```
 
-
 To get a list of the available components to download and/or install use the 'list' command
 ```bash
 python3 -m programy.admin.tool list
