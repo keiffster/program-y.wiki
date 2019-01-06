@@ -7,8 +7,7 @@
   * [Installing a Bot](./Bot-Installation)
 * [Configuration](./Configuration)
   * [Admin Tool](./Admin-Tool)
-  * [Config Writer](./Config-Writer)
-  * [Hot Reload](./Hot-Reload) - NEW
+  * [Hot Reload](./Hot-Reload)
 * [Storage (v3)](./Storage)
   * [File](./Storage_File)
   * [SQL](./Storage_SQL)
