@@ -1,28 +1,11 @@
-The following structure shows the new file system directory structure for all Program-Y files
+# File Storage Engine
 
-* config - Contains various config files for running Bot in different configuration
-* scripts
-  * windows - Windows .cmd scripts for running Y-Bot
-  * xnix - Linux and Mac OSX .sh scripts for running Y-Bot
-* storage
-  * categories - All AIML files, divided into subdirectories
-  * conversations - (optional) Used by the file store engine to persist in conversations when enabled
-  * debug  - Stores errors and duplicate logs
-  * licenses - Store for all license keys
-  * lookups - Various lookup tables, normal, denormal, gender, person, person2 etc
-  * maps - Hierarchy of all map files
-  * nodes - Location for config for pattern and template nodes
-  * processing - Location of pre and post-processing configuration
-  * properties - Location of properties loaded into the brain
-  * rdfs - Hierarchy of all RDF files
-  * regex - Location of preloaded regexes which form part of the regex node
-  * security - Location of all security information
-  * sets - Hierarchy of all set files
-  * spelling - Location of spelling Corpus files
-  * twitter  - Persists the latest twitter direct and tweet ids
-  * variables - Persists user-related variables if full conversation is not enabled
 
-In the example below, we have a client named 'console'. In its configuration, there should be a section called 'storage', and in this section, there should then be a subsection called 'entities'. For each entity type, we specify the storage engine as 'file'
+File Storage Engine is the default way of storing and loading data into a Program-Y, its been the defacto
+storage mechanism since day 1. Each entity or groups of entities are stored in seperate text files, typically
+directories specific to their data type e.g categories, maps, sets or rdf
+
+For a list of all the entity types that are handle by storage engines see [Storage Entities](./Storage_Entities.md)
 
 ```yaml
 console:
@@ -46,7 +29,7 @@ console:
           regex_templates: file
 
           properties: file
-          variables: file
+          defaults: file
 
           twitter: file
 
@@ -109,14 +92,12 @@ In the same 'storage' section we then specify the storage engine 'file'. The nam
                 person2_storage:
                   file: ./storage/lookups/person2.txt
                 regex_storage:
-                  file: ./storage/lookups/regex.txt
+                  file: ./storage/regex/regex-templates.txt
 
                 properties_storage:
                   file: ./storage/properties/properties.txt
                 defaults_storage:
                   file: ./storage/properties/defaults.txt
-                variables_storage:
-                  dirs: ./storage/variables
 
                 twitter_storage:
                   dirs: ./storage/twitter
@@ -146,14 +127,16 @@ In the same 'storage' section we then specify the storage engine 'file'. The nam
                   file: ./storage/security/usergroups.yaml
 ```
 
-
 Each entry is configured for either single or multiple files as follows
+
 ## Single File
 For a single file, the only attribute is 'file' which is a path to the file containing the data to load
+
 ```yaml
                 usergroups_storage:
                     file: ./storage/security/usergroups.yaml
 ```
+
 ## Multiple Files
 For multiple files, there are 3 attributes
 * dirs - List of directories to load all files from

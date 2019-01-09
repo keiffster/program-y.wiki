@@ -14,7 +14,6 @@ Program-Y has been designed from the start to be cross-platform and can be devel
   * [Installation of Windows](./Install_Windows)
     * [Installation of Multi Client on Windows](./Install_Windows_Multi)
   * [Docker](./Install_Docker)
-  * [Python Dependencies](./Python_Dependencies)
 
 ## Directory Structure (V3)
 From V3 onwards the directory structure has changed to allow a more componentised structure of all the various files. See the [File Storage](./Storage_File) for more details

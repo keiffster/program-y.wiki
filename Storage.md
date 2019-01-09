@@ -100,7 +100,7 @@ In the same 'storage' section we then specify the storage engine 'file'. The nam
                 person2_storage:
                   file: ./storage/lookups/person2.txt
                 regex_storage:
-                  file: ./storage/lookups/regex.txt
+                  file: ./storage/regex/regex-templates.txt
 
                 properties_storage:
                   file: ./storage/properties/properties.txt

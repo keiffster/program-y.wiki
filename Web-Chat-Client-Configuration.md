@@ -1,1 +1,0 @@
-Web Chat Client Configuration

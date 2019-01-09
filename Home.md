@@ -1,21 +1,3 @@
-# NEW RELEASE UPDATE
-Version 3.0  has been released to master.
-
-This version includes a number of major changes including
-
-* Alexa Client
-* Web Socket Client
-* New Storage Engine
-  * BY unifying all I/O, we are able to provide support for a wide variety of storage options including
-    * SQL (MySQL, Aurora, Postgres, SQL Server etc )
-    * NoSQL (Redis, Mongo)
-    * File System
-    * Logger
-* Persistent conversations across clients
-
-## Upgrading to Version 3.0
-The biggest change is the directory structure for all files. This has been designed to support the various storage mechanisms now in place. Typically this means moving all you files from what was called 'config' folder to a more appropriately named 'storage' folder and associated sub folders. For full details of how to convert your bot to v3, see [Converting to V3](./Converting_To_V3)
-
 # Program-Y
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
