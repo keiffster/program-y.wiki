@@ -49,6 +49,7 @@
 * [Logging](./Config_Logging)
 * [Spelling](./Spelling)
 * [Sentiment Analysis](./Sentinment-Analysis)
+* [Translation](./Translation.md)
 * [Security](./Security)
 * [Out of Band](./OOB)
 * [Multi Language](./Multi-Language)
