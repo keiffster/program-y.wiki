@@ -1,7 +1,7 @@
 # Program-Y
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
-For more information about Program-y, its features and its history then check out the [About](./About.md) page.
+For more information about Program-y, its features and its history then check out the [Background](./Background) page.
 
 ## Installation
 You can now install Program-y directly from PyPi with the follow commands
