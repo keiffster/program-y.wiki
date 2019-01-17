@@ -115,7 +115,7 @@ Y-Bot, App: v3.0.0 Beta 1 Grammar v1.6.0, initiated March 14, 2017
 Hi, how can I help you today?
 >>> 
 ```
-You bot is up and running and ready for you to talk to it.
+Your bot is now up and running and ready for you to talk to it, enjoy!
 
 
 
