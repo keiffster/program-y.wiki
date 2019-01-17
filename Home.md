@@ -1,81 +1,121 @@
 # Program-Y
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for building your own chat bots using Artificial Intelligence Markup Language, or AIML for short. 
+For more information about Program-y, its features and its history then check out the [About](./About.md) page.
 
-Program-Y runs most of the time on my personal server, click [Program-Y](https://www.servus.ai) to chat.
+## Installation
+You can now install Program-y directly from PyPi with the follow commands
 
-## About Program-Y
-Program Y is fully cross-platform, running on 
+```bash
+pip3 install programy
+```
 
-* Mac OSX 
-* Linux 
-* Windows 
- 
-100% Support for all AIML 2.0 Tags plus all Pandora bot ones they never documented 
+For more information about installing directly from GitHub or getting set up to develop and contriute to Program-y check out
+the [Advanced Installation Options ](./Install_Advanced.md) section
 
-* Full support for al AIML 2.0 Tags 
-* RDF Support through addtriple, deletetriple, select, uniq and uniq 
-* List processing with First and Rest 
-* Advanced learn support including resetlearn and resetlearnf 
-* Full Out Of Band Support 
-* Full embedded XML/HTML Support 
-* Dynamic Sets, Maps and Variables 
-* Comprehensive Tutorial and User Guide covering setup, configuration, running, AIML Grammar development and extending the core capabilities
- 
-Program Y is extremely extensible, you can 
-  
-* Add you own AIML tags 
-* Add you own Spelling Checker 
-* Support User Authorisation 
-* Support User Authentication 
-* Add your own Out Out Band (OOB) tags 
-* Add Dynamic Sets in Python 
-* Add Dynamic Maps in Python 
-* Add Dynamic Variables in Python 
-* Run a variety of clients, including  
-  * Console 
-  * REST 
-  * Web Chat 
-  * Twitter 
-  * Google Hangouts (XMPP) 
-  * SMS
-  * Facebook
-  * Slack
-  * Hangouts
-  * Telegram
-  * Viber
-  * LINE
-  * Kik
- 
-Program-Y comes with a base set of grammars for various industry sectors, including 
-  
-* Energy Industry 
-* Banking 
-* Telecoms 
-* Weather 
-* Surveys 
-* News Feeds 
-* Maps 
- 
-# Artificial Intelligence Markup Language
+### Additional Installation
 
-AIML is an XML language for specifying the contents of a chat robot character. An AIML Interpreter is a program capable of loading and running the bot, and providing the bot’s responses in a chat session with a human user, called the client.
+#### Alexa Client
+The libraries used by Program-Y for the Alexa client only install on Linux and OSX at this time
+Therefore if you intend to run this client on you need to install the additional dependencies as follows
+```bash
+pip3 install Flask-Ask
+```
 
-# Background and History
+#### Sanic REST Server
+Program-Y typically uses Flask as its underlying framework for REST servers and the webchast client.
+If however you intend to use the Sanic REST client on Linux or OSX then you need to install those dependencies as follows
+```bash
+pip3 install sanic
+```
 
-In a previous life, I help build a chatbot for an energy company to answer basic customer questions and a carry out a limited number of interactions on their account. I was hugely proud of the work myself and the team did, the bot was incredibly successfully, saving the company £1000's in customer support costs and was also nominated for a number of awards, once only being beaten by the Intel Team who created Stephen Hawkings voice system at the 2015 V3 Awards where it was nominated for [Technology Project of the Year](https://www.v3.co.uk/v3-uk/feature/2425076/v3-reveals-shortlist-for-its-technology-awards-2015#)
+## Post Installation
+Once you have a basic install you can then use the Admin Tool
+The Admin Tool is a useful tool when installing via pip from PyPi. 
 
-That bot was based on a Python 2.x version of an AIML 1.0 interpreter that I converted to Python 3 and then heavily modified to support a wide range of additional features and capabilities needed as a Virtual Customer Service Agent. Most of which have now been added to AIML 2.0 spec. However no one has yet built a fully functional Python 3.x interpreter, hence this project.
+To run the admin tool, you can call it directly from the command line with the following 
+```bash
+python3 -m programy.admin.tool
+```
 
-Enjoy and please leave any feedback for me and I'll get back to you.
+To get a list of the available command line options use the 'help' command
+```bash
+python3 -m programy.admin.tool help
 
-For a full tutorial on running, using and developing your own AIML Grammars go to [Getting Started with YBot](./Getting-Started-with-YBot)
+Available commands are:
 
-If you are interested in the internals and how Y-Bot is constructed then check out the following page [Y-Bot](./Y-Bot)
+        help
+        list
+        download <bot-name>
+        install <component>
 
-## Getting Help
+```
 
-* Email: info@servusai.com
-* Twitter: [@servusai](https://twitter.com/keiffster)
-* Facbook: [servusai](https://www.facebook.com/servusai)
-* Slack: [servusai](http://servusaicom.slack.com)
+### Available Bots
+To get a list of the available components to download and/or install use the 'list' command
+```bash
+python3 -m programy.admin.tool list
+Available bots are:
+
+        alice2-y
+        professor-y
+        rosie-y
+        talk-y
+        y-bot
+        template-y
+        traintimes-y
+
+        To download use 'python3 -m programy.admin.tool donwload <bot-name>'
+
+Additional components are:
+
+        textblob
+
+        To install use 'python3 -m programy.admin.tool install <component>'
+```
+
+To download a specific bot into the current directory, use the 'download'
+```bash
+python3 -m programy.admin.tool download [bot-name]
+```
+
+### Additional Components
+To install additional components required for advanced NLP, use the 'install'
+```bash
+python3 -m programy.admin.tool install [component]
+```
+
+NOTE. Program-y now uses TextBlob ( built on NLTK ) for advanced text and sentiment processing. 
+To operate effectively TextBlob ( and therefore NLTK ) requires the download of additional data files, therefore
+you need to run the following command after initial installation
+```bash
+python3 -m programy.admin.tool install textblob
+```
+
+## Running Your Bot
+If everything has completed successfully you now have Program-y installed and your choice of bot
+downloaded and read to go.
+
+Each bot ships with a number of scripts to get you start which allow you to run 
+you bot from the command line as a console. These are found in the'scripts ' folder of your bot. In this folder you will find
+2 subfolders 'xnix' for scripts that work in both OSX and Linux installations and 'wiindows' for scripts that work in a windows installation
+
+The console script is always named the same as the bot with the .sh or .cmd extension depdending upon your platform. As an example
+running the bot in console mode on OSX is as follows
+
+```bash
+cd scripts/xnix
+./y-bot.sh
+Loading, please wait...
+/Users/keith/Documents/Development/Python/Projects/AIML/y-bot/scripts/xnix
+No bot root argument set, defaulting to [../../config/xnix]
+Found a total of 1 errors in your grammars, check your errors store
+Found a total of 6 duplicates in your grammars, check your duplicates store
+Y-Bot, App: v3.0.0 Beta 1 Grammar v1.6.0, initiated March 14, 2017
+Hi, how can I help you today?
+>>> 
+```
+You bot is up and running and ready for you to talk to it.
+
+
+

@@ -28,6 +28,8 @@ Following these items in sequence will guide you through a comprehensive tutoria
 * [Out of Band](./Tutorial-Out-of-Band)
 * [XML and HTML](./Tutorial-XML-and-HTML)
 * [Security](./Tutorial-Security)
+* Sentiment Analysis (Coming soon)
+* Account Linking (Coming soon)
 
 For a full list of all pattern tags, click [Pattern Tags](https://github.com/keiffster/program-y/wiki/Pattern-Tags)
 
