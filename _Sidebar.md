@@ -1,5 +1,5 @@
 * [Home](./Home)
-* [Background](./Background.md)
+* [Background](./Background)
 * [Guiding Principles](./Guiding-Principles)
 * [Reporting an Issue](./Reporting-An-Issue) 
 * [Storage (v3)](./Storage)
