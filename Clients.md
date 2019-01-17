@@ -1,4 +1,4 @@
-#Client Configuration
+# Client Configuration
 
 All the clients have the same set of command line options which ar used to control initial startup
 
@@ -9,7 +9,7 @@ All the clients have the same set of command line options which ar used to contr
 * --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration, and all grammars and then exit.
 * --context. Provides an additional layer of debug information when using the console client. See [Debugging Your AIML](./Debugging-Your-AIML) for more on this option and other debugging settings
 
-##Available Clients
+## Available Clients
 There are several other clients you can use to run Program-Y once you are comfortable in getting started with the Console client. For a full list see [Clients](./Clients)
 
   * [Alexa](./Client-Alexa)
