@@ -14,7 +14,9 @@ There are several other clients you can use to run Program-Y once you are comfor
 
   * [Alexa](./Client-Alexa)
   * [Console](./Client-Console)
+  * [Embeddable](./Client-Embeddable)
   * [Facebook](./Client-Facebook)
+  * [Google Assistant](./Client-Google)
   * [Kik](./Client-Kik)
   * [LINE](./Client-LINE)
   * [Multi Client Bot](./Client-Multi)
@@ -28,4 +30,3 @@ There are several other clients you can use to run Program-Y once you are comfor
   * [Viber](./Client-Viber)
   * [Web Chat](./Client-WebChat)
   * [XMPP](./Client-XMPP)
-  * [Embeddable](./Client-Embeddable.md)
