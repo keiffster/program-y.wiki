@@ -15,13 +15,6 @@ the [Advanced Installation Options ](./Install_Advanced.md) section
 
 ### Additional Installation
 
-#### Alexa Client
-The libraries used by Program-Y for the Alexa client only install on Linux and OSX at this time
-Therefore if you intend to run this client on you need to install the additional dependencies as follows
-```bash
-pip3 install Flask-Ask
-```
-
 #### Sanic REST Server
 Program-Y typically uses Flask as its underlying framework for REST servers and the webchast client.
 If however you intend to use the Sanic REST client on Linux or OSX then you need to install those dependencies as follows
