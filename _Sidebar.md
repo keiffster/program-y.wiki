@@ -39,6 +39,7 @@
 * [FlowBot](./FlowBot)
 * [Hot Reload](./Hot-Reload)
 * [Logging](./Config_Logging)
+* [Sentence Splitting](./Sentence-Splitting)
 * [Spelling](./Spelling)
 * [Sentiment Analysis](./Sentinment-Analysis)
 * [Translation](./Translation.md)
