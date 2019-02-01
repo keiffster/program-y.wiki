@@ -221,7 +221,7 @@ First we are going to create a new Alexa Skill. This skill is going to use an HT
 The alternative is to use an AWS Lambda function, but an HTTP endpoint is an easier way to get started with Programy 
 intergration
 
-![./images/alexa/Step1.png]
+![images/alexa/Step1.png]
 
 * From the console, click Create Skill
  
