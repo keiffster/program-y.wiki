@@ -41,7 +41,7 @@
 * [Logging](./Config_Logging)
 * [Sentence Splitting](./Sentence-Splitting)
 * [Spelling](./Spelling)
-* [Sentiment Analysis](./Sentinment-Analysis)
+* [Sentiment Analysis](./Sentiment-Analysis)
 * [Translation](./Translation.md)
 * [Security](./Security)
 * [Out of Band](./OOB)
