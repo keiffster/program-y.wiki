@@ -221,14 +221,14 @@ First we are going to create a new Alexa Skill. This skill is going to use an HT
 The alternative is to use an AWS Lambda function, but an HTTP endpoint is an easier way to get started with Programy 
 intergration
 
-![images/alexa/Step1.png]
+[[images/alexa/Step1.png]]
 
 * From the console, click Create Skill
  
 ### Step 2. Define your Skill
 Next we define our skill, gve it a name and set up the basic configuration.
 
-![./images/alexa/Step2.png]
+[[./images/alexa/Step2.png]]
 
 * Enter skill name
 * Select Langauge
@@ -240,7 +240,7 @@ Next we define our skill, gve it a name and set up the basic configuration.
 Once we have defined our skill, the next step is to select a template. For Programy integration we are going to use
 a blank template so that we can learn skill basics without additional unneccassary functionality getting in the way
 
-![./images/alexa/Step3.png]
+[[./images/alexa/Step3.png]]
 
 * From Choose a template, select Start from scratch
 * Click Choose
@@ -249,7 +249,7 @@ a blank template so that we can learn skill basics without additional unneccassa
 The next step involves creation the neccassary model for our skill. A model is made up of a number of intents, each intent 
 is associated with a set of sample utterances that the skill trains the model to understand and invoke the appropriate intent.
 
-![./images/alexa/Step4.png]
+[[./images/alexa/Step4.png]]
  
 First step is the enter an 'innovation name', this should be the same name you used when you created the intents mapping
 files in the 'Generating Intents' section above.
@@ -258,19 +258,19 @@ Next we are going to create the intents that will recognise the text sent to our
 we created the JSON file early in 'Generating Intents' section above. Scroll down to the bottom of the intents side bar on the
 left and click 'JSON Editor' and paste the contents of the file 'intents.json' into the window, then click 'Save Model'
 
-![./images/alexa/Step4.1.png]
+[[./images/alexa/Step4.1.png]]
 
 Next we need to build our model from the intents we have created. Click 'Build Model' and within a few sections
 you'll see a pop up in the bottom right hand corner tell you the build was successful ( or not ). If the build fails, 
 check that there are no errors in the JSON file you have pasted in. 
  
-![./images/alexa/Step4.2.png]
+[[./images/alexa/Step4.2.png]]
  
 Finally we need to set the endpoint that the skill will call every time it matches an input to an intent. At the bottom of
 the sidebar on the left hand side, click the Endpoint link. In the window that appears, ensure HTTPS is selected and in edit 
 box next to 'Default Region' enter the URL of your end point.
 
-![./images/alexa/Step4.3.png]
+[[./images/alexa/Step4.3.png]]
 
 In the example above I use ngrok to create a temporary URL for development and testing purpose. 
 For more details see [Using ngrok](./Using-ngrok). The API endpoint is always '/api/alexa/v1.0/ask' So combine this
