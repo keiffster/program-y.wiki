@@ -5,6 +5,8 @@
 * [Clients](./Clients)
   * [Alexa](./Client-Alexa)
   * [Console](./Client-Console)
+  * Cisco Spark
+  * Dialogflow Phone Gateway
   * [Embeddable](./Client-Embeddable)
   * [Facebook](./Client-Facebook)
   * [Google Assistant](./Client-Google)
@@ -12,6 +14,7 @@
   * [LINE](./Client-LINE)
   * [Multi Client Bot](./Client-Multi)
   * [REST](./Client-REST)
+  * Skype
   * [Slack](./Client-Slack)
   * [Socket](./Client-Socket)
   * [Test Runner](./Client-TestRunner)
@@ -19,6 +22,7 @@
   * [Twilio SMS](./Client-Twilio)
   * [Twitter](./Client-Twitter)
   * [Viber](./Client-Viber)
+  * Microsoft Cortana
   * [Web Chat](./Client-WebChat)
   * [XMPP](./Client-XMPP)
 * [Configuration](./Config)
