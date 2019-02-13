@@ -1,17 +1,9 @@
-# Installation Instructions
+# Installation on Windows Using Pip
 
-Install Python 3
+Before you install Programy on Ubuntu you need to check that you have the pre-requisites installed, 
+named Python 3.x and Pip. Installation instructions for Windows can be found in [Windows Prerequisites](Install_Windows_PreReqs)
 
-Install Git
-
-Setup Git Local Repo
-
-Connect Repo to Remote Repo
-
-Clone source code from GitHub
-
-Install Python Dependencies
-
+## Installation via Git
 Once Git is installed we can download the latest and greatest code from Github
 ```bash
 cd /opt
