@@ -11,8 +11,7 @@ There are numerous ways to install Programy and the associated bots. This has ho
 
   * **OSX**
     * [OSX Prerequisites](./Install_OSX_PreReqs)
-    * [Installation of OSX via Pip Into a Virtual Environment](./Install_OSX_Pip_Venv)
-    * [Installation of OSX via Pip Direct to Filesystem](./Install_OSX_Pip_Direct)
+    * [Installation of OSX via Pip](./Install_OSX_Pip)
     * [Installation of OSX via Git](./Install_OSX_Git)
 
   * **Linux (Ubuntu)**
@@ -23,7 +22,8 @@ There are numerous ways to install Programy and the associated bots. This has ho
 
   * **Windows**
     * [Windows Prerequisites](./Install_Windows_Prereqs)
-    * [Installation of Windows Pip](./Install_Windows_Pip)
+    * [Installation of Windows via Pip Into a Virtual Environment](./Install_Windows_Pip_Venv)
+    * [Installation of Windows via Pip Direct to Filesystem](./Install_Windows_Pip_Direct)
     * [Installation of Windows Git](./Install_Windows_Git)
     * [Installation of Multi Client on Windows](./Install_Windows_Multi)
 
