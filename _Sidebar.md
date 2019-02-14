@@ -2,6 +2,7 @@
 * [Background](./Background)
 * [Guiding Principles](./Guiding-Principles)
 * [Reporting an Issue](./Reporting-An-Issue) 
+* [Installation](./Install)
 * [Clients](./Clients)
   * [Alexa](./Client-Alexa)
   * [Console](./Client-Console)
