@@ -1,3 +1,5 @@
+
+***
 # Program-Y
 
 Program Y is a fully compliant AIML 2.0 chatbot framework written in Python 3. It includes an entire platform for 
@@ -24,6 +26,4 @@ pip install programy
 
 For more information about installing either via Git or Pip on OSX, Ubuntu and Windows go to 
 [Installation Instructions](https://github.com/keiffster/program-y/wiki/Install).
-
-
 
