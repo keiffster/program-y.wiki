@@ -14,7 +14,7 @@ sudo apt-get install python3
 sudo apt-get install python3-pip
 ```
 
-Now its succesfully installed we should just do a final check to make sure its on the command line and
+Now its successfully installed we should just do a final check to make sure its on the command line and
 the right versions are available
 ```bash
 $ python3 --version 
