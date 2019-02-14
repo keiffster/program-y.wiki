@@ -7,7 +7,7 @@ This information was taken from [William Vicent's Blog](https://wsvincent.com/in
 ```bash
 $ python --version Python 2.7.15.
 $ xcode-select --install. 
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" ...
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
 $ brew doctor 
 Your system is ready to brew. 
 $ brew install python3. 
