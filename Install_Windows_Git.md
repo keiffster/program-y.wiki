@@ -20,5 +20,3 @@ pip3 install --upgrade pip
 pip3 install -r requirements.txt 
 ```
 We can now install and configured all of the clients starting with the REST service.
-
-**Next:** [Running Windows Client](./Running_Windows)
