@@ -22,3 +22,5 @@ Python 3.7.0.
 $ pip3 --version
 pip 19.0.1 from /usr/local/lib/python3.7/site-packages/pip (python 3.7)
 ```
+
+You now have all the requirements to install Programy
