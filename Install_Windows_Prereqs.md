@@ -1,4 +1,6 @@
-# Installing Python3 and Pip
+# Windows Prerequisites
+
+## Python3 and Pip
 This information pulled together from [Python Installation on Windows](https://docs.python.org/3/using/windows.html#windows-full). The installer for windows can be found at [Python Releases for Windows](https://www.python.org/downloads/windows/). Choose the latest stable version, which at this time is 3.7.2, and you are looking for the 'Download Windows x86 executable installer' link
 
 Once downloaded, run the installer and you should see the following window
@@ -14,7 +16,7 @@ python --version
 Python 3.7.2
 ```
 
-# Installing Git
+## Git
 If you are going to only install programy via pip, then you are finished and don't need to worry about Git. If you are looking at downloading programy as a Git clone or looking to develop on the main code base then you will need to have Git installed.
 
 Head over to [Git Downloads](https://git-scm.com/download/win), and then select either of the 2 installers
