@@ -25,7 +25,7 @@ pip 19.0.1 from /usr/local/lib/python3.7/site-packages/pip (python 3.7)
 
 You now have all the requirements to install Programy
 
-# Installing Git
+## Git
 You now have all the requirements to install Programy
 
 If you are going to only install programy via pip, then you are finished and don't need to worry about Git. If you are looking at downloading programy as a Git clone or looking to develop on the main code base then you will need to have Git installed.
