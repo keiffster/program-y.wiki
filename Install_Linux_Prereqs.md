@@ -42,7 +42,25 @@ Do you want to continue? [Y/n] y
 ```
 Hit 'y' and let the installer finish
 
-Followed by Python3 Pip
+If you are to you use Python Virtual Environments, then we need to install that, otherwise skip to 
+Pip3 section
+```bash
+keith@ubuntu:~/mybots$ sudo apt-get install python3-venv
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following additional packages will be installed:
+  python3.6-venv
+The following NEW packages will be installed:
+  python3-venv python3.6-venv
+0 upgraded, 2 newly installed, 0 to remove and 391 not upgraded.
+Need to get 7,392 B of archives.
+After this operation, 44.0 kB of additional disk space will be used.
+Do you want to continue? [Y/n] 
+```
+Hit 'Y' and let it complete
+
+Now we are ready to install Python3 Pip
 ```bash
 keith@ubuntu:~$ sudo apt-get install python3-pip
 Reading package lists... Done
