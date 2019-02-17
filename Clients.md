@@ -1,4 +1,4 @@
-# Client Configuration
+# Command Line Options
 
 All the clients have the same set of command line options which ar used to control initial startup
 
@@ -7,7 +7,7 @@ All the clients have the same set of command line options which ar used to contr
 * --cformat [yaml|json|xml]. Optionally specifies the format of the config file. If not specified programy will use file extension to work out the format
 * --logging [path to logging configuration file]. Path to logging configuration file
 * --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration, and all grammars and then exit.
-* --context. Provides an additional layer of debug information when using the console client. See [Debugging Your AIML](./Debugging-Your-AIML) for more on this option and other debugging settings
+* ---subs. Allows you to substitute configuration items by keyword. See [Substitutions](./Config_Substitutions)
 
 ## Available Clients
 There are several other clients you can use to run Program-Y once you are comfortable in getting started with the Console client. For a full list see [Clients](./Clients)
