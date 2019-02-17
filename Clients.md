@@ -1,4 +1,4 @@
-# Client Configuration
+# Command Line Options
 
 All the clients have the same set of command line options which ar used to control initial startup
 
