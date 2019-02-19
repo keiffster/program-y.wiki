@@ -28,10 +28,10 @@
   * [XMPP](./Client-XMPP)
 * [Configuration](./Config)
   * [Clients](./Config_Clients)
-  * [Bot](./Config_Bot.md)
+  * [Bot](./Config_Bot)
   * [Brain](./Config_Brain)
   * [Logging](./Config_Logging)
-* [AIML](./Client-AIML)
+* AIML
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Matching](./AIML-Pattern-Matching)
   * [Pattern Tags](./Pattern-Tags)
