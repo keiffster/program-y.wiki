@@ -11,7 +11,7 @@
     * scheduler
    
    
-  * [Bot](./Config_Bot.md)
+  * [Bot](./Config_Bot)
     * spelling
     * conversations
     * sentinment
