@@ -1,5 +1,8 @@
 # Twitter Client Configuration
 
+In addition to the [common configuration items](./Config_Client) available to all clients, the additional configuration 
+items available to a Twiiter client are as follows
+
 ```yaml
 twitter:
   polling: true

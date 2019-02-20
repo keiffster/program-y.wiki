@@ -13,7 +13,7 @@ clear
 export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
 python3 ../../src/programy/clients/twitter.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
 ```
-The configuration settings can be found in the wiki page [Twitter Configuration](./Config_Clients_Twitter).
+The configuration settings can be found in the wiki page [Twitter Configuration](./Config-Client-Twitter).
 
 ## License Key Settings
 

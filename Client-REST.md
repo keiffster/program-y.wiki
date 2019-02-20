@@ -56,4 +56,4 @@ This will return the following response against Y-Bot
 ```
 ## Configuration Settings
 
-Configuration settings are described in the Wiki page [REST Configuration](./Config_Clients_Rest)
+Configuration settings are described in the Wiki page [REST Configuration](./Config-Client-Rest)

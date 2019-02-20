@@ -21,4 +21,4 @@ Greetings!
 ```
 You can interact with the client by typing in questions at the >>> prompt
 
-The console is configured using the option described in [Console Configuration](./Config_Clients_Console)
+The console is configured using the option described in [Console Configuration](./Config-Client-Console)

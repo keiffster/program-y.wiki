@@ -27,7 +27,7 @@
   * [Web Chat](./Client-WebChat)
   * [XMPP](./Client-XMPP)
 * [Configuration](./Config)
-  * [Clients](./Config_Clients)
+  * [Clients](./Config_Client)
     * [Storage](./Storage)
   * [Bot](./Config_Bot)
     * [Sentence Splitting](./Sentence-Splitting)

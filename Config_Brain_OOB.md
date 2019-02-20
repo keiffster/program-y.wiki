@@ -31,20 +31,3 @@ Out of Band processing requires a specific Python class for each oob tag that yo
       wifi:
         classname: programy.utils.oob.wifi.WifiOutOfBandProcessor
 ```
-
-WARNING: This is likely to be moved into a separate configuration file in a future release.
-
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Example</th>
-    <th>Default</th>
-  </tr>
-  <tr>
-    <td>classname</td>
-    <td>Full Python class path to the Python OOB implementation for the tag</td>
-    <td>programy.utils.oob.default.DefaultOutOfBandProcessor</td>
-    <td>None</td>
-  </tr>
-</table>

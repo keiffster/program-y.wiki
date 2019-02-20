@@ -13,7 +13,7 @@ Use a derivative of the following script
 
 You should not need to change anything if you are using Google, if you are using another XMPP Server then you'll need to change the server and port setting, but should not need to modify the xep_XXXX options. These are really for advanced users only.
 
-Configuration settings are decribed in the Wiki page [XMPP Configuration](./Config_Clients_XMPP)
+Configuration settings are decribed in the Wiki page [XMPP Configuration](./Config-Client-XMPP)
 
 # License Key Settings
 

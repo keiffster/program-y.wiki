@@ -11,4 +11,4 @@ export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
 python3 ../../src/programy/clients/webchat/chatsrv.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
 ```
 ## Configuration Settings
-Configuration settings are described in the Wiki page [Web Chat Configuration](./Config_Clients_WebChat)
+Configuration settings are described in the Wiki page [Web Chat Configuration](./Config-Client-WebChat)
