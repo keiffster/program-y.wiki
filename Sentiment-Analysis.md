@@ -1,4 +1,4 @@
-#Sentiment Analysis
+# Sentiment Analysis
 
 If enabled Program-Y calculates the positivity an the subjectivity of each sentence you ask it, and also keeps 
 a running score of the overall conversation. The more you converse with it in a specific tone, the more it will start 
@@ -9,7 +9,7 @@ The sentiment analyser keeps 2 scores
 * Positivity
 * Subjectivity
 
-##Positivity
+## Positivity
 Polirity, as the name suggests refers to how positive the question and/or the running conversation is.
 The more positive the questions, the higher the score, the more negative the lower the score.
 
@@ -43,9 +43,9 @@ to support grammar processing with the following values
 * score > 0.8 and score < 1.0 - MOSTLY SUBJECTIVE
 * score == 1.0 - COMPLETELY SUBJECTIVE
 
-##Available Grammars
+## Available Grammars
 
-###Variables
+### Variables
 At anytime during the conversation you can get the current positivity and subjectivity scores. 
 These are stored in 2 variables which can be accessed via the 'get' template tag. As an example in AIML
 ```xml
@@ -58,9 +58,9 @@ These are stored in 2 variables which can be accessed via the 'get' template tag
 	</category>
 ```
 
-##Sentiment Extension
+## Sentiment Extension
 
-###Enabled
+### Enabled
 You can check if sentiment is enabled using the following 'SENTIMENT ENABLED' grammar. 
 This will return either 'SENTIMENT ENABLED' or 'SENTIMENT DIABLED'. For example
 ```xml
@@ -72,7 +72,7 @@ This will return either 'SENTIMENT ENABLED' or 'SENTIMENT DIABLED'. For example
 	</category>
 ```
 
-###Current Text Values
+### Current Text Values
 
 To get the textual version of sentiment scores, use the extention as follows
 ```xml
@@ -91,7 +91,7 @@ E.g.
 
 SENTIMENT SCORES POSITIVITY SOMEWHAT POSITIVE SUBJECTIVITY NEUTRAL.
 
-###Current Numberic Values
+### Current Numberic Values
 To get the numeric version of sentiment scores, use the extention as follows
 ```xml
 	<category>
