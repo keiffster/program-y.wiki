@@ -1,4 +1,4 @@
-#Translation
+# Translation
 
 Programy n ow uses a combination of the TextBlob translate API and its connectivity with Google translate to allow you
 to translate to and from any langauge support by Google Translate
