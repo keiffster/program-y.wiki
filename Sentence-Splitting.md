@@ -8,7 +8,7 @@ However there is a time when you need to take the entire input and not have it s
 
 You can control sentence splitting using System variable as defined using the process below
 
-##System Variable
+## System Variable
 
 If its not added already to your config you need to add the dynamic variable called 'splitter' as follows
 
