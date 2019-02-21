@@ -37,7 +37,6 @@
   * [Brain](./Config_Brain)
     * [Overrides](./Config_Brain_Overrides)
     * [Defaults](./Config_Brain_Defaults)
-    * [Nodes](./Config_Brain_Nodes)
     * [Binaries](./Config_Brain_Binaries)
     * [Services](./Config_Brain_Services)
     * [Security](./Config_Brain_Security)
