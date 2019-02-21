@@ -12,34 +12,11 @@
             denied_text: You are not authorised to ask that
             usergroups: $BOT_ROOT/config/roles.yaml
 ```
-## Authentication
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Example</th>
-    <th>Default</th>
-  </tr>
-  <tr>
-    <td>classname</td>
-    <td>Defines the full python path of the class to loaded which implements the base class 'Authenticator'</td>
-    <td>programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>denied_srai</td>
-    <td>If authentication fails, then the interpreter excutes the grammar defined in this setting as an SRAI operation. Your aiml files should contain this as a category pattern with appropraite text showing access denied</td>
-    <td>AUTHENTICATION_FAILED</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>denied_text</td>
-    <td>Rather the specify an SRAI element, specifying this instead results in just the actual text being returned without any further processing</td>
-    <td>Access Denied</td>
-    <td>None</td>
-  </tr>
 
-</table>
+## Authentication
+* **classname** - Defines the full python path of the class to loaded which implements the base class 'Authenticator', defaults to programy.utils.security.authenticate.passthrough.BasicPassThroughAuthenticationService
+* ** denied_srai** - If authentication fails, then the interpreter excutes the grammar defined in this setting as an SRAI operation. Your aiml files should contain this as a category pattern with appropraite text showing access denied. Default is AUTHENTICATION_FAILED
+* **denied_text** - Rather the specify an SRAI element, specifying this instead results in just the actual text being returned without any further processing, default is Access Denied
 
 ## Authorisation
 <table>
