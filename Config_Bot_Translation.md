@@ -8,3 +8,5 @@
                 from: fr
                 to: en 
 ```
+
+For more information see [Translation](./Translation)
