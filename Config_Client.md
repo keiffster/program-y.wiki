@@ -22,9 +22,7 @@ console:
 
 The config section is make up of the following items
 
-* **Bots**
-  * **bot** - The list of one of more bots to load into the client, Defaults to 'bot'
-  * **bot_selector** - The class to use to select the appropriate bot. Useful when you have more than one bot in your list
+* **[Bots](./Config_Client_Bots)** - How to configure one of more bots to load into the client
 * **[Renderer](./Config_Client_Renderer)** - The type of rendered to display the output to the user. For console this is basic text renderer 
 * **[Storage](./Config_Client_Storage)** - The configuration for controlling the storage options of the boc
 * **[Scheduler](./Config_Client_Scheduler)** - If you are using asynchronous events then you configured the scheduler here

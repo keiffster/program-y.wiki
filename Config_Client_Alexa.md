@@ -1,7 +1,7 @@
 # XMPP Client Configuration
 
-In addition to the [common configuration items](./Config_Client) available to all clients, the additional configuration 
-items available to a XMPP client are as follows
+In addition to the [common configuration items](./Config_Client_Rest) available to all rest based clients, the additional configuration 
+items available to a Alexa client are as follows
 
 ```yaml
 alexa:
@@ -21,3 +21,20 @@ alexa:
   leave_intents: AMAZON.CancelIntent, AMAZON.StopIntent
   intent_map_file: intents.map
 ```
+
+* **host** - [See REST Configuration](./Config_Client_Rest)
+* **port** - [See REST Configuration](./Config_Client_Rest)
+* **debug** - [See REST Configuration](./Config_Client_Rest)
+* **launch_text** - The text to say when the bot is launched
+* **launch_srai** - The SRAI to call on launch, if missing, tries to use 'launch_text'
+* **cancel_text** - The text to say when the bot is cancelled
+* **cancel_srai** - The SRAI to call on cancel, if missing, tries to use 'cancel_text'
+* **stop_text** - The text to say when the bot is stopped
+* **stop_srai** - The SRAI to call on stop, if missing, tries to use 'stop_text'
+* **help_text** - The text to say if user askes for help
+* **help_srai** - The SRAI to call if the user asks for help, if missing uses, 'help_text'
+* **error_text** - The text to say if there is an error
+* **error_srai** - The SRAI to call on error, if missing tries to use 'error_text'
+* **leave_intents** - The Amazon intents that mean the bot should leav
+* **intent_map_file** - The intent map file
+

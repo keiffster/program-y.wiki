@@ -2,30 +2,36 @@
 
 Bot configuration consists of a number of options which control the overall behaviour of the chat bot, it is made up of core settings and also the following sub sections
 
-    * Brains
-    * Default Responses
-    * Initial Questions
-    * [Spelling](./Config_Bot_Spelling)
-    * Translations
-    * Sentiment Analysis
-    * Conversations
-    * Sentence Splitting/Joining
+* **[Brains](./Config_Bot_Brains)**
+* **[Default Responses](./Config_Bot_Defaults)**
+* **[Initial Questions](./Config_Bot_Questions)**
+* **[Initial Max Search](./Config_Bot_MaxSearch)**
+* **[Initial Overrides](./Config_Bot_Overrrides)**
+* **[Initial Exit](./Config_Bot_Exit)**
+* **[Spelling](./Config_Bot_Spelling)**
+* **[Translations](./Config_Bot_Translation)**
+* **[Sentiment Analysis](./Config_Bot_Sentiment)**
+* **[Conversations](./Config_Bot_Conversation)**
+* **[Sentence Splitting/Joining](./Config_Bot_Sentence)**
 
 ## Example
 
 ```yaml
         bot:
             brain_selector: programy.bot.DefaultBrainSelector
-        
-            prompt: ">>>"
+
             initial_question: Hi, how can I help you today?
             initial_question_srai: YINITIALQUESTION
+
             default_response: Sorry, I don't have an answer for that!
             default_response_srai: YDEFAULTRESPONSE
             empty_string: YEMPTY
+            
             exit_response: So long, and thanks for the fish!
             exit_response_srai: YEXITRESPONSE
+            
             override_properties: true
+            
             max_question_recursion: 1000
             max_question_timeout: 60
             max_search_depth: 100
