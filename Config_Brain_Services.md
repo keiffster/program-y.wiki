@@ -19,3 +19,10 @@ The configuration has therefore been extracted into the config file, and all tha
         Wikipedia:
             classname: programy.utils.services.wikipediaservice.WikipediaService
 ```
+
+* **classname** - Name of the Python class which will call the service
+* **method** - HTTP method, either POST or GET to use when calling
+* **host** - IP or DNS name of the port hosting the service
+* **port** - Port the service is running on
+* **url** - Instead of using Host and Port, you can provide the full URL instead
+
