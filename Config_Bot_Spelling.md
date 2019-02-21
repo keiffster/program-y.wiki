@@ -12,39 +12,4 @@ bot:
 ```
 There are 2 options to control how spelling is performed, either check the spelling of every sentence or to only check if the sentence fails a response, then the sentence is corrected and the question asked again. The former is slightly slower but will give greater accuracy, while the latter will be faster, but may result in incorrect spellings create false responses
 
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Example</th>
-    <th>Default</th>
-  </tr>
-  <tr>
-    <td>classname</td>
-    <td>Full Python Class Path to Spelling Class</td>
-    <td>programy.utils.spelling.checker.SpellingChecker</td>
-    <td>None</td>
-  </tr>
-
-  <tr>
-    <td>corpus</td>
-    <td>Path to file containing spelling corpus</td>
-    <td>$BOT_ROOT/spelling/corpus.txt</td>
-    <td>None</td>
-  </tr>
-
-  <tr>
-    <td>check_before</td>
-    <td>Check spelling of sentence before asking question</td>
-    <td>true</td>
-    <td>false</td>
-  </tr>
-
-  <tr>
-    <td>check_and_retry</td>
-    <td>Only check spelling of sentence if question fails to get a response, then retry corrected sentence</td>
-    <td>true</td>
-    <td>false</td>
-  </tr>
-
-</table>
+For more information see [Spelling](./Spelling)
