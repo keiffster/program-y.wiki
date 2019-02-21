@@ -31,3 +31,6 @@ Out of Band processing requires a specific Python class for each oob tag that yo
       wifi:
         classname: programy.utils.oob.wifi.WifiOutOfBandProcessor
 ```
+
+* **classname** - Each oob has a name which maps to a Out of Bound (OOB) node, the only attribute require is then the name of the Python class that it maps to.
+
