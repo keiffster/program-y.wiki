@@ -16,13 +16,12 @@ LINE_CHANNEL_SECRET = XXXXX
 LINE_ACCESS_TOKEN = XXXXX
 ```
 
-To run the client, you can use the following shell script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
+./y-bot-line.sh
+```
 
-clear
-
-export PYTHONPATH=../../src:.
-
-python3 ../../src/programy/clients/line_client.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+Or you can use the command line 
+```bash
+python3 -m programy.clients.rest.flask.line.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```

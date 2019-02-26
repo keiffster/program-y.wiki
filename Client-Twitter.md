@@ -6,13 +6,17 @@ The client is derived from the following Python class
 ```python
     programy.clients.twitter.TwitterBotClient
 ```
-Use a derivative of the following script to run teh Twitter client.
+
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
-clear
-export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
-python3 ../../src/programy/clients/twitter.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+./y-bot-twitter.sh
 ```
+
+Or you can use the command line 
+```bash
+python3 -m programy.clients.polling.twitter.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
+```
+
 The configuration settings can be found in the wiki page [Twitter Configuration](./Config-Client-Twitter).
 
 ## License Key Settings

@@ -11,10 +11,13 @@ Other than this, Telegram client needs little configuration apart from which mes
 telegram:
   unknown_command: Sorry, that is not a command I have been taught yet!
 ```
-Once done, you can use the following script to run the Telegram client
+
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
-clear
-export PYTHONPATH=../../src:.
-python3 ../../src/programy/clients/telegram_client.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+./y-bot-telegram.sh
+```
+
+Or you can use the command line 
+```bash
+python3 -m programy.clients.polling.telegram.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```

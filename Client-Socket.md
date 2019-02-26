@@ -11,12 +11,14 @@ socket:
 ```
 queue, max_buffer and debug are optional and control the number of socket readers, the size of the socket buffer and whether the client runs in debug mode or not respectively.
 
-To run the client you can use the following shell script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
-clear
-export PYTHONPATH=../../src:.
-python3 ../../src/programy/clients/tcpsocket.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+./y-bot-socket.sh
+```
+
+Or you can use the command line 
+```bash
+python3 -m programy.clients.events.tcpsocket.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```
 
 To help with testing, or even developing your own client to the bot client, in programy\src\utils\socket_client there is a python script for calling the socket client, the code is

@@ -13,13 +13,12 @@ Slack also requires you to pass a token which is created when you register your 
 SLACK_TOKEN = XXXXXX
 ```
 
-You can then run the slack client with the following script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
+./y-bot-slack.sh
+```
 
-clear
-
-export PYTHONPATH=../../src:.
-
-python3 ../../src/programy/clients/slack_client.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+Or you can use the command line 
+```bash
+python3 -m programy.clients.polling.slack.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```

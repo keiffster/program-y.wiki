@@ -3,12 +3,15 @@ The WebChat client provides a very basic HTML based chat client. The client uses
 
 ## Running the Client
 
-To run the client, use a derivative of the following script
+TTo run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
-clear
-export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
-python3 ../../src/programy/clients/webchat/chatsrv.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+./y-bot-webchat.sh
 ```
+
+Or you can use the command line 
+```bash
+python3 -m programy.clients.rest.flask.webchat.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
+```
+
 ## Configuration Settings
 Configuration settings are described in the Wiki page [Web Chat Configuration](./Config-Client-WebChat)

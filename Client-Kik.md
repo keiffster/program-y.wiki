@@ -17,10 +17,12 @@ In addition, once you have registered your bot with Kik, bot API token and add t
 KIK_BOT_API_KEY = XXXXXXX
 ```
 
-To run the client, you can use the following shell script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
-clear
-export PYTHONPATH=../../src:.
-python3 ../../src/programy/clients/kik_client.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+./y-bot-kik.sh
+```
+
+Or you can use the command line 
+```bash
+python3 -m programy.clients.rest.flask.facebook.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```

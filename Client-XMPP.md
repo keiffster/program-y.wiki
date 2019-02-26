@@ -2,12 +2,15 @@ XMPP allows you to run a chat bot via google chat, the config below demonstrates
 
 # Running the Client
 
-Use a derivative of the following script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
+```bash
+./y-bot-xmpp.sh
+```
 
-    #! /bin/sh
-    clear
-    export PYTHONPATH=../../src:../../libs/MetOffer-1.3.2:.
-    python3 ../../src/programy/clients/xmpp.py --config ./config.yaml --cformat yaml --logging ./logging.yaml 
+Or you can use the command line 
+```bash
+python3 -m programy.clients.polling.xmpp.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
+```
 
 # Configuration Settings
 

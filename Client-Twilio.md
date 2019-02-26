@@ -12,18 +12,17 @@ twilio:
 
 Twilio developer portal provides the Accoutn SID for your bot and the Authentication token. You will also need to purchase a telephone number with SMS rights, and this is also included in license.keys as follows
 ```ini
-TWILIO_ACCOUNT_SID = AC5a29c358a204df93efdc0eafbe9d98ff
-TWILIO_AUTH_TOKEN = 624dba32525be7a8063a7ccccd26c595
+TWILIO_ACCOUNT_SID = XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+TWILIO_AUTH_TOKEN = YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
 TWILIO_FROM_NUMBER = +441315105590
 ```
 
-You can then run the Twilio client with the following shell script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
+./y-bot-twillio.sh
+```
 
-clear
-
-export PYTHONPATH=../../src:.
-
-python3 ../../src/programy/clients/twilio_client.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+Or you can use the command line 
+```bash
+python3 -m programy.clients.rest.flask.twilio.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```

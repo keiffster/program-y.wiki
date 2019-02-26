@@ -14,13 +14,12 @@ In addition to need to make the security token given in the viber developer webs
 VIBER_TOKEN = XXXXX
 ```
 
-You can then run the viber client with the following shell script
+To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
-#! /bin/sh
+./y-bot-viber.sh
+```
 
-clear
-
-export PYTHONPATH=../../src:.
-
-python3 ../../src/programy/clients/viber_client.py --config ./config.yaml --cformat yaml --logging ./logging.yaml
+Or you can use the command line 
+```bash
+python3 -m programy.clients.rest.flask.viber.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```
