@@ -62,7 +62,8 @@
 * [Multi Language](./Multi-Language)
 * [RDF Support](./RDF)
 * [Rich Media](./Rich-Media)
-* [Asynchronous Events](./Async-Events) - NEW
+* [Asynchronous Events](./Async-Events)
+* [Triggers](./Triggers.md)
 * [External Services](./External_Services)
   * [Pandora](./External-Pandora)
   * [Pannous](./External-Pannous)
