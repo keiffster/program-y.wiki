@@ -113,27 +113,31 @@ Both should direct to the HTTPS version and again show the Nginx home page as ab
 
 Then Python3
 
+```bash
 > sudo apt-get install python3
 > python3 —version
 Python 3.6.7
+```
 
 Then the Python3 version of Pip
 
+```bash
 > sudo apt-get install python3-pip
 
 > sudo pip3 —version
 pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+```
 
 If for some reason you have versions 18.x.x or 19.x.x you need to downgrade back o 9.0.x with the following command. This is because there is a problem with these versions and the use of PyYaml which
 Is yet to be fixed by the developers of Pip
 
+```bash
 > pip install --upgrade --force-reinstall pip==9.0.3
-
-> sudo apt-get install git
-
+```
 
 ## Install Program-y
 
+```bash
 > sudo pip3 install programy
 
 > sudo python3 -m programy.admin.tool install textbook
@@ -142,9 +146,11 @@ Is yet to be fixed by the developers of Pip
 > sudo mkdir y-bot
 > sudo cd y-bot
 > sudo  python3 -m programy.admin.tool  download y-bot
+```
 
 ## Install Servusai-y
 
+```bash
 > sudo cd ..
 > sudo mkdir servusai-y
 > sudo cd servusai-y
@@ -153,74 +159,92 @@ Is yet to be fixed by the developers of Pip
 > sudo git pull servusai-y master
 
 > sudo chown -hR ubuntu servusai-y
+```
 
 ### Configure REST Service
 
+```bash
 > cd rest/scripts/xnix
 > sudo ./rest.sh
+```
 
 Make sure its up and running on the right port as per config
 
 We now install the rest service
 
+```bash 
 > sudo ./install.sh
+```
 
 Now test its running on the local port with the following 
 
+```bash
 > sudo ./test-rest-local.sh
 [{"response":{"answer":"Greetings!","question":"hello world","userid":"1234567890"}},200]
+```
 
 Next we need to configure nginx to port forward from our external port to out internal port
 This means that the server is not exposed directly to the outside world, and nginx can take the load
 Of handling multiple requests
 
+```bash 
 > cd ../../config/xnix
+```
 
 In here you will find rest.site which contains the config to run the rest server on a different port, but to then forward that port to the internal rest port
 
+```bash
 > sudo cp rest.site /etc/nginx/sites-enabled
-
+```
 Then we restart nginx to pick up the changes
 
+```bash
 > sudo service nginx restart
+```
 
 Now make sure you expose the port view the Lightsail firewall config
 
 And then we can test it is running on the external port
 
+```bash
 > sudo ./test-rest-remote.sh
 [{"response":{"answer":"Greetings!","question":"hello world","userid":"1234567890"}},200]
+```
 
 All our testing so far has been from the Lightsail instance, from the command line of your computer run the same command as in test-rest-remote.sh
 
+```bash
 >  curl 'https://servus.ai:9989/api/rest/v1.0/ask?question=hello+world&userid=1234567890'
 [{"response":{"answer":"Hi there!","question":"hello world","userid":"1234567890"}},200]
-
+```
 
 ### Configure Console Client
 
 Once we have the REST up and running the quickest way to check everything is running is to use
 The Console Clinet
 
+```bash
 > cd /opt/servusai-y/console
 > ./console.sh
 Loading, please wait...
-/opt/servusai-y/console/scripts/xnixllo __TOPIC__ * __THAT__ *]
+/opt/servusai-y/console/scripts/xnix
 No bot root argument set, defaulting to [../../config/xnix] hello, trying another path
 Found a total of 0 errors in your grammars, check your errors storeonversation for client Console
 Found a total of 0 duplicates in your grammars, check your duplicates storen = [*]
 None, App: v1.0.0 Grammar v1.0.0, initiated March 14, 2017ern default to [*]
 Hi, how can I help you today?matching sentence [], topic=[*], that=[*] 
->>> helloTOPIC__ * __THAT__ *]
+>>> hello
 Hiya!
-
+```
 
 ### Configure WebChat Client
 
 Lets get a Web Chat client up and running which uses the REST service for all its calls
 
+```bash
 > cd /opt/servusai-y/web/scripts/xnix
 > sudo ./install.sh
+```
 
 Point your browser to http://servus.ai and the following window should be displayed allowing you to interact with the bot itself
 
