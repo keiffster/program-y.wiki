@@ -10,9 +10,10 @@ It introduces a number concepts for building a scalable Bot platform that suppor
 This example uses very specific configuration to get everything up and running and does not provide a generic solution to
 building a Cloud based service. Instead it uses the following
 
-* AWS Lightsail. A cheap version of AWS EC2 Server. 
-* Ubuntiu 18.0.4. Long Term Support (LTS) Server version of this Linux distribution
-* Nginx. The web server which handles all initial upfront web and REST calls where required
+* **AWS Lightsail.** A cheap version of AWS EC2 Server. 
+* **Ubuntiu 18.04**. Long Term Support (LTS) Server version of this Linux distribution
+* **Nginx.** The web server which handles all initial upfront web and REST calls where required
+* **systemctl.** A systemd utility which is responsible for Controlling the systemd system and service manager. To allow you services to run without being logged in they need to run as daemons, and I use systemctl to manageme them
 
 # Amazon Lightsail
 
@@ -111,47 +112,54 @@ Both should direct to the HTTPS version and again show the Nginx home page as ab
 
 ## Installing Python 3
 
-Then Python3
-
+Now we have a web server up, running and secure we can set about installing the neccassary requirements
+to run Program-y. This starts with install Python 3.
 ```bash
 > sudo apt-get install python3
+``` 
+Check the version of Python is 3.6 or above
+```bash
 > python3 —version
 Python 3.6.7
 ```
 
-Then the Python3 version of Pip
+Next we need to install Python 3 Pip
 
 ```bash
 > sudo apt-get install python3-pip
-
+```
+Again check the version number is either 8.x or 9.x
+```bash
 > sudo pip3 —version
 pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 ```
-
 If for some reason you have versions 18.x.x or 19.x.x you need to downgrade back o 9.0.x with the following command. This is because there is a problem with these versions and the use of PyYaml which
 Is yet to be fixed by the developers of Pip
-
 ```bash
 > pip install --upgrade --force-reinstall pip==9.0.3
 ```
+Check the version again as above to make sure 9.0.3 is now installed
 
 ## Install Program-y
+Now we have out Python environment up and running , we can set about installing Program-y, download Y-Bot and Servusai-y
 
 ```bash
 > sudo pip3 install programy
 
-> sudo python3 -m programy.admin.tool install textbook
+> sudo python3 -m programy.admin.tool install textblob
 
 > sudo cd /opt
 > sudo mkdir y-bot
 > sudo cd y-bot
-> sudo  python3 -m programy.admin.tool  download y-bot
+> sudo  python3 -m programy.admin.tool download y-bot
 ```
 
 ## Install Servusai-y
+Servusai is the Program-y framework for building multi client environments and comes with most things configured
+to get your core bot and multiple clients up and running
 
 ```bash
-> sudo cd ..
+> sudo cd /opt
 > sudo mkdir servusai-y
 > sudo cd servusai-y
 > sudo git init .
@@ -160,17 +168,17 @@ Is yet to be fixed by the developers of Pip
 
 > sudo chown -hR ubuntu servusai-y
 ```
+The last line is because we are doing everything as 'root' under sudo, but all of the apps run as ubuntu user
 
 ### Configure REST Service
-
+We can first test the REST Service runs locally
 ```bash
-> cd rest/scripts/xnix
+> cd /opt/servusai-y/rest/scripts/xnix
 > sudo ./rest.sh
 ```
 
-Make sure its up and running on the right port as per config
-
-We now install the rest service
+Make sure its up and running on the right port as per config and you see this in the output when it starts up. 
+Then Ctrl-C kill the server. We can now install the rest service
 
 ```bash 
 > sudo ./install.sh
@@ -196,6 +204,7 @@ In here you will find rest.site which contains the config to run the rest server
 ```bash
 > sudo cp rest.site /etc/nginx/sites-enabled
 ```
+
 Then we restart nginx to pick up the changes
 
 ```bash
@@ -211,7 +220,8 @@ And then we can test it is running on the external port
 [{"response":{"answer":"Greetings!","question":"hello world","userid":"1234567890"}},200]
 ```
 
-All our testing so far has been from the Lightsail instance, from the command line of your computer run the same command as in test-rest-remote.sh
+All our testing so far has been from the Lightsail instance, from the command line of your computer run the same 
+command as in test-rest-remote.sh
 
 ```bash
 >  curl 'https://servus.ai:9989/api/rest/v1.0/ask?question=hello+world&userid=1234567890'
@@ -219,9 +229,8 @@ All our testing so far has been from the Lightsail instance, from the command li
 ```
 
 ### Configure Console Client
-
-Once we have the REST up and running the quickest way to check everything is running is to use
-The Console Clinet
+Once we have the REST up and running the quickest way to check everything is running is to use the Console Client
+which in Servusai-y is configure to REST via SRAI to call the rest client.
 
 ```bash
 > cd /opt/servusai-y/console
@@ -238,14 +247,21 @@ Hiya!
 ```
 
 ### Configure WebChat Client
-
-Lets get a Web Chat client up and running which uses the REST service for all its calls
+Now finally we can a Web Chat client up and running which uses the REST service for all its calls
 
 ```bash
 > cd /opt/servusai-y/web/scripts/xnix
 > sudo ./install.sh
 ```
 
-Point your browser to http://servus.ai and the following window should be displayed allowing you to interact with the bot itself
+Point your browser to http://servus.ai and the following window should be displayed allowing you to interact 
+with the bot itself.
+
+## Going Further
+
+Now you have all the core components up and running, with defined clients and scripts to install and run all 
+the other clients. Over the coming weeks we'll add instructions for just that. Enjoy
+
+
 
 
