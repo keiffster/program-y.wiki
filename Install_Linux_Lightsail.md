@@ -1,266 +1,227 @@
 # Running on AWS Lightsail Instance
 
-Y-Bot runs on a 4GB 2 CPU Unbuntu 16.04 server using AWS Lightsail instance. These instructions are for installing onto this instance. Given the many different ways of running Linux daemons, this is not the only way, just the only way I use !
+This example is specific to setting up Program-y as a multi client platform using AWS Lightsail instance. 
+It introduces a number concepts for building a scalable Bot platform that supports all available client types
 
-First provision an AWS Server instance. Y-Bot is quite a memory intensive app and therefore I recommend the 4GB, 2 CPU instance at approx $40/month. I also include a static IP address so that I can make Y-Bot demonstration publicly available.
+* **REST Service.** The primary bot exposes itself as a REST Service. This bot contains all of the categories that the bot will use to converse.
+* **Micro Services.** Each client runs as its own micro service thus distributing load as evenly as possible.
+* **SRAIX**. All bots other than the primary REST service use SRAIX to call the REST Service. Each bot has a simple `<pattern>*</pattern` grammar which will capture all input and direct to the REST service.
 
-Once provisioned, use the SSH client to log in to your new server
+This example uses very specific configuration to get everything up and running and does not provide a generic solution to
+building a Cloud based service. Instead it uses the following
 
-First we need to set up the system. Make sure all out repos are up to date
+* AWS Lightsail. A cheap version of AWS EC2 Server. 
+* Ubuntiu 18.0.4. Long Term Support (LTS) Server version of this Linux distribution
+* Nginx. The web server which handles all initial upfront web and REST calls where required
+
+# Amazon Lightsail
+
+So let start by creating a AWS Lightsail instance, head over to https://aws.amazon.com/console/ and either login or register for an AWS account and then login
+
+In the 'Build a solution' selection, click 'Build using virtual servers with Lightsail', alternatively you can go directly via the following link
+https://lightsail.aws.amazon.com/ls/webapp/create/instance
+
+* From 'Select a Platform' choose 'Linux/Unix'
+* From 'Select a blueprint' choose 'OS only' and then 'Ubuntu 18.04 LTS'
+* Select the price point server, for a full Program-y install I recommend the '$20' option which gives, 4GB, 2 vCPUs, 80GB Storage and 4TB Transfer. The biggest 2 impacts are the size of you grammar and the number of questions, but for now lets stick with this as a cood compromise of value vs performance.
+* Click 'Create instance' and then wait a few moments for the magic at Amazon to happen.
+
+If you want a static IP address to make configuration with the outside world easier then you will need to following these additional steps
+
+* Click 'Home'
+* Click 'Networking'
+* Click 'Create static IP'
+* Give it a name
+* Click 'Create'
+* Attach the IP to the Lightsail instance you created above
+
+You now have a basic Ubuntu Linux instance running in the cloud with a static IP address you can use directly in your
+code, or configure DNS to map this to a domain name. You can now log in to the instance using SSH and begin configuring the server.
+
+* Click 'Home'
+* Either 
+  * Click the symbol >_
+* Or 
+  * Click the name of your instance
+  * Click 'Connect using SSH'
+   
+A console window should show shortly and log you in directly as 'ubuntu' user. You are now ready to use your instance
+
+## Install Nginx
+Make sure repo is up to date
 ```bash
+> sudo apt-get update
+```
+
+No we install a web server NGinx
+```bash
+> sudo apt-get install nginx
+```
+
+Next we can check it is working by using the the IP address we created above, head to http://IP-ADDRESS and you should 
+see the Nginx home page which should look similar to 
+
+[[images/lightsail/lightsail-nginx.png]]
+
+### Install Free SSL Certification
+Now lets set up SSL support using certbot. For full documentation of this process see https://certbot.eff.org/. 
+However the following steps will get you up and running with full SSL protection.
+
+At this point, you should have decided what you domain name and mapped it to the static ip address in the above process.
+For the rest of this demo will will be using 'servus.ai' which is the domain name I use for all cloud testing.
+
+In the steps below we first add the certbot repo to our apt-get repository, then install certbot, run the configuration process to 
+generate and install SSL certificates into our website, and then reload nginx to pick up the changes we make.
+
+During setup make sure you select the option to default all HTTP traffic ( Port 80 ) to HTTPS ( Port 43 )
+
+```bash
+sudo apt-get install software-properties-common
+sudo add-apt-repository ppa:certbot/certbot
 sudo apt-get update
+sudo apt-get install python-certbot-nginx
+
+sudo certbot --nginx
+
+sudo nginx -s reload
 ```
 
-If you don't intend to host anything else then you can skip the section on apache install, otherwise
-```bash
-sudo apt-get install apache2
-sudo apache2ctl configtest
-sudo nano /etc/apache2/apache2.conf 
-sudo apache2ctl configtest
-sudo systemctl restart apache2
-sudo systemctl daemon-reload
-```
+The final step is to use the AWS Console to enable SSL Port 443 in the firewall
 
-Next for Y-Bot we need Python 3.6 or greater. For Ubuntu 16.04, this requires the following commands
-```bash
-sudo add-apt-repository ppa:jonathonf/python-3.6
-sudo apt-get update
-sudo apt-get install python3.6
-sudo ln -s /usr/bin/python3.6 /usr/bin/python3
-python3
-```
+* Click 'Home'
+* Click 'Instances'
+* Click the name of you instance
+* Click 'Networking'
+* In the 'Firewall' section, click the '+ Add another'
+* Select 'HTTPS' in the Application box, the port should default to 443
+* Click 'Save'
 
-Next we need Git installing to make sure we can pull down from github
-```bash
-sudo apt-get install git
-```
+Again we can now test the configuration by using  both HTTP and HTTPS versions of our URL, 
 
-Once Git is installed we can download the latest and greatest code from Github
-```bash
-cd /opt
-mkdir program-y
-cd program-y
-git init .
-git remote add program-y https://github.com/keiffster/program-y
-git pull program-y master
-```
-Next, we need Pip and the Python 3 version of it. Once this is installed we can install all of the necessary Python dependencies.
-```bash
-sudo apt-get install python3-pip
-pip3 install --upgrade pip
-pip3 install -r requirements.txt 
-```
-We can now install and configured all of the clients starting with the REST service.
+* http://IP-ADDRESS
+* https://IP-ADDRESS
 
-# REST Service
-The first service to get up and running is the REST service, this loads the core Y-Bot Grammar and will also be
-called by all other clients in our multi-client configuration.
-We can first test it works locally by using the shell script `servusai-rest.sh`
+Both should direct to the HTTPS version and again show the Nginx home page as above
 
-```bash
-$ cd bots/servusai/rest
-$ ./servusai-rest.sh
-Initiating REST Service...
+## Things to remember
+
+* `/etc/nginx/sites-enabled/default` The path where nginx stores all host configuration files
+* `/etc/letsencrypt/live/servus.ai/fullchain.pem` Location of your SSL Certification 
+* `/etc/letsencrypt/live/servus.ai/privkey.pem` Location of your SSL Private Key
+
+## Installing Python 3
+
+Then Python3
+
+> sudo apt-get install python3
+> python3 —version
+Python 3.6.7
+
+Then the Python3 version of Pip
+
+> sudo apt-get install python3-pip
+
+> sudo pip3 —version
+pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+
+If for some reason you have versions 18.x.x or 19.x.x you need to downgrade back o 9.0.x with the following command. This is because there is a problem with these versions and the use of PyYaml which
+Is yet to be fixed by the developers of Pip
+
+> pip install --upgrade --force-reinstall pip==9.0.3
+
+> sudo apt-get install git
+
+
+## Install Program-y
+
+> sudo pip3 install programy
+
+> sudo python3 -m programy.admin.tool install textbook
+
+> sudo cd /opt
+> sudo mkdir y-bot
+> sudo cd y-bot
+> sudo  python3 -m programy.admin.tool  download y-bot
+
+## Install Servusai-y
+
+> sudo cd ..
+> sudo mkdir servusai-y
+> sudo cd servusai-y
+> sudo git init .
+> sudo git remote add servusai-y https://github.com/keiffster/servusai-y
+> sudo git pull servusai-y master
+
+> sudo chown -hR ubuntu servusai-y
+
+### Configure REST Service
+
+> cd rest/scripts/xnix
+> sudo ./rest.sh
+
+Make sure its up and running on the right port as per config
+
+We now install the rest service
+
+> sudo ./install.sh
+
+Now test its running on the local port with the following 
+
+> sudo ./test-rest-local.sh
+[{"response":{"answer":"Greetings!","question":"hello world","userid":"1234567890"}},200]
+
+Next we need to configure nginx to port forward from our external port to out internal port
+This means that the server is not exposed directly to the outside world, and nginx can take the load
+Of handling multiple requests
+
+> cd ../../config/xnix
+
+In here you will find rest.site which contains the config to run the rest server on a different port, but to then forward that port to the internal rest port
+
+> sudo cp rest.site /etc/nginx/sites-enabled
+
+Then we restart nginx to pick up the changes
+
+> sudo service nginx restart
+
+Now make sure you expose the port view the Lightsail firewall config
+
+And then we can test it is running on the external port
+
+> sudo ./test-rest-remote.sh
+[{"response":{"answer":"Greetings!","question":"hello world","userid":"1234567890"}},200]
+
+All our testing so far has been from the Lightsail instance, from the command line of your computer run the same command as in test-rest-remote.sh
+
+>  curl 'https://servus.ai:9989/api/rest/v1.0/ask?question=hello+world&userid=1234567890'
+[{"response":{"answer":"Hi there!","question":"hello world","userid":"1234567890"}},200]
+
+
+### Configure Console Client
+
+Once we have the REST up and running the quickest way to check everything is running is to use
+The Console Clinet
+
+> cd /opt/servusai-y/console
+> ./console.sh
 Loading, please wait...
-No bot root argument set, defaulting to [/opt/program-y/bots/y-bot]
-REST Client running on 0.0.0.0:8989
-REST Client running in http mode, careful now !
-```
-Here we can see that it's running in HTTP mode, on port 8989. This is fine as we are not exposing the REST service at this time to the outside world. Instead, it will be called by all other services so HTTP is fine.
-
-We can now create Linux daemon to keep running the REST Client when we log out
-```bash
-sudo cp servusai-rest.service /etc/systemd/system/servusai-rest.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-rest.service
-sudo systemctl start servusai-rest.service
-systemctl status servusai-rest.service
-```
-
-If we make any further mods we can restart the server and pick up the new config and code changes with the following
-```bash
-sudo systemctl restart servusai-re.service
-```
-
-If anything goes wrong, you can check the systemd logs with the following command
-```bash
-journalctl -u servusai.service
-```
-## Console Console
-Now we havea REST service running against a full Y-Bot grammar, lets tests it's working. Servusai ships with a fully configured Console client that connects to the REST Client. 
-```bash
-$ cd ../console
-$ ./console.sh
-Loading, please wait...
-No bot root argument set, defaulting to [.]
-None, App: v1.0.0 Grammar v1.0.0, initiated March 14, 2017
-Hi, how can I help you today?
->>> hello
+/opt/servusai-y/console/scripts/xnixllo __TOPIC__ * __THAT__ *]
+No bot root argument set, defaulting to [../../config/xnix] hello, trying another path
+Found a total of 0 errors in your grammars, check your errors storeonversation for client Console
+Found a total of 0 duplicates in your grammars, check your duplicates storen = [*]
+None, App: v1.0.0 Grammar v1.0.0, initiated March 14, 2017ern default to [*]
+Hi, how can I help you today?matching sentence [], topic=[*], that=[*] 
+>>> helloTOPIC__ * __THAT__ *]
 Hiya!
->>> what are you
-I'm a full-time virtual assistant.
->>> 
-```
-This shows that its connected, working and the REST client is responding correctly. Lets configure all of the other clients
 
-# Web Chat Client
-First we check its working locally using the script `web.sh`
-```bash
-$ cd ../web
-$ ./web.sh
-Loading, please wait...
-No bot root argument set, defaulting to [.]
-Initiating Webchat Client...
-WebChat Client running on 0.0.0.0:8080
-Webchat Client running in http mode, careful now !
-```
-Again, the above output shows that the webchat client is running and waiting for us to connect on https://servus.com
 
-NOTE: I have the Lighsail instance running nginx which handles the SSL config and redirects all HTTP traffic to HTTPS
+### Configure WebChat Client
 
-If all working, lets also make this a service
-```bash
-sudo cp servusai-web.service /etc/systemd/system/servusai-web.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-web.service
-sudo systemctl start servusai-web.service
-systemctl status servusai-web.service
-```
+Lets get a Web Chat client up and running which uses the REST service for all its calls
 
-## Telegram Client
-Next client is the Telegram client, so head over that folder and lets check its all working by running the local script.
-```bash
-$ cd ../telegram
-$ ./telegram.sh
-Loading Telegram client, please wait. See log output for progress...
-No bot root argument set, defaulting to [.]
-Telegram client running....
-```
-If that works, then we are ready to unstall the client as another daemon
-```bash
-sudo cp servusai-telegram.service /etc/systemd/system/servusai-telegram.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-telegram.service
-sudo systemctl start servusai-telegram.service
-systemctl status servusai-telegram.service
-```
-As this point we should see that the server started and is running. Head over to your favourite Telegram client and you can start chatting with Servus AI at @servusai
+> cd /opt/servusai-y/web/scripts/xnix
+> sudo ./install.sh
 
-## Google Talk Client (XMPP Client)
-Another good client ot have running is the XMPP client. In this instance, it is configured to run as Google Talk Client.
-$ cd ../xmpp
-$ ./xmpp.sh
-Loading XMPP client, please wait. See log output for progress...
-No bot root argument set, defaulting to [.]
-XMPP client running [programy@gmail.com]
-```
-Once we have proved it is all working, we can install it as a service like all the other ones we have done already.
-```bash
-sudo cp servusai-xmpp.service /etc/systemd/system/servusai-xmpp.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-xmpp.service
-sudo systemctl start servusai-xmpp.service
-systemctl status servusai-xmpp.service
-```
-Again, the last command tells us if the service is up and running.
+Point your browser to http://servus.ai and the following window should be displayed allowing you to interact with the bot itself
 
-## Twitter Client
-So the pattern starts to become familiar now
 
-```bash
-$ cd ../twitter
-$ ./twitter.sh
-Loading Twitter client, please wait. See log output for progress...
-No bot root argument set, defaulting to [.]
-Twitter client running as [programybot]...
-```
-Now we have confirmed it will run on the server we can install it as a service
-```bash
-sudo cp servusai-twitter.service /etc/systemd/system/servusai-twitter.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-twitter.service
-sudo systemctl start servusai-twitter.service
-systemctl status servusai-twitter.service
-```
-
-## Socket Client
-Again lets head over to the socket client and test it locally first
-```bash
-$ cd ../socket
-$ ./socket.sh
-Loading, please wait...
-No bot root argument set, defaulting to [.]
-TCP Socket server now listening on 127.0.0.1:9999
-```
-So that confirms its running, now we can install it as a service
-```bash
-sudo cp servusai-socket.service /etc/systemd/system/servusai-socket.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-socket.service
-sudo systemctl start servusai-socket.service
-systemctl status servusai-socket.service
-```
-And hey presto, we should see that the service is running.
-
-Note that if you keep getting the same tweets responded to, then its likely the storage directory defined in config.yaml is either defined incorrectly or missing. 
-
-## Facebook Client
-Facebook is probably one of the more complicated clients to get up and running due to the need to define an SSL url that is a fully defined DNS url
-
-I run nginx as my webserver in front of all the web based clients including the Facebook webhook URL. You will need to configure you server appropriately to expose the port for Facebook client and also ensure its running HTTPS, otherwise Facebook won't like it. So once you have done that lets run the local client first
-
-```bash
-$ cd ../facebook
-$ ./facebook.sh
-No bot root argument set, defaulting to [.]
-Facebook Client loaded
-Facebook Client running on 127.0.0.1:5000
-Facebook Client running in http mode, careful now !
-```
-Again we can see that its running, so we can go ahead and install it as a service
-```bash
-sudo cp servusai-facebook.service /etc/systemd/system/servusai-facebook.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-facebook.service
-sudo systemctl start servusai-facebook.service
-systemctl status servusai-facebook.service
-```
-
-## Slack Client
-So the pattern starts to become familiar now
-
-```bash
-$ cd ../slack
-$ ./slack.sh
-Loading Slack client, please wait. See log output for progress...
-No bot root argument set, defaulting to [.]
-Starter Bot connected and running!
-```
-Now we have confirmed it will run on the server we can install it as a service
-```bash
-sudo cp servusai-slack.service /etc/systemd/system/servusai-slack.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-slack.service
-sudo systemctl start servusai-slack.service
-systemctl status servusai-slack.service
-```
-
-## Twilio SMS Client
-So the pattern starts to become familiar now
-
-```bash
-$ cd ../twilio
-$ ./twilio.sh
-No bot root argument set, defaulting to [.]
-Twilio Client loaded
-Twilio Client running on 127.0.0.1:5000, receiving on +44777777777
-Twilio Client running in http mode, careful now !
-```
-Now we have confirmed it will run on the server we can install it as a service
-```bash
-sudo cp servusai-twilio.service /etc/systemd/system/servusai-twilio.service
-sudo systemctl daemon-reload
-sudo systemctl enable servusai-twilio.service
-sudo systemctl start servusai-twilio.service
-systemctl status servusai-twilio.service
-```
