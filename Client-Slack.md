@@ -1,21 +1,4 @@
-Slack Bot
-
-
-
-
-1. Next, give your bot access to the Events API.
-    1. https://api.slack.com/apps/AGU6EGXTN/event-subscriptions?
-2. Finally, add your bot to your workspace. 
-    1. https://api.slack.com/apps/AGU6EGXTN/install-on-team?
-
-From 
-https://api.slack.com/apps/AGU6EGXTN/oauth?
-Get
-Use the token Bot User OAuth Access Token
-
-
-
-
+# Slack Client
 
 [Slack](http://www.slack.com) is a cloud-based set of proprietary team collaboration tools and services, founded by Stewart Butterfield. Slack began as an internal tool used by their company, Tiny Speck, in the development of Glitch, a now-defunct online game. The name is an acronym for "Searchable Log of All Conversation and Knowledge"
 
@@ -74,7 +57,7 @@ Click the ‘Copy’ button to copy the token under the title ‘Bot User OAuth 
 
 You are now ready to talk to your bot
 
-#Running Slack Client
+# Running Slack Client
 
 To run the Facebook client, you can use the shell script in Y-Bot scripts folder
 ```bash
@@ -104,7 +87,7 @@ You interact my sending a direct message using the @<bot name> and then your que
 
 [[images/slack/slack13.png]]
 
-#Configuration
+# Configuration
 
 The client only requires a single setting in config.yaml. The polling interval for which to check for news messages. This is set as follows
 ```yaml
