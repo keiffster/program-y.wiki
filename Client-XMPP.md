@@ -11,20 +11,20 @@ This is where it gets a bit complex in terms of running your bot on once account
 
 First head over to your Hangout client, or Web site at 'https://hangouts.google.com/'
 
-[[images/hangouts/hangouts1]]
+[[images/hangouts/hangouts1.png]]
 
 Switch accounts to the account you are going to talk to your bot and click the icon near the top left corner that looks like 
 2 people and enter the email address of the bot you just created
 
-[[images/hangouts/hangouts2]]
+[[images/hangouts/hangouts2.png]]
 
 When you find it, click on it in the list and the chat window will then open as such
 
-[[images/hangouts/hangouts3]]
+[[images/hangouts/hangouts3.png]]
 
 You can now start chatting with the bot via hangouts
 
-[[images/hangouts/hangouts4]]
+[[images/hangouts/hangouts4.png]]
 
 ## Running the Client
 
