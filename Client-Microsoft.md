@@ -5,16 +5,16 @@
 Log onto your Azure Platform https://portal.azure.com/. If you don't already have an userid/password, then you
 will need to create a Microsoft account first. Onc eyou have done this log onto the Azure platform
 
-[[images/discord/microsoft1.png]]
+[[images/microsoft/microsoft1.png]]
 
 We first need to create a Resource Group to pay for our bot user of Azure. Click on the 'Resource Groups'
 link on the left hand side menu bar
 
-[[images/discord/microsoft2.png]]
+[[images/microsoft/microsoft2.png]]
 
 Click the '+ Add' link
 
-[[images/discord/microsoft3.png]]
+[[images/microsoft/microsoft3.png]]
 
 Select the Subscription type, in this instance we are going with 'Pay-As-You-Go'. 
 
@@ -24,28 +24,28 @@ Select your region, we choose 'UK West'
 
 Finally click 'Review + Create' button at the bottom of the screen
   
-[[images/discord/microsoft4.png]]
+[[images/microsoft/microsoft4.png]]
 
 Review the details, and then click 'Create', it will take a few minutes to create, 
 but eventually it will appear in the Resources Group panel
 
-[[images/discord/microsoft5.png]]
+[[images/microsoft/microsoft5.png]]
 
 We can now create out Bot interface, click on 'All Resources'
 
-[[images/discord/microsoft6.png]]
+[[images/microsoft/microsoft6.png]]
 
 Click 'Create resources'
 
-[[images/discord/microsoft7.png]]
+[[images/microsoft/microsoft7.png]]
 
 Then search for 'Bot Channels Registration' in the search field, which will automatically take you to the follow
 
-[[images/discord/microsoft8.png]]
+[[images/microsoft/microsoft8.png]]
 
 Click 'Create' at the bottom to create you bot
 
-[[images/discord/microsoft9.png]]
+[[images/microsoft/microsoft9.png]]
 
 Edit the settings, giving your bot a name, set the subscription, typically based on the resource you create earlier.
 Set the 'Location', and the 'Application Insights Location'
@@ -59,15 +59,15 @@ Finally click 'Create', and wait while the bot is created for you
 
 When deployment is complete click 'All resources' in the left hand side menu
 
-[[images/discord/microsoft10.png]]
+[[images/microsoft/microsoft10.png]]
 
 Then click the name of you bot
 
-[[images/discord/microsoft11.png]]
+[[images/microsoft/microsoft11.png]]
 
 Now lets get out APP ID and Password to configure our client. First click on 'Settings'
 
-[[images/discord/microsoft12.png]]
+[[images/microsoft/microsoft12.png]]
 
 Next to Microsoft App ID, click the 'Manage'. You will probably be asked to log into with your credentials again
 
@@ -107,7 +107,7 @@ Started http server
 
 You can now interact with you bot
 
-[[images/discord/microsoft13.png]]
+[[images/microsoft/microsoft13.png]]
 
 ## Client Configuration
 Like all clients the Programy Alexa client requires some configuration which is held in the config.yaml file for the client.
