@@ -41,7 +41,7 @@ Final complete email validation
 
 ### Create a Twitter App
 
-## Permissions
+#### Permissions
 These keys and secrets come from registering as a developer on Twitter, creating an app and then following the instructions to create Consumer And Access tokens and secrets. Please note that a Bot needs specific permissions, so please make sure that you set the access to 'Read, Write and Access direct messages'
 
 ```

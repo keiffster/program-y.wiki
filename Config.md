@@ -13,6 +13,17 @@ Configuration file can be either
 * json
 * xml
 
+## Command Line Options
+
+All the clients have the same set of command line options which ar used to control initial startup
+
+* --bot_root. Root folder for all bot configuration data
+* --config [path to configuration file]. Specifies the configuration file to use to run the client. See [Configuration](./Configuration) for more details of configuration settings
+* --cformat [yaml|json|xml]. Optionally specifies the format of the config file. If not specified programy will use file extension to work out the format
+* --logging [path to logging configuration file]. Path to logging configuration file
+* --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration, and all grammars and then exit.
+* ---subs. Allows you to substitute configuration items by keyword. See [Substitutions](./Config_Substitutions)
+
 For this tutorial, we will focus on the Yaml version, but the names of values are the same. An example of a basic configuration file using Yaml file format is below
 
 ## Bot Root

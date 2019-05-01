@@ -1,49 +1,63 @@
-# Command Line Options
+# Available Clients
 
-All the clients have the same set of command line options which ar used to control initial startup
+Program-y ships with a huge number of native clients listed below, also if you use Amazon Alexa, Microsoft Bot or 
+Google Assistant clients then you get access to additional channels through them
 
-* --bot_root. Root folder for all bot configuration data
-* --config [path to configuration file]. Specifies the configuration file to use to run the client. See [Configuration](./Configuration) for more details of configuration settings
-* --cformat [yaml|json|xml]. Optionally specifies the format of the config file. If not specified programy will use file extension to work out the format
-* --logging [path to logging configuration file]. Path to logging configuration file
-* --noloop. Do not enter conversation loop. Only useful when debugging program start up. Program will run through startup, load configuration, and all grammars and then exit.
-* ---subs. Allows you to substitute configuration items by keyword. See [Substitutions](./Config_Substitutions)
-
-## Available Clients
-There are several other clients you can use to run Program-Y once you are comfortable in getting started with the Console client. For a full list see [Clients](./Clients)
+## Native Clients
 
   * [Alexa](./Client-Alexa)
-    * Also available via [Google DialogFlow](./Client-Google)
-  * [Cisco Spark (via Google)](./Client-Google)
   * [Console](./Client-Console)
-  * [Dialogflow Phone Gateway](./Client-Google)
+  * [Discord](./Client-Discord)
   * [Embeddable](./Client-Embeddable)
   * [Facebook](./Client-Facebook)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [Google DialogFlow](./Client-Google)
   * [Kik](./Client-Kik)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [LINE](./Client-LINE)
-    * Also available via [Google DialogFlow](./Client-Google)
-  * [Microsoft Cortana (via Google)](./Client-Google)
+  * [Microsoft](./Client-Microsoft)
   * [Multi Client Bot](./Client-Multi)
   * [REST](./Client-REST)
   * [Slack](./Client-Slack)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [Socket](./Client-Socket)
-  * [Skype (via Google)](./Client-Google)
   * [Test Runner](./Client-TestRunner)
   * [Telegram](./Client-Telegram) 
-    * Also available via [Google DialogFlow](./Client-Google)
-  * [Twilio IP (via Google)](./Client-Google)
   * [Twilio SMS](./Client-Twilio)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [Twitter](./Client-Twitter)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [Viber](./Client-Viber)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [Web Client](./Client-WebChat)
-    * Also available via [Google DialogFlow](./Client-Google)
   * [XMPP](./Client-XMPP)
 
+### Google Diaglog Flow Channels
 
+By running a [Google DialogFlow](./Client-Google) native client, you have access to the following
+additional channels 
+
+  * Alexa
+  * Cisco Spark
+  * Cortana
+  * Facebook
+  * Kik
+  * Line
+  * Phone Gateway
+  * Slack
+  * Telegram
+  * Twilio SMS
+  * Twitter
+  * Viber
+  * Web Chat
+
+### Microsot Bot Framework Channels
+
+By running a [Microsoft](./Client-Microsoft) native client, you then have access to the following
+additional channels
+
+  * Email
+  * Facebook
+  * GroupMe
+  * Kik
+  * LINE
+  * Skype for Business
+  * Slack
+  * Telegram
+  * Twilio SMS
+  
+  
