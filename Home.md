@@ -23,8 +23,8 @@ For information about installing either via Git or Pip on OSX, Ubuntu and Window
 ## Contact
 There are a number of ways you can get help
 
-* [Raise an issue](https://github.com/keiffster/program-y/issues) in Github
-* [Contact us Slack](https://program-y.slack.com)
-* Contact us on Gitter as Program-y
+* [Github](https://github.com/keiffster/program-y/issues) Raise an issue directly
+* [Slack](https://program-y.slack.com) Talk live with the Dev Team
+* [Gitter](https://gitter.im/Program-y) Talk with the Dev Team
 * Email (See below) although I don't check it every day
 * Twitter, but more of an announcement channel
