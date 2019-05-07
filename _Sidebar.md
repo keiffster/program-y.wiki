@@ -3,6 +3,7 @@
 * [Guiding Principles](./Guiding-Principles)
 * [Reporting an Issue](./Reporting-An-Issue) 
 * [Installation](./Install)
+* [You And Your Bot)(./You_And_Your_Bot)
 * [Clients](./Clients)
 * [Configuration](./Config)
   * [Clients](./Config_Client)
