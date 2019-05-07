@@ -20,3 +20,6 @@ pip3 install --upgrade pip
 pip3 install -r requirements.txt 
 ```
 We can now install and configured all of the clients starting with the REST service.
+
+# Working with your Bot
+You are now ready to start working your with bot. To do this, jump to the next page [You and Your Bot](./You_And_Your_Bot)
