@@ -182,4 +182,5 @@ WebChat Client running in http mode, careful now !
 
 Point your browser at http://localhost:8090
 
-
+# Working with your Bot
+You are now ready to start working your with bot. To do this, jump to the next page [You and Your Bot](./You_And_Your_Bot)
