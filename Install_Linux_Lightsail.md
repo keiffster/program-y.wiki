@@ -262,6 +262,7 @@ with the bot itself.
 Now you have all the core components up and running, with defined clients and scripts to install and run all 
 the other clients. Over the coming weeks we'll add instructions for just that. Enjoy
 
-
+# Working with your Bot
+You are now ready to start working your with bot. To do this, jump to the next page [You and Your Bot](./You_And_Your_Bot)
 
 
