@@ -28,3 +28,6 @@ There are a large number of sub folders, each of which hold a specific data file
 * spelling - Spelling corpus, only if using Norvig spelling checker
 * triggers - Trigger files
 * twitter - Used by the Twitter Client to store messages ids
+
+For more details of the how to configure the various storage models, see the [Storage](./Storage) page.
+
