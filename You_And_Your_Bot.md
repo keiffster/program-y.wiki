@@ -3,7 +3,9 @@
 Once you have downloaded your bot, you will see it consists of 3 primary sub folders, each of which contain various files that control your bot. These folders and their content are described below
 
 ## scripts
-The 'scripts' folder contains scripts which allow you to run your bot using the various clients that Program-y runs with. There are scripts for the core platforms windows which contains batch files, while xnix contains shell scripts to run your bots on Linux and Mac OSX
+The 'scripts' folder contains scripts which allow you to run your bot using the various clients that Program-y runs with. There are scripts for the core platforms windows which contains batch files, while xnix contains shell scripts to run your bots on Linux and Mac OSX.
+
+For more details of the clients available and associated scripts, see the [Clients](./Clients) page.
 
 ## config
 The 'config' folder contains config files which allow you to configure your bot using the various clients that Program-y runs with. There are config files for the core platforms; the windows folder which contains config files that work on windows , while xnix folder contains config files that configure your bots on Linux and Mac OSX.
