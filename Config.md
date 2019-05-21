@@ -1,5 +1,4 @@
-
-# Program-Y Configuration
+# Configuring Your Bot
 
 # Configuration File
 Configuration is passed as parameter to the Python script using the --config option
