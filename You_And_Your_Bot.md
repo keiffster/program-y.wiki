@@ -33,3 +33,7 @@ There are a large number of sub folders, each of which hold a specific data file
 
 For more details of the how to configure the various storage models, see the [Storage](./Storage) page.
 
+## Next Steps
+
+Now that you have a bot and know the basics of your file structure of the bot, you are ready to start adding grammars to your bot. If you are new to AIML then start with the [AIML Tutorial](./AIML-Tutorial)
+
