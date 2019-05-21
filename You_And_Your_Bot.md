@@ -35,5 +35,5 @@ For more details of the how to configure the various storage models, see the [St
 
 ## Next Steps
 
-Now that you have a bot and know the basics of your file structure of the bot, you are ready to start adding grammars to your bot. If you are new to AIML then start with the [AIML Tutorial](./AIML-Tutorial)
+Now that you have a bot and know the basics of your file structure of the bot, you are ready to start adding grammars to your bot. If you are new to AIML then start with the [AIML Tutorial](./AIML-Tutorial) or for more information on how to configure your bot and change your behaviour, head over to [Configuring Your Bot](./Config)
 
