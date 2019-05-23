@@ -23,7 +23,7 @@
     * [Security](./Config_Brain_Security)
     * [OOB](./Config_Brain_OOB)
   * [Logging](./Config_Logging)
-* AIML
+* [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
   * [Pattern Matching](./AIML-Pattern-Matching)
   * [Pattern Tags](./Pattern-Tags)
