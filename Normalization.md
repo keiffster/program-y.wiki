@@ -78,5 +78,6 @@ programy.processors.post.denormalize.DenormalizePostProcessor
 
 This denormalizer uses the contents of the file `storage/lookups/denormal.txt` to decide which to symbols, words and abbreviations to normalize. 
 
-
+## More Information
+For more information about the above and how to create your own processors, see [Pre & Post Processing](https://github.com/keiffster/program-y/wiki/Processors)
 
