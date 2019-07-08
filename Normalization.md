@@ -65,6 +65,7 @@ This normalizer uses the contents of the file `storage/lookups/normal.txt` to de
 "$"," dollarsign "
 ```
 
+If you decide not to use the normalize preprocessing function, you can also use the `<normalize>` tag to normalize individual words. For more information on how to use this tag see [Normalize Tag](https://github.com/keiffster/program-y/wiki/Template-Tags#normalize)
 
 ## Postprocessing
 
@@ -77,6 +78,8 @@ programy.processors.post.denormalize.DenormalizePostProcessor
 ```
 
 This denormalizer uses the contents of the file `storage/lookups/denormal.txt` to decide which to symbols, words and abbreviations to normalize. 
+
+If you decide not to use the denormalize preprocessing function, you can also use the `<denormalize>` tag to denormalize individual words. For more information on how to use this tag see [Dernomalize Tag](https://github.com/keiffster/program-y/wiki/Template-Tags#denormalize)
 
 ## More Information
 For more information about the above and how to create your own processors, see [Pre & Post Processing](https://github.com/keiffster/program-y/wiki/Processors)
