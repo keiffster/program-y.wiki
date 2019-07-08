@@ -33,6 +33,7 @@
   * [Debugging Your AIML](./Debugging-Your-AIML)
   * [Cookbook](./AIML-Cookbook)
 * [Sentence Splitting](./Sentence-Splitting)
+* [Normalization](./Normalization)
 * [Spelling](./Spelling)
 * [Sentiment Analysis](./Sentiment-Analysis)
 * [Translation](./Translation)
