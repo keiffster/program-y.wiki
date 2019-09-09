@@ -21,6 +21,9 @@ A bot that uses the National Rail service APIs to provide train times and help s
 ## Y-Bot
 This is my bot, being developed slowly with a complete set of grammar tests. Y-Bot is designed to both have a  good core knowledge for general chat discussions, a personality and also support a set of industry extensions such for use in Energy, Banking, and Telecoms
 
+## Template-y
+This is a foundation bot which provides you with a basic Bot with empty files. Its a starting point, a great way to start with an empty bot but with all the config and files created for you. 
+
 # Installing a Bot
 
 ```bash
@@ -34,6 +37,8 @@ Available commands are:
 
 (programy) keith@ubuntu:~/mybots/programy$ 
 ```
+
+If you use 'python3 -m programy.admin.tool list' it will provide a list of all the bots you can download. In the example below, we have decided to download y-bot
 
 ```bash
 (programy) keith@ubuntu:~/mybots/programy$ python3 -m programy.admin.tool download y-bot

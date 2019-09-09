@@ -16,7 +16,7 @@ When you boil it down to the basics, all AIML interactions are made up of 2 part
     <category>
         <pattern>HELLO</pattern>
         <template>Hi there!</template>
-    <category>
+    </category>
 </aiml>
 ```
 
