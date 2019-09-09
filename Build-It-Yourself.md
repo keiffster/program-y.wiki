@@ -21,7 +21,7 @@ Y-Bot
 		y-bot.sh
 		y-bot_tests.sh	
 		y-bot-rest.sh
-			curl 'http://localhost:5000/api/v1.0/ask?question=hello+world&sessionid=1234567890'
+			curl 'http://localhost:5000/api/rest/v1.0/ask?question=hello+world&userid=1234567890'
 		y-bot-twitter.sh
 		y-bot-webchat.sh
 			http://localhost:5000

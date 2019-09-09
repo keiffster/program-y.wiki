@@ -10,7 +10,7 @@ In terms of configuration, class name does not need to be changed. The user just
             method: GET
             host: 0.0.0.0
             port:8080
-            url:/api/v1.0/askquestion
+            url:/api/rest/v1.0/ask
 ```
 
 # Usage

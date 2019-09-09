@@ -29,7 +29,7 @@ brain:
             method: GET
             host: 0.0.0.0
             port: 8989
-            url: /api/v1.0/ask
+            url: /api/rest/v1.0/ask
 ```
 The only grammar all other clients apart from the REST service require is the following. Which passes any text received by the individual client to the REST service and displays the result
 ```xml

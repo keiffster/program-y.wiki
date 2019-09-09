@@ -94,7 +94,7 @@ Description
 See Also: [deletetriple](#deletetriple), [select](#select), [uniq](#uniq), [RDF Support](./RDF)
 
 ## authorise<a name="authorise"> [1.0]
-Allows a developer to wrap template tags in role authorization. If the user asking the question does not have the role specified role then they cannot execute the template. For more details see [Security](./Security)
+Allows a developer to wrap template tags in role authorization. If the user asking the question does not have the role specified role then they cannot execute the template. For more details see [Role Based Security](./Security-Role-Based)
 
 In the example below, if the role 'root' then they cannot ask for the list of words the Bot knows.
 
@@ -119,7 +119,7 @@ In addition, the tag can take an additional parameter to specify a specific srai
     </template>
 </category>
 ```
-See Also: [Security](./Security)
+See Also: [Role Based Security](./Security-Role-Based)
 
 ## bot<a name="bot"> [1.0]
 Provides read-only access to a list of bot properties. These are typically loaded from the file properties.txt on system startup and are used to define bot personality characteristics
