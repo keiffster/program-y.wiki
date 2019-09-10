@@ -34,6 +34,7 @@
   * [Cookbook](./AIML-Cookbook)
 * [Alliance for Open Chatbot](./Open-Chatbot)
 * [Sentence Splitting](./Sentence-Splitting)
+* [Natural Langauge Processing](./Natural_Language_Processing)
 * [Normalization](./Normalization)
 * [Spelling](./Spelling)
 * [Sentiment Analysis](./Sentiment-Analysis)
