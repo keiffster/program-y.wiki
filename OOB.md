@@ -1,4 +1,14 @@
-Out of band processing is a combination of a dynamically loaded class and associated configuration. For each OOB node that you want to use you need to develop and associated Python class. The base class to subclass and build on is defined as the following
+# Out Of Band (OOB)
+
+Out of band ( or OOB ) is a way for the bot to return commands back to the processing client. 
+The commands are embedded as specific XML in the text response from the bot. 
+An OOB processor strips out the XML and passes it to an OOB processor configured to understand the specific xml
+
+For example you could develop a bot that can control you PC. It would respond to commands such as "VOLUME UP", "VOLUME DOWN",
+"PLAY NEXT TRACK", "PAUSE" etc. The OOB processor would know how, for you specific architecture (OSX, Linux, Windows etc)
+how to do this. 
+
+OOB works through a combination of a dynamically loaded class and associated configuration. For each OOB node that you want to use you need to develop and associated Python class. The base class to subclass and build on is defined as the following
 
 ```python
 import xml.etree.ElementTree as ET

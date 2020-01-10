@@ -38,4 +38,4 @@ You can stop the bot at any time by using Ctrl-C
 We are now ready to start creating out AIML grammars
 
 ***
-[Back to Tutorial](./AIML-Tutorial) | [Next - Getting Started](./Tutorial-Getting-Started)
+[Back to Tutorial](./AIML-Tutorial) | [Back - Embedded Bots](./Tutorial-Embedded-Bots) | [Next - Getting Started](./Tutorial-Getting-Started)

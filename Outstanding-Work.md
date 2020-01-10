@@ -1,10 +1,9 @@
-* Support for <html> tags
-* All parameters should check that the type passed in is either
-  * TemplateNode
-  * PatternNode
-* Package core code for [PyPy](http://peterdowns.com/posts/first-time-with-pypi.html)
-* External Clients
-  * Facebook Messenger
-  * Twilio (SMS)
-  * Slack
-  * Whatsapp
+# Ideas Backlog
+
+The backlog has grown since this page was originally added, as of v4.0 release 
+the list of things planned or queued are now stored in a Trello Kanban page which can be found at
+
+[Programy Backlog](https://trello.com/b/ksToL3tX/chatilly)
+
+Anyone can submit a request for a new feature, see Github main page for details
+ 

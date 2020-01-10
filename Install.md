@@ -11,19 +11,19 @@ There are numerous ways to install Programy and the associated bots. This has ho
 
   * **OSX**
     * [OSX Prerequisites](./Install_OSX_PreReqs)
-    * [Installation of OSX via Pip](./Install_OSX_Pip)
-    * [Installation of OSX via Git](./Install_OSX_Git)
+    * [Installation on OSX via Pip](./Install_OSX_Pip)
+    * [Installation on OSX via Git](./Install_OSX_Git)
 
   * **Linux (Ubuntu)**
     * [Linux Prequisites](./Install_Linux_Prereqs)
-    * [Installation of Linux Pip](./Install_Linux_Pip)
-    * [Installation of Linux Git](./Install_Linux_Git)
+    * [Installation on Linux Pip](./Install_Linux_Pip)
+    * [Installation on Linux Git](./Install_Linux_Git)
     * [Installation of Multi Client on AWS Lightsail](./Install_Linux_Lightsail)
 
   * **Windows**
     * [Windows Prerequisites](./Install_Windows_Prereqs)
-    * [Installation of Windows via Pip Into a Virtual Environment](./Install_Windows_Pip_Venv)
-    * [Installation of Windows via Pip Direct to Filesystem](./Install_Windows_Pip_Direct)
-    * [Installation of Windows Git](./Install_Windows_Git)
+    * [Installation on Windows via Pip Into a Virtual Environment](./Install_Windows_Pip_Venv)
+    * [Installation on Windows via Pip Direct to Filesystem](./Install_Windows_Pip_Direct)
+    * [Installation on Windows Git](./Install_Windows_Git)
     * [Installation of Multi Client on Windows](./Install_Windows_Multi)
 

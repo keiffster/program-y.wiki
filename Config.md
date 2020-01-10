@@ -1,6 +1,9 @@
 # Configuring Your Bot
 
-# Configuration File
+NOTE: Version 4 introduced some breaking changes to the way the configuration file is laid out. This is purely a 
+structural change and is designed to align configuration file structure with internal client -> bot -> brain structure.
+
+## Configuration File
 Configuration is passed as parameter to the Python script using the --config option
 
     python3 ../../src/programy/clients/console.py --config ./config.yaml --cformat yaml --logging ./logging.yaml 
@@ -37,9 +40,28 @@ When the configuration file is loaded for the first time, the $BOT_ROOT is repla
 
 ## Configuration Sections
 
-The configuration file is made upon a number of distinct sections. These sections creation a hierarchy of configuration which reflects how the client, bot and brain elements work together.
+The configuration file is made upon a number of distinct sections. 
+These sections creation a hierarchy of configuration which reflects how the client, bot and brain elements work together.
+The basic structure is that a client has 1 or more bots, and each bot has one or more brains. Bot and Brain selectors are 
+used to select the appropriate brain to ask a question. Default is a basic round robin selector, but you have the option 
+of writing your own. The basic is structure is therefore
+```yaml
+client:
+    bots:
+      bot1:
+        brains:
+          brain1:
+          brain2:
+      bot2:
+        brains:
+          brain3:
+```
 
-At the core is a Client. There are a range of clients which offer different interfaces such as simple Console REPL interface to more complex social media platforms such as Facebook, Slack, Twitter etc.
+If upgrading to version 4, then the change requires adding bots: and brains: sections and moving and then tabbing right 
+your bot and brain definition
+
+At the core is a Client. There are a range of clients which offer different interfaces such as simple Console 
+REPL interface to more complex social media platforms such as Facebook, Slack, Twitter etc.
 
   * [Client](./Config_Client)
     * Bots

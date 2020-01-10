@@ -1,6 +1,7 @@
 # Tutorial
 Following these items in sequence will guide you through a comprehensive tutorial for writing AIML, where the content diveates from the core AIML 2.0 spec, this will be highlighted.
 
+* [Embedded Bots](./Tutorial-Embedded-Bots)
 * [Bot Template](./Tutorial-Bot-Template)
 * [Getting Started](./Tutorial-Getting-Started)
 * [Pattern Matching](./Tutorial-Pattern-Matching)

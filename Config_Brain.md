@@ -30,9 +30,9 @@ The configuration sections are as follows
 
     # Defaults
     defaults:
-      default-get: unknown
-      default-property: unknown
-      default-map: unknown
+      default_get: unknown
+      default_property: unknown
+      default_map: unknown
       learnf-path: file
 
     # Binary
