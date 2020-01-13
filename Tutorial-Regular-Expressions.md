@@ -41,9 +41,18 @@ Regular expressions templates use a file to store a list of regular expressions 
 
 The regex template file is defined in the following section of the bot configuration
 ```yaml
-brain:
-    files:
-        regex_templates: $BOT_ROOT/config/regex-templates.txt
+console:
+  storage:
+    entities:
+      regex: file
+
+    stores:
+      file:
+        type: file
+        config: 
+          rege_storage:
+             file: ..\..\storage\regex\regex-templates.txt
+             extension: txt       
 ```
 
 Let's add the same regular expression we used in the pattern example to the template file. 
