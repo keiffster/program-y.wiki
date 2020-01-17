@@ -8,6 +8,63 @@ For example you could develop a bot that can control you PC. It would respond to
 "PLAY NEXT TRACK", "PAUSE" etc. The OOB processor would know how, for you specific architecture (OSX, Linux, Windows etc)
 how to do this. 
 
+Programy ships with a number of Out of Band processors for you to use and/or extend. They are loaded through a configuration file
+using the storage engine
+
+In the entities section of the storage config, define a 'oobs' section and specify the storage type. In the example below we 
+are using 'file'
+```yaml
+  storage:
+    entities:
+        oobs: file
+```
+   
+Then in the stores section, specify the location and file type of the config file as follows
+```yaml 
+  storage:
+    stores:
+      file:
+        type: file
+        config:
+          oobs_storage:
+            file: ./oob/callmom.conf
+            extension: null
+            subdirs: false
+            format: text
+            encoding: utf-8
+            delete_on_start: false
+
+```
+
+A typicaly config file looks like the example below, each OOB has a name which corresponds to its xml tag, and the classname of the
+python object to use to process the OOB request
+```buildoutcfg
+default=programy.oob.callmom.DefaultOutOfBandProcessor
+alarm=programy.oob.callmom.alarm.AlarmOutOfBandProcessor
+camera=programy.oob.callmom.camera.CameraOutOfBandProcessor
+clear=programy.oob.callmom.clear.ClearOutOfBandProcessor
+dial=programy.oob.callmom.dial.DialOutOfBandProcessor
+dialog=programy.oob.callmom.dialog.DialogOutOfBandProcessor
+email=programy.oob.callmom.email.EmailOutOfBandProcessor
+geomap=programy.oob.callmom.map.MapOutOfBandProcessor
+schedule=programy.oob.callmom.schedule.ScheduleOutOfBandProcessor
+search=programy.oob.callmom.search.SearchOutOfBandProcessor
+sms=programy.oob.callmom.sms.SMSOutOfBandProcessor
+url=programy.oob.callmom.url.URLOutOfBandProcessor
+wifi=programy.oob.callmom.wifi.WifiOutOfBandProcessor
+```
+
+AS an example, dial tag typically looks like
+```xml
+<category>
+    <pattern>DIAL *</pattern>
+    <template>
+        OK, I'm dialing <star />
+		<oob><dial><star /></dial></oob>
+	</template>
+</category>
+```
+
 OOB works through a combination of a dynamically loaded class and associated configuration. For each OOB node that you want to use you need to develop and associated Python class. The base class to subclass and build on is defined as the following
 
 ```python
@@ -82,12 +139,3 @@ class EmailOutOfBandProcessor(OutOfBandProcessor):
         logging.info("EmailOutOfBandProcessor: Emailing=%s", self._to)
         return ""
 ```
-
-To make this work, you add the following configuration to config.aiml
-
-```yaml
-    oob:
-      email:
-        classname: programy.utils.oob.email.EmailOutOfBandProcessor
-```
-For more information on configuration settings for Out of Band processing, see [Out of Bands Configuration](./Config_Brain_OOB)

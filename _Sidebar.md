@@ -21,7 +21,6 @@
     * [Binaries](./Config_Brain_Binaries)
     * [Services](./Config_Brain_Services)
     * [Security](./Config_Brain_Security)
-    * [OOB](./Config_Brain_OOB)
   * [Logging](./Config_Logging)
 * [AIML](./AIML)
   * [Tutorial](./AIML-Tutorial)
