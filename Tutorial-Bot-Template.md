@@ -1,12 +1,12 @@
 # Template
 
-We will start with downloading a basic bot template using the Admin Tool
+Once you have got the hang of working with the embed-able bots we can start to think about creating our own bots with s full file system implementation. We start with downloading a basic bot template using the Admin Tool
 
-Create a directory for you bot to be stored in and then run Admin Tool using the following commands
-
+Create a directory for your bot to be stored in and then run Admin Tool using the following commands
 
 ```bash
 mkdir mybot
+cd mybot
 'python3 -m programy.admin.tool install template-y
 ```
 
@@ -33,8 +33,6 @@ You can stop the bot at any time by using Ctrl-C
 ````
 
 ## A Quick Tour Of Template-Y
-
-
 We are now ready to start creating out AIML grammars
 
 ***

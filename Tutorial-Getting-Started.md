@@ -20,7 +20,7 @@ When you boil it down to the basics, all AIML interactions are made up of 2 part
 </aiml>
 ```
 
-Create a file in the \aiml folder called `hello.aiml` and xml from above into the file, then save it
+Create a file in the \storage\categories folder called `hello.aiml` and xml from above into the file, then save it.
 
 AIML uses the pattern to match the incoming text you type into Y-Bot, and if it finds a match it executes and prints out the template. 
 

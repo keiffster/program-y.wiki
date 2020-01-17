@@ -13,11 +13,18 @@ Sets are essentially a collection of similar words that you can use within a `<p
 
 The set above references a name attribute with a value 'colors'. This references a file stored in the directory that is referenced by the configuration option
 ```yaml
-brain:
-  sets:
-    files: $BOT_ROOT/sets
-    extension: .txt
-    directories: false
+console:
+  storage:
+    entities:
+      sets: file
+
+    stores:
+      file:
+        type: file
+        config: 
+          sets_storage:
+             dirs: ..\..\storage\sets
+             extension: txt
 ```
 
 For more information on the settings, see the section [Brain File Configuration](./Config_Brain_Files)
