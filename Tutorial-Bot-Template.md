@@ -7,10 +7,10 @@ Create a directory for your bot to be stored in and then run Admin Tool using th
 ```bash
 mkdir mybot
 cd mybot
-'python3 -m programy.admin.tool install template-y
+python3 -m programy.admin.tool download template-y
 ```
 
-This will download all the neccassary template files from GitHub and set up 
+This will download all the necessary template files from GitHub and set up 
 your environment for the tutorial work.
 
 You can run the bot at any time by using the provided script 
