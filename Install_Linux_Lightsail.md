@@ -128,20 +128,9 @@ Next we need to install Python 3 Pip
 ```bash
 > sudo apt-get install python3-pip
 ```
-Again check the version number is either 8.x or 9.x
-```bash
-> sudo pip3 —version
-pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
-```
-If for some reason you have versions 18.x.x or 19.x.x you need to downgrade back o 9.0.x with the following command. This is because there is a problem with these versions and the use of PyYaml which
-Is yet to be fixed by the developers of Pip
-```bash
-> pip install --upgrade --force-reinstall pip==9.0.3
-```
-Check the version again as above to make sure 9.0.3 is now installed
 
 ## Install Program-y
-Now we have out Python environment up and running , we can set about installing Program-y, download Y-Bot and Servusai-y
+Now we have out Python environment up and running, we can set about installing Program-y, download Y-Bot and Servusai-y
 
 ```bash
 > sudo pip3 install programy
