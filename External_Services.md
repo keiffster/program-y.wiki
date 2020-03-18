@@ -4,10 +4,12 @@ External services are those services which can be called from the `sraix` tag. H
 ## Available External Services
 The list of available endpoints that have been implemented and tested with Program-Y are currently 
 
-* [Pandora](./External-Pandora)
-* [Pannous](./External-Pannous)
-* [Wikipedia](./External-Wikipedia)  
-* [Generic REST](./External-Rest)
+  * [Pandora](./External-Pandora)
+  * [Pannous](./External-Pannous)
+  * [Wikipedia](./External-Wikipedia)  
+  * [Generic REST](./External-Rest)
+  * [Open Chatbot](./Open-Chatbot)
+
 
 ## Building Your Own Service
 Each external service is represented by a Python Object which must inherit from
