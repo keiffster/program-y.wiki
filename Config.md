@@ -63,29 +63,18 @@ your bot and brain definition
 At the core is a Client. There are a range of clients which offer different interfaces such as simple Console 
 REPL interface to more complex social media platforms such as Facebook, Slack, Twitter etc.
 
-  * [Client](./Config_Client)
-    * Bots
-    * Renderer
-    * Storage
-    * Scheduler
-    * Email
+  * [Clients](./Config_Client)
+    * [Storage](./Storage)
+    * [Healthcheck](./Client-Healthcheck)
   * [Bot](./Config_Bot)
-    * Brains
-    * Spelling
-    * Translations
-    * Sentiment Analysis
-    * Conversations
-    * Sentence Splitting/Joining
+    * [Sentence Splitting](./Config_Bot_Sentence)
+    * [Spelling](./Config_Bot_Spelling)
+    * [Sentiment Analysis](./Config_Bot_Sentiment)
+    * [Translation](./Config_Bot_Translation)
   * [Brain](./Config_Brain)
-    * Overrides
-    * Default Responses
-    * Initial Questions
-    * Binaries
-    * Braintree
-    * Services
-    * Security
-    * OOB
-    * Dynamic Maps and Sets
-    * Tokenizers
-    * Debug Files
+    * [Overrides](./Config_Brain_Overrides)
+    * [Defaults](./Config_Brain_Defaults)
+    * [Binaries](./Config_Brain_Binaries)
+    * [Services](./Config_Brain_Services)
+    * [Security](./Config_Brain_Security)
   * [Logging](./Config_Logging)
