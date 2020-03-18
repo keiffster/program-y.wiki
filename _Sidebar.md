@@ -8,7 +8,6 @@
 * [Clients](./Clients)
 * [Configuration](./Config)
 * [AIML](./AIML)
-* [Alliance for Open Chatbot](./Open-Chatbot)
 * [Sentence Splitting](./Sentence-Splitting)
 * [Natural Langauge Processing](./Natural_Language_Processing)
 * [Normalization](./Normalization)
