@@ -87,9 +87,11 @@ You are now ready to chat to your bot
 The Facebook client is primarily a REST end point that the Facebook platform calls every time some one sends your Facebook bot a message. Therefore the setup and configuration is almost identical to how your set up a REST client. The following configuration should be added to the config.yaml file of your bot
 ```yaml
 facebook:
-  host: 0.0.0.0
+  description: Program-Y Facebook Client
+  host: 127.0.0.1
   port: 5000
   debug: false
+  api: /api/facebook/v1.0.ask
 ```
 This will then expose the bot on port 5000. If your server is public then it will be available on https://<IP OF SERVER>:5000, or if you intend to use ngrok to expose your server, you can use the port number as follows
 ```bash
