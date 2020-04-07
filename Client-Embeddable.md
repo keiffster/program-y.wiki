@@ -76,6 +76,3 @@ from programy.clients.embed.datagile import EmbeddedConfigFileBot
 
 EmbeddedConfigFileBot.generate_default_config_file('yaml)
 ```
-
-***
-[Back - Tutorial](./AIML-Tutorial) | [Next - Bot Template](./Tutorial-Bot-Template)
