@@ -20,7 +20,7 @@ Alternatively you can use the command line calling Python directly as follows
 python3 -m programy.clients.events.console.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```
 
-Any of these methods will will display something similar to the following
+Any of these methods will display something similar to the following
 ```console
 Loading, please wait...
 No bot root argument set, defaulting to [.]
