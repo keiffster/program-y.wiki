@@ -3,16 +3,24 @@ The console client is found in the module
 programy.clients.console.ConsoleBotClient
 ```
 To run the Console client, you can use the shell script in Y-Bot scripts folder
+For OSX & Linux
 ```bash
+cd y-bot/scripts/xnix
 ./y-bot.sh
 ```
 
-Or you can use the command line 
+For Windows
+```bash
+cd y-bot/scripts/windows
+y-bot.cmd
+```
+
+Alternatively you can use the command line calling Python directly as follows
 ```bash
 python3 -m programy.clients.events.console.client --config <PATH TO CONFIG> --cformat yaml --logging <PATH TO LOGGING>
 ```
 
-This will create a command line client which will display something similar to the followng
+Any of these methods will will display something similar to the following
 ```console
 Loading, please wait...
 No bot root argument set, defaulting to [.]
@@ -22,6 +30,6 @@ Hi, how can I help you today?
 Greetings!
 >>> 
 ```
-You can interact with the client by typing in questions at the >>> prompt
+You can now interact with the client by typing in questions at the >>> prompt
 
 The console is configured using the option described in [Console Configuration](./Config-Client-Console)
