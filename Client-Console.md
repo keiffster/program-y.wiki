@@ -2,7 +2,7 @@ The console client is found in the module
 ```python
 programy.clients.console.ConsoleBotClient
 ```
-To run the Facebook client, you can use the shell script in Y-Bot scripts folder
+To run the Console client, you can use the shell script in Y-Bot scripts folder
 ```bash
 ./y-bot.sh
 ```
