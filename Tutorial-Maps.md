@@ -15,15 +15,21 @@ Program-Y supports 3 different types of maps
 The location of each map file is configured using the maps section of the file seciton of the brain configuration in your configuration file
 
 ```yaml
-brain:
-    files:
-        maps:
-            files: $BOT_ROOT/maps
-            extension: .txt
-            directories: false
+  storage:
+    entities:
+      maps: file
+
+    stores:
+
+      file:
+        type:   file
+        config:
+          maps_storage:
+            dirs: ../../storage/maps
+            extension: txt
 ```
 
-Each map value consists of a number of name and value pairs seperated by a ':'. As an example, the follows shows a snippet from the nation2capitol.txt mapping value which takes the name of a country and returns its capital city
+Each map value consists of a number of name and value pairs separated by a ':'. As an example, the follows shows a snippet from the nation2capitol.txt mapping value which takes the name of a country and returns its capital city
 
 ```text
 Uganda:Kampala
