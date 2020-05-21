@@ -40,9 +40,9 @@ To use this in a grammar we use the `<map>` tag
     <category>
         <pattern>I AM FROM THE *</pattern>
         <template>
-             Cool, have you been to the capital city <map name="nation2capitol" />?
+             Cool, have you been to the capital city <map name="nation2capitol"><star /></map>
         </template>
-    <category>
+    </category>
 </aiml>
 ```
 
