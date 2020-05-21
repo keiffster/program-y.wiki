@@ -60,7 +60,7 @@ No bot root argument set, defaulting to [.]
 Y-Bot version 0.0.1, initiated March 14, 2017
 Hi, how can I help you today?
 >>> I live in the United Kingdom
-Cool, have you been to the capital city London?
+Cool, have you been to the capital city London
 >>> 
 ```
 
