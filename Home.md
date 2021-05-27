@@ -6,7 +6,7 @@ For more information about Program-y, its features and its history then check ou
 
 ## New in 5.0.1
 v5 introduces a new service framework and triples the number of services that Y-bot now supports. The core services are embedded
-into the code itself, so come preloaded with any bot you build. You can read about them in [External_Services]. I'll update the documentation shorlty. 
+into the code itself, so come preloaded with any bot you build. You can read about them in External Services](./External_Services). I'll adding more comprehensive documentation shortly, including how to build and configure your own services. 
 
 v5.0.1 updates all PyPi dependencies to the latest versions
 
